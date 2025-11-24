@@ -9,20 +9,19 @@ class BoosterCollection extends Migration
     public function up()
     {
         $this->forge->addField([
-            'id' => [
-                'type' => 'INT',
-                'auto_increment' => true
-            ],
             'id_user' => [
                 'type' => 'INT',
-                'null' => true
+                'null' => false,
+                'unsigned' => true,
             ],
             'id_booster' => [
                 'type' => 'INT',
-                'null' => true
+                'null' => false,
+                'unsigned' => true,
             ],
             'quantity' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'null' => false,
             ],
             'created_at' => [
                 'type' => 'DATETIME'
@@ -36,9 +35,8 @@ class BoosterCollection extends Migration
                 'null' => true
             ]
         ]);
-        $this->forge->addKey('id', true);
-        $this->forge->addForeignKey('id_user', 'user', 'id', 'SET NULL', 'RESTRICT');
-        $this->forge->addForeignKey('id_booster', 'booster', 'id', 'SET NULL', 'RESTRICT');
+        $this->forge->addForeignKey('id_user', 'users', 'id', 'CASCADE', 'RESTRICT');
+        $this->forge->addForeignKey('id_booster', 'booster', 'id', 'CASCADE', 'RESTRICT');
         $this->forge->createTable('booster_collection');
     }
 

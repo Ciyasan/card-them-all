@@ -12,28 +12,32 @@ class Monster extends Migration
     $this->forge->addField([
         'id' => [
             'type' => 'INT',
-            'auto_increment' => true
+            'auto_increment' => true,
+            'unsigned' => true
         ],
         'name' => [
             'type' => 'VARCHAR',
             'constraint' => 255,
-            'unique' => true
+            'unique' => true,
+            'null' => false
         ],
         'id_rarity' => [
             'type' => 'INT',
-            'null' => true
+            'unsigned' => true,
+            'null' => false
         ],
         'id_type' => [
             'type' => 'INT',
-            'null' => true
+            'unsigned' => true,
+            'null' => false
         ],
         'attack_power' => [
             'type' => 'INT',
-            'null' => true
+            'null' => false
         ],
         'health_points' => [
             'type' => 'INT',
-            'null' => true
+            'null' => false
         ],
         'evolution_stage' => [
             'type' => 'INT',
@@ -56,8 +60,8 @@ class Monster extends Migration
         ]
     ]);
     $this->forge->addKey('id', true);
-    $this->forge->addForeignKey('id_rarity', 'rarity', 'id', 'SET NULL', 'RESTRICT');
-    $this->forge->addForeignKey('id_type', 'monster_type', 'id', 'SET NULL', 'RESTRICT');
+    $this->forge->addForeignKey('id_rarity', 'rarity', 'id', 'CASCADE', 'RESTRICT');
+    $this->forge->addForeignKey('id_type', 'monster_type', 'id', 'CASCADE', 'RESTRICT');
     $this->forge->createTable('monster');
 }
 

@@ -10,10 +10,14 @@ class BoosterContent extends Migration
     {
         $this->forge->addField([
             'id_booster' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'unsigned' => true,
+                'null' => false,
             ],
             'id_monster' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'unsigned' => true,
+                'null' => false,
             ]
         ]);
         $this->forge->addKey(['id_booster', 'id_monster'], true);

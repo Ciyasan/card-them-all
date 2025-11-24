@@ -1,8 +1,8 @@
 <?php
-
 namespace App\Database\Migrations;
 
 use CodeIgniter\Database\Migration;
+use CodeIgniter\Database\Forge;
 
 class Rarity extends Migration
 {
@@ -11,20 +11,21 @@ class Rarity extends Migration
         $this->forge->addField([
             'id' => [
                 'type' => 'INT',
+                'unsigned' => true,
                 'auto_increment' => true
             ],
             'name' => [
                 'type' => 'VARCHAR',
                 'constraint' => 255,
-                'unique' => true
+                'null' => false
             ],
             'drop_rate' => [
-                'type' => 'FLOAT'
+                'type' => 'FLOAT',
+                'null' => false
             ],
             'color_background' => [
                 'type' => 'VARCHAR',
-                'constraint' => 7,
-                'unique' => true
+                'constraint' => 7
             ]
         ]);
         $this->forge->addKey('id', true);

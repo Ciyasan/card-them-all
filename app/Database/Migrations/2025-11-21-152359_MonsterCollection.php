@@ -9,20 +9,19 @@ class MonsterCollection extends Migration
     public function up()
     {
         $this->forge->addField([
-            'id' => [
-                'type' => 'INT',
-                'auto_increment' => true
-            ],
             'id_user' => [
                 'type' => 'INT',
-                'null' => true
+                'null' => false,
+                'unsigned' => true
             ],
             'id_monster' => [
                 'type' => 'INT',
-                'null' => true
+                'null' => false,
+                'unsigned' => true
             ],
             'quantity' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'null' => false,
             ],
             'created_at' => [
                 'type' => 'DATETIME'
@@ -36,9 +35,8 @@ class MonsterCollection extends Migration
                 'null' => true
             ]
         ]);
-        $this->forge->addKey('id', true);
-        $this->forge->addForeignKey('id_user', 'user', 'id', 'SET NULL', 'RESTRICT');
-        $this->forge->addForeignKey('id_monster', 'monster', 'id', 'SET NULL', 'RESTRICT');
+        $this->forge->addForeignKey('id_user', 'users', 'id', 'CASCADE', 'RESTRICT');
+        $this->forge->addForeignKey('id_monster', 'monster', 'id', 'CASCADE', 'RESTRICT');
         $this->forge->createTable('monster_collection');
     }
 
