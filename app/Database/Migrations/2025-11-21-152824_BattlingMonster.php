@@ -10,13 +10,16 @@ class BattlingMonster extends Migration
     {
         $this->forge->addField([
             'id_monster' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'unsigned' => true,
+                'null' => false,
             ],
             'id_battle_team' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'unsigned' => true,
+                'null' => false,
             ]
         ]);
-        $this->forge->addKey(['id_monster', 'id_battle_team'], true);
         $this->forge->addForeignKey('id_monster', 'monster', 'id', 'CASCADE', 'RESTRICT');
         $this->forge->addForeignKey('id_battle_team', 'battle_team', 'id', 'CASCADE', 'RESTRICT');
         $this->forge->createTable('battling_monster');

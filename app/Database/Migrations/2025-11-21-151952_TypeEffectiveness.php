@@ -10,13 +10,18 @@ class TypeEffectiveness extends Migration
     {
         $this->forge->addField([
             'id_attacking_type' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'unsigned' => true,
+                'null' => false
             ],
             'id_defending_type' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'unsigned' => true,
+                'null' => false
             ],
             'multiplier' => [
-                'type' => 'FLOAT'
+                'type' => 'FLOAT',
+                'null' => false
             ]
         ]);
         $this->forge->addKey(['id_attacking_type', 'id_defending_type'], true);

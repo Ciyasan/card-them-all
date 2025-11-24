@@ -11,15 +11,18 @@ class BattleTeam extends Migration
         $this->forge->addField([
             'id' => [
                 'type' => 'INT',
-                'auto_increment' => true
+                'auto_increment' => true,
+                'unsigned' => true,
             ],
             'id_user' => [
                 'type' => 'INT',
-                'null' => true
+                'null' => false,
+                'unsigned' => true,
             ],
             'name' => [
                 'type' => 'VARCHAR',
-                'constraint' => 255
+                'constraint' => 255,
+                'null' => false,
             ],
             'created_at' => [
                 'type' => 'DATETIME'
@@ -34,7 +37,7 @@ class BattleTeam extends Migration
             ]
         ]);
         $this->forge->addKey('id', true);
-        $this->forge->addForeignKey('id_user', 'user', 'id', 'SET NULL', 'RESTRICT');
+        $this->forge->addForeignKey('id_user', 'users', 'id', 'CASCADE', 'RESTRICT');
         $this->forge->createTable('battle_team');
     }
 

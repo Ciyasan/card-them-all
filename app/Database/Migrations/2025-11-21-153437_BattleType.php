@@ -11,15 +11,18 @@ class BattleType extends Migration
         $this->forge->addField([
             'id' => [
                 'type' => 'INT',
-                'auto_increment' => true
+                'auto_increment' => true,
+                'unsigned' => true,
             ],
             'name' => [
                 'type' => 'VARCHAR',
-                'constraint' => 255
+                'constraint' => 255,
+                'null' => false,
             ],
             'id_booster' => [
                 'type' => 'INT',
-                'null' => true
+                'null' => false,
+                'unsigned' => true,
             ],
             'quantity' => [
                 'type' => 'INT',
@@ -38,7 +41,7 @@ class BattleType extends Migration
             ]
         ]);
         $this->forge->addKey('id', true);
-        $this->forge->addForeignKey('id_booster', 'booster', 'id', 'SET NULL', 'RESTRICT');
+        $this->forge->addForeignKey('id_booster', 'booster', 'id', 'CASCADE', 'RESTRICT');
         $this->forge->createTable('battle_type');
     }
 

@@ -11,19 +11,22 @@ class Booster extends Migration
         $this->forge->addField([
             'id' => [
                 'type' => 'INT',
-                'auto_increment' => true
+                'auto_increment' => true,
+                'unsigned' => true,
             ],
             'name' => [
                 'type' => 'VARCHAR',
                 'constraint' => 255,
-                'unique' => true
+                'unique' => true,
+                'null' => false
             ],
             'monster_quantity' => [
                 'type' => 'INT',
                 'default' => 5
             ],
             'base_booster_cost' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'null' => false
             ],
             'description' => [
                 'type' => 'TEXT',
@@ -31,7 +34,8 @@ class Booster extends Migration
             ],
             'id_generation' => [
                 'type' => 'INT',
-                'null' => true
+                'unsigned' => true,
+                'null' => false
             ],
             'created_at' => [
                 'type' => 'DATETIME'
@@ -46,7 +50,7 @@ class Booster extends Migration
             ]
         ]);
         $this->forge->addKey('id', true);
-        $this->forge->addForeignKey('id_generation', 'generation', 'id', 'SET NULL', 'RESTRICT');
+        $this->forge->addForeignKey('id_generation', 'generation', 'id', 'CASCADE', 'RESTRICT');
         $this->forge->createTable('booster');
     }
 

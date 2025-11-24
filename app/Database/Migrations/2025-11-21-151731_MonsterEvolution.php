@@ -10,13 +10,18 @@ class MonsterEvolution extends Migration
     {
         $this->forge->addField([
             'id_unevolved_monster' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'unsigned' => true,
+                'null' => false
             ],
             'id_evolved_monster' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'unsigned' => true,
+                'null' => false
             ],
             'required_quantity' => [
-                'type' => 'INT'
+                'type' => 'INT',
+                'null' => false
             ]
         ]);
         $this->forge->addKey(['id_unevolved_monster', 'id_evolved_monster'], true);
