@@ -21,4 +21,9 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin','filter' => 'gro
         $routes->post('save', 'Settings::save');
         $routes->post('delete-logo', 'Settings::deleteLogo');
     });
+
+    $routes->group('rarity', ['filter' => 'group:admin'], function($routes) {
+        $routes->get('/', 'Rarity::index');
+        $routes->post('insert', 'Rarity::insert');
+    });
 });

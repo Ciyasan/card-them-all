@@ -1,24 +1,106 @@
 {
-  "dashboard" : {
-    "title" : "Tableau de bord",
-    "url" : "/admin/dashboard",
-    "icon" : "fas fa-home"
+  "dashboard": {
+    "title": "Tableau de bord",
+    "url": "/admin/dashboard",
+    "icon": "fas fa-home"
   },
-  "administration" : {
-    "title" : "Administration",
-    "url" : "/",
-    "icon" : "fas fa-gear",
-    "class" : "",
-    "subs" : {
-      "users" : {
-        "title" : "Utilisateurs",
-        "url" : "/admin/users",
-        "icon" : "fas fa-users"
+  "monsters": {
+    "title": "Monstres",
+    "url": "/",
+    "icon": "fas fa-dragon",
+    "class": "",
+    "subs": {
+      "Monstres": {
+        "title": "Monstres",
+        "url": "/admin/monstres",
+        "icon": "fas fa-crow"
       },
-      "settings" : {
-        "title" : "Réglages",
-        "url" : "/admin/reglages",
-        "icon" : "fas fa-cog"
+      "Types": {
+        "title": "Types de monstres",
+        "url": "/admin/types-monstres",
+        "icon": "fas fa-shapes"
+      },
+      "Raretés": {
+        "title": "Raretés",
+        "url": "/admin/rarity",
+        "icon": "fas fa-gem"
+      }
+    }
+  },
+  "Boosters": {
+    "title": "Boosters",
+    "url": "/",
+    "icon": "fas fa-rocket",
+    "class": "",
+    "subs": {
+      "Boosters": {
+        "title": "Booster",
+        "url": "/admin/booster",
+        "icon": "fas fa-rocket"
+      },
+      "Génération": {
+        "title": "Génération de boosters",
+        "url": "/admin/generation",
+        "icon": "fas fa-tags"
+      }
+    }
+  },
+  "Batailles": {
+    "title": "Batailles",
+    "url": "/",
+    "icon": "fas fa-swords",
+    "class": "",
+    "subs": {
+      "Types de batailles": {
+        "title": "Types de batailles",
+        "url": "/admin/types-batailles",
+        "icon": "fas fa-sword"
+      },
+      "Batailles": {
+        "title": "Batailles",
+        "url": "/admin/batailles",
+        "icon": "fas fa-sync"
+      }
+    }
+  },
+  "Collections": {
+    "title": "Collections",
+    "url": "/",
+    "icon": "fas fa-book",
+    "class": "",
+    "subs": {
+      "Collections de monstres": {
+        "title": "Collection de monstres",
+        "url": "/admin/collections-monstres",
+        "icon": "fas fa-id-card"
+      },
+      "Collections de boosters": {
+        "title": "Collection de boosters",
+        "url": "/admin/collections-boosters",
+        "icon": "fas fa-book-open"
+      }
+    }
+  },
+  "administration": {
+    "title": "Administration",
+    "url": "/",
+    "icon": "fas fa-gear",
+    "class": "",
+    "subs": {
+      "users": {
+        "title": "Utilisateurs",
+        "url": "/admin/users",
+        "icon": "fas fa-users"
+      },
+      "media": {
+        "title": "Médias",
+        "url": "/admin/media",
+        "icon": "fas fa-photo-video"
+      },
+      "settings": {
+        "title": "Réglages",
+        "url": "/admin/reglages",
+        "icon": "fas fa-cog"
       }
     }
   }
