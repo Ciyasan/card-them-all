@@ -26,6 +26,39 @@ class Rarity extends AdminController
                 $this->error($error);
             }
         }
-        return $this->index();
+        return redirect()->to('admin/rarity');
+    }
+    public function update() {
+        $rm = model('RarityModel');
+        $data = $this->request->getPost();
+        $id = $data['id'];
+        unset($data['id']);
+        if ($rm->update($id, $data)) {
+            return $this->response->setJSON([
+                'success' => true,
+                'message' => "La rareté à été modifié avec succés !",
+            ]);
+        } else {
+            return $this->response->setJSON([
+                'success' => false,
+                'message' => $rm->errors(),
+            ]);
+        }
+    }
+
+    public function delete() {
+        $rm = model('RarityModel');
+        $id = $this->request->getPost('id');
+        if ($rm->delete($id)) {
+            return $this->response->setJSON([
+                'success' => true,
+                'message' => "Le mot clé à été supprimé avec succés !",
+            ]);
+        } else {
+            return $this->response->setJSON([
+                'success' => false,
+                'message' => $rm->errors(),
+            ]);
+        }
     }
 }

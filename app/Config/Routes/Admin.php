@@ -25,5 +25,7 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin','filter' => 'gro
     $routes->group('rarity', ['filter' => 'group:admin'], function($routes) {
         $routes->get('/', 'Rarity::index');
         $routes->post('insert', 'Rarity::insert');
+        $routes->post('update', 'Rarity::update');
+        $routes->post('delete', 'Rarity::delete');
     });
 });
