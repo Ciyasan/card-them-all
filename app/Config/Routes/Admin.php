@@ -1,10 +1,10 @@
 <?php
-$routes->group('admin', ['namespace' => 'App\Controllers\Admin','filter' => 'group:user,admin'], function($routes) {
+$routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'group:user,admin'], function ($routes) {
     $routes->get('/', 'Dashboard::index');
     $routes->get('dashboard', 'Dashboard::index');
 
     // Routes pour la gestion des utilisateurs (admin uniquement)
-    $routes->group('users', ['filter' => 'group:admin'], function($routes) {
+    $routes->group('users', ['filter' => 'group:admin'], function ($routes) {
         $routes->get('/', 'Users::index');
         $routes->get('form', 'Users::form');              // Création
         $routes->get('form/(:num)', 'Users::form/$1');    // Édition
@@ -16,14 +16,22 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin','filter' => 'gro
     });
 
     // Routes pour les réglages (admin uniquement)
-    $routes->group('reglages', ['filter' => 'group:admin'], function($routes) {
+    $routes->group('reglages', ['filter' => 'group:admin'], function ($routes) {
         $routes->get('/', 'Settings::index');
         $routes->post('save', 'Settings::save');
         $routes->post('delete-logo', 'Settings::deleteLogo');
     });
 
-    $routes->group('rarity', ['filter' => 'group:admin'], function($routes) {
+    $routes->group('rarity', ['filter' => 'group:admin'], function ($routes) {
         $routes->get('/', 'Rarity::index');
         $routes->post('insert', 'Rarity::insert');
+    });
+
+    $routes->group('generation', ['filter' => 'group:admin'], function ($routes) {
+        $routes->get('/', 'Generation::index');
+        $routes->post('save/(:num)', 'Generation::save/$1');
+        $routes->post('save', 'Generation::save');
+        $routes->post('delete-logo/(:num)', 'Generation::deleteLogo/$1');
+        $routes->post('delete/(:num)', 'Generation::delete/$1');
     });
 });
