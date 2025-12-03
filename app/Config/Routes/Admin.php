@@ -36,4 +36,11 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'gr
         $routes->post('delete-logo/(:num)', 'Generation::deleteLogo/$1');
         $routes->post('delete/(:num)', 'Generation::delete/$1');
     });
+
+    $routes->group('equipe-bataille', ['filter' => 'group:admin'], function ($routes) {
+        $routes->get('/', 'BattleTeam::index');
+        $routes->post('save/(:num)', 'BattleTeam::save/$1');
+        $routes->post('save', 'BattleTeam::save');
+        $routes->post('delete/(:num)', 'BattleTeam::delete/$1');
+    });
 });
