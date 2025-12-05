@@ -121,7 +121,90 @@ class MediaModel extends Model
     public function getEntityMedia(int $entityId, string $entityType): array
     {
         return $this->where('entity_id', $entityId)
-                    ->where('entity_type', $entityType)
-                    ->findAll();
+            ->where('entity_type', $entityType)
+            ->findAll();
+    }
+
+    /**
+     * Récupère le premier média d'une entité (utile pour les logos)
+     *
+     * @param int $entityId
+     * @param string $entityType
+     * @return Media|null
+     */
+    public function getEntityLogo(int $entityId, string $entityType): ?Media
+    {
+        return $this->where('entity_id', $entityId)
+            ->where('entity_type', $entityType)
+            ->first();
+    }
+
+    /**
+     * Récupère l'URL d'un logo d'entité
+     *
+     * @param int $entityId
+     * @param string $entityType
+     * @param string $size 'full', 'medium', 'thumb'
+     * @param string|null $default URL par défaut
+     * @return string
+     */
+    public function getEntityLogoUrl(int $entityId, string $entityType, string $size = 'full', ?string $default = null): string
+    {
+        $logo = $this->getEntityLogo($entityId, $entityType);
+        
+        if (!$logo) {
+            return $default ? base_url($default) : base_url('assets/img/default.png');
+        }
+
+        if ($size === 'full') {
+            return $logo->getUrl();
+        }
+
+        // Pour medium ou thumb
+        $filePath = $logo->file_path;
+        $pathInfo = pathinfo($filePath);
+        $directory = $pathInfo['dirname'];
+        $filename = $pathInfo['filename'];
+        $extension = $pathInfo['extension'];
+
+        $thumbPath = $directory . '/' . $filename . '-' . $size . '.' . $extension;
+        $absolutePath = FCPATH . $thumbPath;
+
+        if (file_exists($absolutePath)) {
+            return base_url($thumbPath);
+        }
+
+        // Fallback sur l'image full
+        return $logo->getUrl();
+    }
+
+    /**
+     * Vérifie si une entité a un logo
+     *
+     * @param int $entityId
+     * @param string $entityType
+     * @return bool
+     */
+    public function hasEntityLogo(int $entityId, string $entityType): bool
+    {
+        return $this->getEntityLogo($entityId, $entityType) !== null;
+    }
+
+    /**
+     * Supprime le logo d'une entité
+     *
+     * @param int $entityId
+     * @param string $entityType
+     * @return bool
+     */
+    public function deleteEntityLogo(int $entityId, string $entityType): bool
+    {
+        $logo = $this->getEntityLogo($entityId, $entityType);
+        
+        if (!$logo) {
+            return false;
+        }
+
+        return $this->deleteMedia($logo->id);
     }
 }

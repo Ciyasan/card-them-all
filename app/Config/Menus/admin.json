@@ -22,7 +22,7 @@
       },
       "Raretés": {
         "title": "Raretés",
-        "url": "/admin/raretes",
+        "url": "/admin/rarity",
         "icon": "fas fa-gem"
       }
     }
@@ -48,13 +48,13 @@
   "Batailles": {
     "title": "Batailles",
     "url": "/",
-    "icon": "fas fa-swords",
+    "icon": "fas fa-dungeon",
     "class": "",
     "subs": {
       "Types de batailles": {
         "title": "Types de batailles",
         "url": "/admin/types-batailles",
-        "icon": "fas fa-sword"
+        "icon": "fas fa-fist-raised"
       },
       "Batailles": {
         "title": "Batailles",
@@ -73,6 +73,11 @@
         "title": "Collection de monstres",
         "url": "/admin/collections-monstres",
         "icon": "fas fa-id-card"
+      },
+      "Equipe de bataille": {
+        "title": "Équipe de bataille",
+        "url": "/admin/equipe-bataille",
+        "icon": "fas fa-people-group"
       },
       "Collections de boosters": {
         "title": "Collection de boosters",
