@@ -40,6 +40,19 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'gr
         $routes->post('delete', 'Rarity::delete');
     });
 
+    $routes->group('types-monstres', ['filter' => 'group:admin'], function($routes) {
+        $routes->get('/', 'MonsterType::index');
+        $routes->get('create', 'MonsterType::create');
+        $routes->post('edit', 'MonsterType::edit');
+        $routes->get('edit/(:num)', 'MonsterType::edit/$1');
+        $routes->post('store', 'MonsterType::store');
+        $routes->post('update', 'MonsterType::update');
+        $routes->post('update/(:num)', 'MonsterType::update/$1');
+        $routes->post('saveEffectiveness', 'MonsterType::saveEffectiveness');
+        $routes->post('delete', 'MonsterType::delete');
+        $routes->post('deleteImage', 'MonsterType::deleteImage');
+    });
+});
     $routes->group('generation', ['filter' => 'group:admin'], function ($routes) {
         $routes->get('/', 'Generation::index');
         $routes->post('save/(:num)', 'Generation::save/$1');

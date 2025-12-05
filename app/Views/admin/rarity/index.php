@@ -82,7 +82,6 @@
         </div>
     </div>
 </div>
-<!-- Modal à remplacer dans votre vue index.php -->
 <div class="modal" id="modalRarity" tabindex="-1">
     <div class="modal-dialog">
         <div class="modal-content">
@@ -97,12 +96,10 @@
                         <label for="modalNameInput">Nom de la rareté</label>
                     </div>
                 </div>
-
                 <div class="mb-3">
                     <label for="modalDropInput" class="form-label">Taux de drop</label>
                     <input type="number" class="form-control" id="modalDropInput" step="0.001" min="0" max="1" placeholder="0.500">
                 </div>
-
                 <div class="mb-3">
                     <label for="modalColorInput" class="form-label">Couleur</label>
                     <input type="color" class="form-control form-control-color w-100" id="modalColorInput">
@@ -137,7 +134,7 @@
                 {
                     data: 'color_background',
                     render: function(data, type, row) {
-                        return `<span style="background-color: ${data}; padding: 5px 15px; border-radius: 3px; color: white;">${data}</span>`;
+                        return `<span style="background-color: ${data}; padding:  5px 15px; border-radius: 3px; color: white;">${data}</span>`;
                     }
                 },
                 {

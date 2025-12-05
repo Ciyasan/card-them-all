@@ -2,13 +2,14 @@
 
 namespace App\Models;
 
-use App\Controllers\Admin\Rarity;
+use App\Traits\Select2Searchable;
 use CodeIgniter\Model;
 use App\Traits\DataTableTrait;
 
 class RarityModel extends Model
 {
-    use DataTableTrait;
+    use DataTableTrait, Select2Searchable;
+
     protected $table            = 'rarity';
     protected $primaryKey       = 'id';
     protected $useAutoIncrement = true;
@@ -20,36 +21,39 @@ class RarityModel extends Model
         'drop_rate',
         'color_background',
     ];
-    // Validation
-    protected $validationRules      = [
-        'name' => 'required|max_length[255]|is_unique[rarity.name,id,{id}]',
-        'drop_rate' => 'required',
+
+    // Validation (sans is_unique car géré dans le contrôleur)
+    protected $validationRules = [
+        'name' => 'required|max_length[255]',
+        'drop_rate' => 'required|decimal',
         'color_background' => 'required|max_length[7]',
     ];
-    protected $validationMessages   = [
+
+    protected $validationMessages = [
         'name' => [
             'required' => 'Le nom est obligatoire.',
-            'max_length' => 'le nom ne peut pas dépasser 255 caractères.',
-            'is_unique' => 'Ce nom existe déjà.'
+            'max_length' => 'Le nom ne peut pas dépasser 255 caractères.',
         ],
         'drop_rate' => [
-            'required' => 'La taux de drop est obligatoire.',
-            ],
+            'required' => 'Le taux de drop est obligatoire.',
+            'decimal' => 'Le taux de drop doit être un nombre décimal.',
+        ],
         'color_background' => [
-          'required' => 'La couleur est obligatoire.',
-          'max_length' => 'le nom ne peut pas dépasser 7 caractères',
+            'required' => 'La couleur est obligatoire.',
+            'max_length' => 'La couleur ne peut pas dépasser 7 caractères.',
         ],
     ];
-      public function getDataTableConfig(): array
+
+    public function getDataTableConfig(): array
     {
-       return [
-           'searchable_fields' => [
-               'name',
-               'drop_rate',
-               'color_background',
-           ],
-           'joins' => [],
-           'select' => '*',
-       ];
+        return [
+            'searchable_fields' => [
+                'name',
+                'drop_rate',
+                'color_background',
+            ],
+            'joins' => [],
+            'select' => '*',
+        ];
     }
 }
