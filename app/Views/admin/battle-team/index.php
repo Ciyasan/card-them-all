@@ -33,6 +33,7 @@
                   <th>ID</th>
                   <th>Nom</th>
                   <th>Propriétaire</th>
+                  <th>Monstres</th>
                   <th>Actions</th>
                 </tr>
               </thead>
@@ -68,6 +69,17 @@
                   </option>
                 <?php endforeach; ?>
               </select>
+            </div>
+          </div>
+          <div class="row mb-3">
+            <div class="col-md-12">
+              <label class="form-label">Monstres (max 3)</label>
+              <div id="monster-container">
+                <!-- Les sélecteurs de monstres seront ajoutés ici -->
+              </div>
+              <button type="button" class="btn btn-sm btn-success mt-2" id="add-monster-btn">
+                <i class="fas fa-plus"></i> Ajouter un monstre
+              </button>
             </div>
           </div>
           <div>
@@ -110,6 +122,15 @@
               <?php endforeach; ?>
             </select>
           </div>
+          <div class="mb-3">
+            <label class="form-label">Monstres (max 3)</label>
+            <div id="modal-monster-container">
+              <!-- Les sélecteurs de monstres seront ajoutés ici -->
+            </div>
+            <button type="button" class="btn btn-sm btn-success mt-2" id="modal-add-monster-btn">
+              <i class="fas fa-plus"></i> Ajouter un monstre
+            </button>
+          </div>
           <div class="modal-footer">
             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
             <button type="button" class="btn btn-primary" onclick="saveBattleTeam()">Enregistrer</button>
@@ -120,6 +141,120 @@
 </div>
 
 <script>
+  let monsterCount = 0;
+  let modalMonsterCount = 0;
+  const maxMonsters = 3;
+
+  // Fonction pour ajouter un sélecteur de monstre (formulaire de création)
+  function addMonsterSelector() {
+    if (monsterCount >= maxMonsters) {
+      Swal.fire({
+        title: 'Limite atteinte',
+        text: 'Vous ne pouvez ajouter que 3 monstres maximum',
+        icon: 'warning',
+        timer: 2000
+      });
+      return;
+    }
+
+    monsterCount++;
+    const monsterDiv = $(`
+      <div class="monster-selector mb-2" data-index="${monsterCount}">
+        <div class="input-group">
+          <select class="form-select" name="monsters[]" required>
+            <option value="">-- Sélectionner un monstre --</option>
+            <?php if(isset($monsters)): foreach ($monsters as $monster): ?>
+              <option value="<?= $monster->id ?>"><?= esc($monster->name) ?></option>
+            <?php endforeach; endif; ?>
+          </select>
+          <button type="button" class="btn btn-danger" onclick="removeMonsterSelector(${monsterCount})">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+      </div>
+    `);
+
+    $('#monster-container').append(monsterDiv);
+    updateAddButton();
+  }
+
+  // Fonction pour ajouter un sélecteur de monstre dans le modal
+  function addModalMonsterSelector(selectedMonsterId = '') {
+    if (modalMonsterCount >= maxMonsters) {
+      Swal.fire({
+        title: 'Limite atteinte',
+        text: 'Vous ne pouvez ajouter que 3 monstres maximum',
+        icon: 'warning',
+        timer: 2000
+      });
+      return;
+    }
+
+    modalMonsterCount++;
+    const monsterDiv = $(`
+      <div class="modal-monster-selector mb-2" data-index="${modalMonsterCount}">
+        <div class="input-group">
+          <select class="form-select" name="monsters[]" required>
+            <option value="">-- Sélectionner un monstre --</option>
+            <?php if(isset($monsters)): foreach ($monsters as $monster): ?>
+              <option value="<?= $monster->id ?>" ${selectedMonsterId == <?= $monster->id ?> ? 'selected' : ''}><?= esc($monster->name) ?></option>
+            <?php endforeach; endif; ?>
+          </select>
+          <button type="button" class="btn btn-danger" onclick="removeModalMonsterSelector(${modalMonsterCount})">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+      </div>
+    `);
+
+    $('#modal-monster-container').append(monsterDiv);
+    
+    // Sélectionner le monstre si spécifié
+    if (selectedMonsterId) {
+      $(`#modal-monster-container .modal-monster-selector[data-index="${modalMonsterCount}"] select`).val(selectedMonsterId);
+    }
+    
+    updateModalAddButton();
+  }
+
+  // Fonction pour retirer un sélecteur de monstre (formulaire)
+  window.removeMonsterSelector = function(index) {
+    $(`.monster-selector[data-index="${index}"]`).remove();
+    monsterCount--;
+    updateAddButton();
+  };
+
+  // Fonction pour retirer un sélecteur de monstre (modal)
+  window.removeModalMonsterSelector = function(index) {
+    $(`.modal-monster-selector[data-index="${index}"]`).remove();
+    modalMonsterCount--;
+    updateModalAddButton();
+  };
+
+  // Mettre à jour l'état du bouton d'ajout (formulaire)
+  function updateAddButton() {
+    if (monsterCount >= maxMonsters) {
+      $('#add-monster-btn').prop('disabled', true);
+    } else {
+      $('#add-monster-btn').prop('disabled', false);
+    }
+  }
+
+  // Mettre à jour l'état du bouton d'ajout (modal)
+  function updateModalAddButton() {
+    if (modalMonsterCount >= maxMonsters) {
+      $('#modal-add-monster-btn').prop('disabled', true);
+    } else {
+      $('#modal-add-monster-btn').prop('disabled', false);
+    }
+  }
+
+  // Event listeners pour les boutons d'ajout
+  $('#add-monster-btn').on('click', addMonsterSelector);
+  $('#modal-add-monster-btn').on('click', function() {
+    addModalMonsterSelector();
+  });
+
   $(document).ready(function() {
     // Initialisation de DataTables
     const table = $('#battleTeamTable').DataTable({
@@ -142,12 +277,30 @@
           data: 'id_user'
         },
         {
+          data: 'monsters',
+          orderable: false,
+          render: function(data, type, row) {
+            if (!data || data.length === 0) {
+              return '<span class="text-muted">Aucun monstre</span>';
+            }
+            let html = '<div class="d-flex gap-1">';
+            data.forEach(monster => {
+              const avatarUrl = monster.avatar ? base_url + monster.avatar : base_url + 'uploads/monsters/default.png';
+              html += `<img src="${avatarUrl}" alt="${monster.name}" 
+                       title="${monster.name}" style="width: 40px; height: 40px; object-fit: cover; border-radius: 4px;" />`;
+            });
+            html += '</div>';
+            return html;
+          }
+        },
+        {
           data: null,
           orderable: false,
           render: function(data, type, row) {
+            const monstersJson = JSON.stringify(row.monsters || []).replace(/"/g, '&quot;');
             return `
               <div class="btn-group" role="group">
-                <button onclick="showModal(${row.id},'${row.name}',${row.id_user})" class="btn btn-sm btn-warning" title="Modifier">
+                <button onclick='showModal(${row.id},"${row.name}",${row.id_user},${monstersJson})' class="btn btn-sm btn-warning" title="Modifier">
                   <i class="fas fa-edit"></i>
                 </button>
                 <button onclick="deleteBattleTeam(${row.id})" class="btn btn-sm btn-danger" title="Supprimer">
@@ -175,10 +328,23 @@
   const myModal = new bootstrap.Modal('#battleTeamModal');
 
   // Fonction pour afficher le modal avec toutes les données
-  function showModal(id, name, id_user) {
+  function showModal(id, name, id_user, monsters = []) {
     $('#modalBattleTeamId').val(id);
     $('#modalNameInput').val(name);
     $('#modalIdUserInput').val(id_user);
+    
+    // Réinitialiser le conteneur de monstres
+    $('#modal-monster-container').empty();
+    modalMonsterCount = 0;
+    
+    // Charger les monstres existants
+    if (monsters && monsters.length > 0) {
+      monsters.forEach(monster => {
+        addModalMonsterSelector(monster.id);
+      });
+    }
+    
+    updateModalAddButton();
     myModal.show();
   }
 
@@ -198,10 +364,18 @@
       return;
     }
 
-    // Utiliser FormData pour gérer les fichiers
+    // Utiliser FormData pour gérer les données
     let formData = new FormData();
     formData.append('name', name);
     formData.append('id_user', id_user);
+    
+    // Récupérer les monstres sélectionnés
+    $('#modal-monster-container select[name="monsters[]"]').each(function() {
+      const monsterId = $(this).val();
+      if (monsterId) {
+        formData.append('monsters[]', monsterId);
+      }
+    });
 
     $.ajax({
       url: '<?= base_url('/admin/equipe-bataille/save/') ?>' + id,
