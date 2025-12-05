@@ -32,7 +32,7 @@ class MediaModel extends Model
     protected $validationRules = [
         'file_path'   => 'required',
         'entity_id'   => 'required|numeric',
-        'entity_type' => 'required|in_list[user,settings,generation,monster_type]',
+        'entity_type' => 'required|in_list[user,settings,generation,monster_type,monster]',
     ];
 
     protected $validationMessages = [

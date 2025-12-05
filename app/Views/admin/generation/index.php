@@ -157,9 +157,10 @@
           data: null,
           orderable: false,
           render: function(data, type, row) {
+            const logoUrl = row.img_url ? '<?= base_url() ?>' + row.img_url : '<?= base_url('/assets/img/default.png') ?>';
             return `
                             <div class="btn-group" role="group">
-                                <button onclick="showModal(${row.id},'${row.name}')"  class="btn btn-sm btn-warning" title="Modifier">
+                                <button onclick="showModal(${row.id},'${row.name}','${logoUrl}')"  class="btn btn-sm btn-warning" title="Modifier">
                                     <i class="fas fa-edit"></i>
                                 </button>
                                 <button onclick="deleteGeneration(${row.id})" class="btn btn-sm btn-danger" title="Supprimer">
@@ -187,25 +188,10 @@
   const myModal = new bootstrap.Modal('#generationModal');
 
   // Fonction pour afficher le modal avec toutes les données
-  function showModal(id, name) {
+  function showModal(id, name, logoUrl) {
     $('#modalGenerationId').val(id);
     $('#modalNameInput').val(name);
-
-    // Charger le logo actuel via AJAX
-    $.ajax({
-      url: '<?= base_url('/admin/generation/get/') ?>' + id,
-      type: 'GET',
-      success: function(response) {
-        if (response.success && response.data) {
-          const logoUrl = response.data.img_url ? '<?= base_url() ?>' + response.data.img_url : '<?= base_url('/assets/img/default.png') ?>';
-          $('#modalLogoPreview').attr('src', logoUrl);
-        }
-      },
-      error: function() {
-        $('#modalLogoPreview').attr('src', '<?= base_url('/assets/img/default.png') ?>');
-      }
-    });
-
+    $('#modalLogoPreview').attr('src', logoUrl || '<?= base_url('/assets/img/default.png') ?>');
     myModal.show();
   }
 
