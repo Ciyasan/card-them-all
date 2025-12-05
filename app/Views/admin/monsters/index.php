@@ -26,8 +26,8 @@
       <div class="card">
         <div class="card-header d-flex justify-content-between align-items-center">
           <h5 class="card-title mb-0">Liste des monstres</h5>
-          <a href="<?= base_url('admin/monsters/form') ?>" class="btn btn-sm btn-outline-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Ajouter un monstre">
-            <i class="fas fa-plus"></i>
+          <a href="<?= base_url('admin/monstres/form') ?>" class="btn btn-sm btn-outline-info" data-bs-toggle="tooltip" data-bs-placement="top" title="Ajouter un monstre">
+            Créer un nouveau monstre
           </a>
         </div>
         <div class="card-body">
@@ -61,7 +61,7 @@
 <script>
   $(document).ready(function() {
     // Initialisation de DataTables
-    const table = $('#monsterTable').DataTable({
+    const table = $('#monstersTable').DataTable({
 
       processing: true,
       serverSide: true,
@@ -87,7 +87,7 @@
           orderable: false,
           searchable: false,
           render: function(data, type, row) {
-            const avatarUrl = data.img_url ? '<?= base_url() ?>' + data.img_url : '<?= base_url('/assets/img/default.png') ?>';
+            const avatarUrl = row.img_url ? '<?= base_url() ?>' + row.img_url : '<?= base_url('/assets/img/default.png') ?>';
             return '<img src="' + avatarUrl + '" alt="Avatar" class="rounded-circle menu-avatar" onerror="this.src=\'<?= base_url('/assets/img/default.png') ?>\';">';
           }
         },
@@ -103,7 +103,7 @@
           defaultContent: '-'
         },
         {
-          data: 'attack_points',
+          data: 'attack_power',
         },
         {
           data: 'health_points',
@@ -125,7 +125,7 @@
           searchable: false,
           render: function(data, type, row) {
             return `
-                        <a href="<?= base_url('admin/monsters/form/') ?>${row.id}" class="btn btn-sm btn-warning" title="Modifier">
+                        <a href="<?= base_url('admin/monstres/form/') ?>${row.id}" class="btn btn-sm btn-warning" title="Modifier">
                             <i class="fas fa-edit"></i>
                         </a>
                                 <button onclick="deleteMonster(${row.id})" class="btn btn-sm btn-danger" title="Supprimer">
@@ -178,10 +178,12 @@
                 text: response.message,
                 icon: 'success',
                 timer: 2000,
-                showConfirmButton: false
+                showConfirmButton: false,
+                willClose: () => {
+                  // Recharger la page quand le message se ferme
+                  location.reload();
+                }
               });
-              // Actualiser la table
-              refreshTable();
             } else {
               console.log(response.message)
               Swal.fire({

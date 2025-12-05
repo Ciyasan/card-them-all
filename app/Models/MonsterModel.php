@@ -101,9 +101,14 @@ class MonsterModel extends Model
                     'table' => 'monster_type',
                     'condition' => 'monster_type.id = monster.id_type',
                     'type' => 'left'
+                ],
+                [
+                    'table' => 'media',
+                    'condition' => 'media.entity_id = monster.id AND media.entity_type = \'monster\'',
+                    'type' => 'left'
                 ]
             ],
-            'select' => 'monster.*, rarity.name as rarity_name, monster_type.name as type_name',
+            'select' => 'monster.*, rarity.name as rarity_name, monster_type.name as type_name, media.file_path as img_url',
             'with_deleted' => false
         ];
     }

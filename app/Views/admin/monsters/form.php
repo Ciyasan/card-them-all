@@ -49,9 +49,9 @@
                   <select name="rarity" id="rarity" class="form-select" required>
                     <option value="" selected>Sélectionner la rareté</option>
                     <?php foreach ($rarities as $rarity): ?>
-                      <option value="<?= esc($rarity->id) ?>"
-                        <?= (old('rarity', $monster->id_rarity ?? '') == $rarity->id) ? 'selected' : '' ?>>
-                        <?= esc($rarity->name) ?>
+                      <option value="<?= esc($rarity['id']) ?>"
+                        <?= (old('rarity', $monster->id_rarity ?? '') == $rarity['id']) ? 'selected' : '' ?>>
+                        <?= esc($rarity['name']) ?>
                       </option>
                     <?php endforeach; ?>
                   </select>
@@ -60,9 +60,9 @@
                   <select name="type" id="type" class="form-select" required>
                     <option value="" selected>Sélectionner le type</option>
                     <?php foreach ($types as $type): ?>
-                      <option value="<?= esc($type->id) ?>"
-                        <?= (old('type', $monster->id_type ?? '') == $type->id) ? 'selected' : '' ?>>
-                        <?= esc($type->name) ?>
+                      <option value="<?= esc($type['id']) ?>"
+                        <?= (old('type', $monster->id_type ?? '') == $type['id']) ? 'selected' : '' ?>>
+                        <?= esc($type['name']) ?>
                       </option>
                     <?php endforeach; ?>
                   </select>
@@ -142,7 +142,7 @@
       <div class="row mb-3">
         <div class="col">
           <div class="d-flex justify-content-between">
-            <a href="<?= base_url('admin/monsters') ?>" class="btn btn-secondary btn-lg">
+            <a href="<?= base_url('admin/monstres') ?>" class="btn btn-secondary btn-lg">
               <i class="fas fa-arrow-left"></i> Annuler
             </a>
             <button type="submit" class="btn btn-lg btn-primary">
@@ -175,7 +175,7 @@
         }).then((result) => {
           if (result.isConfirmed) {
             $.ajax({
-              url: '<?= base_url('admin/monsters/delete-avatar/') ?>' + monsterId,
+              url: '<?= base_url('admin/monstres/delete-avatar/') ?>' + monsterId,
               type: 'POST',
               headers: {
                 'X-Requested-With': 'XMLHttpRequest'
