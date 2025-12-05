@@ -57,4 +57,51 @@ class BattleTeamModel extends Model
             'select' => 'battle_team.*'
         ];
     }
+
+    /**
+     * Surcharge de la méthode getPaginated pour inclure les monstres
+     */
+    public function getPaginated($start, $length, $searchValue, $orderColumnName, $orderDirection)
+    {
+        // Utiliser la logique du trait directement
+        $config = $this->getDataTableConfig();
+        $builder = $this->prepareBuilder();
+
+        // Applique la recherche
+        $this->applySearch($builder, $searchValue, $config['searchable_fields']);
+
+        // Applique le tri
+        if ($orderColumnName && $orderDirection) {
+            $builder->orderBy($orderColumnName, $orderDirection);
+        }
+
+        $builder->limit($length, $start);
+
+        $results = $builder->get()->getResultArray();
+        
+        // Enrichir chaque équipe avec ses monstres
+        foreach ($results as &$team) {
+            $team['monsters'] = $this->getTeamMonsters($team['id']);
+        }
+        
+        return $results;
+    }
+
+    /**
+     * Récupère les monstres d'une équipe avec leurs avatars
+     */
+    public function getTeamMonsters($teamId)
+    {
+        $db = \Config\Database::connect();
+        
+        $monsters = $db->table('battling_monster')
+            ->select('monster.id, monster.name, media.file_path as avatar')
+            ->join('monster', 'monster.id = battling_monster.id_monster')
+            ->join('media', 'media.entity_id = monster.id AND media.entity_type = "monster"', 'left')
+            ->where('battling_monster.id_battle_team', $teamId)
+            ->get()
+            ->getResultArray();
+        
+        return $monsters;
+    }
 }
