@@ -22,6 +22,17 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'gr
         $routes->post('delete-logo', 'Settings::deleteLogo');
     });
 
+    //Routes pour la gestion des monstres
+    $routes->group('monstres', ['filter' => 'group:admin'], function ($routes) {
+        $routes->get('/', 'Monster::index');
+        $routes->get('form', 'Monster::form');              // Création
+        $routes->get('form/(:num)', 'Monster::form/$1');    // Édition
+        $routes->post('save', 'Monster::save');             // Sauvegarde création
+        $routes->post('save/(:num)', 'Monster::save/$1');   // Sauvegarde mise à jour
+        $routes->post('delete', 'Monster::delete');         // Suppression AJAX
+        $routes->get('delete/(:num)', 'Monster::delete/$1'); // Suppression classique 
+    });
+    
     $routes->group('rarity', ['filter' => 'group:admin'], function ($routes) {
         $routes->get('/', 'Rarity::index');
         $routes->post('insert', 'Rarity::insert');

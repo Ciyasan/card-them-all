@@ -62,7 +62,7 @@ class Media extends Entity
      */
     public function isValidEntityType(): bool
     {
-        $validTypes = ['user', 'settings', 'generation'];
+        $validTypes = ['user', 'monster', 'booster', 'generation', 'settings'];
         return in_array($this->entity_type, $validTypes);
     }
 

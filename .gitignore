@@ -125,9 +125,5 @@ _modules/*
 /results/
 /phpunit*.xml
 
-#-------------------------
-# Personal Files
-#-------------------------
-#Images
-*.png
-*.jpg
+# Images
+/public/uploads/
