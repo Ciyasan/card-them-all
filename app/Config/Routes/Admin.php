@@ -83,4 +83,9 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'gr
         $routes->post('save', 'BattleType::save');
         $routes->post('delete/(:num)', 'BattleType::delete/$1');
     });
+
+    $routes->group('batailles', ['filter' => 'group:admin'], function ($routes) {
+        $routes->get('/', 'Battle::index');
+        $routes->post('delete/(:num)', 'Battle::delete/$1');
+    });
 });
