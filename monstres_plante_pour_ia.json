@@ -1,0 +1,279 @@
+{
+  "type": "Plante / Plant",
+  "format": "Les prompts incluent 'square format, 1:1 aspect ratio' pour générer des images carrées adaptées aux cartes",
+  "monstres": [
+    {
+      "id": 40,
+      "nom": "Plantule",
+      "rareté": "Commun",
+      "description": "Une jeune pousse pleine de vie",
+      "prompt_ia": "A young sprout full of life, cute plant seedling creature, green and bright colors, fresh leaves, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 41,
+      "nom": "Feuillard",
+      "rareté": "Commun",
+      "description": "Un buisson aux feuilles tranchantes",
+      "prompt_ia": "A bush with sharp cutting leaves, plant creature with blade-like foliage, green with sharp edges, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 42,
+      "nom": "Arbrisson",
+      "rareté": "Commun",
+      "description": "Un petit arbre combatif",
+      "prompt_ia": "A small fighting tree, combat-ready small tree creature, brown trunk with green leaves, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 43,
+      "nom": "Herbelin",
+      "rareté": "Commun",
+      "description": "Un brin d'herbe animé",
+      "prompt_ia": "An animated blade of grass, living grass strand creature, bright green grass, simple and cute, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 44,
+      "nom": "Gazonnix",
+      "rareté": "Commun",
+      "description": "Un tapis d'herbe verte",
+      "prompt_ia": "A green grass carpet creature, lawn patch being, lush green grass mat, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 45,
+      "nom": "Bourgeon",
+      "rareté": "Commun",
+      "description": "Un petit bourgeon timide",
+      "prompt_ia": "A small shy bud, tiny flower bud creature, green with pink tips, closed and timid, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 46,
+      "nom": "Florelin",
+      "rareté": "Commun",
+      "description": "Une fleur aux pétales colorés",
+      "prompt_ia": "A flower with colorful petals, blooming flower creature, multi-colored petals, bright and cheerful, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 47,
+      "nom": "Champinon",
+      "rareté": "Commun",
+      "description": "Un champignon espiègle",
+      "prompt_ia": "A mischievous mushroom, playful mushroom creature, spotted cap with cheerful face, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 48,
+      "nom": "Moussix",
+      "rareté": "Commun",
+      "description": "Une mousse verdoyante",
+      "prompt_ia": "A verdant moss, lush moss creature, soft green moss texture, fluffy appearance, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 49,
+      "nom": "Lianix",
+      "rareté": "Peu Commun",
+      "description": "Une liane rampante",
+      "prompt_ia": "A creeping vine, crawling vine creature, green tendrils extending, flexible plant, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 50,
+      "nom": "Lianos",
+      "rareté": "Peu Commun",
+      "description": "Des lianes étouffantes",
+      "prompt_ia": "Strangling vines, choking vine creature, thick green vines wrapping, powerful tendrils, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 51,
+      "nom": "Lianodonte",
+      "rareté": "Peu Commun",
+      "description": "Un monstre de lianes",
+      "prompt_ia": "A vine monster, massive vine beast, tangled vines forming creature, dark green with thorns, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 52,
+      "nom": "Florasaure",
+      "rareté": "Peu Commun",
+      "description": "Une créature fleurie",
+      "prompt_ia": "A flowery creature, dinosaur-like being covered in flowers, colorful blooms on body, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 53,
+      "nom": "Floradragon",
+      "rareté": "Peu Commun",
+      "description": "Un dragon de pétales",
+      "prompt_ia": "A petal dragon, dragon made of flower petals, wings of petals, colorful and delicate, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 54,
+      "nom": "Bambolin",
+      "rareté": "Peu Commun",
+      "description": "Un bambou flexible",
+      "prompt_ia": "A flexible bamboo, bendable bamboo creature, green bamboo stalks, tall and graceful, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 55,
+      "nom": "Bamborus",
+      "rareté": "Peu Commun",
+      "description": "Une forêt de bambous",
+      "prompt_ia": "A bamboo forest, multiple bamboo stalks creature, dense bamboo grove, zen atmosphere, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 56,
+      "nom": "Épinard",
+      "rareté": "Peu Commun",
+      "description": "Couvert d'épines défensives",
+      "prompt_ia": "Covered with defensive thorns, thorny plant creature, sharp spikes all over, protective appearance, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 57,
+      "nom": "Pétale",
+      "rareté": "Peu Commun",
+      "description": "Un tourbillon de pétales",
+      "prompt_ia": "A whirlwind of petals, swirling flower petals creature, colorful petals spinning, graceful movement, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 58,
+      "nom": "Verdoyant",
+      "rareté": "Rare",
+      "description": "Un esprit de la forêt",
+      "prompt_ia": "A forest spirit, mystical woodland being, green ethereal form, nature guardian, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 59,
+      "nom": "Arborex",
+      "rareté": "Rare",
+      "description": "Un arbre ancien combattant",
+      "prompt_ia": "An ancient fighting tree, old warrior tree creature, gnarled bark with strong branches, powerful presence, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 60,
+      "nom": "Arborius Rex",
+      "rareté": "Rare",
+      "description": "Le roi des arbres",
+      "prompt_ia": "The king of trees, majestic tree monarch, massive trunk with crown of leaves, regal tree being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 61,
+      "nom": "Roncier",
+      "rareté": "Rare",
+      "description": "Des ronces meurtrières",
+      "prompt_ia": "Murderous thorns, deadly bramble creature, sharp thorny vines, dangerous appearance, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 62,
+      "nom": "Épindrax",
+      "rareté": "Rare",
+      "description": "Un dragon d'épines",
+      "prompt_ia": "A thorn dragon, dragon covered in sharp spikes, green scales with thorns, fierce plant dragon, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 63,
+      "nom": "Frondus",
+      "rareté": "Rare",
+      "description": "Un feuillage dense et vivant",
+      "prompt_ia": "A dense living foliage, thick leafy creature, lush green canopy, abundant vegetation, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 64,
+      "nom": "Frondosaure",
+      "rareté": "Rare",
+      "description": "Un dinosaure végétal",
+      "prompt_ia": "A plant dinosaur, dinosaur made of vegetation, green leafy scales, prehistoric plant beast, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 65,
+      "nom": "Pollinus",
+      "rareté": "Rare",
+      "description": "Un nuage de pollen allergique",
+      "prompt_ia": "An allergic pollen cloud, floating pollen creature, yellow dust cloud, irritating presence, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 66,
+      "nom": "Botanis",
+      "rareté": "Rare",
+      "description": "L'essence botanique pure",
+      "prompt_ia": "Pure botanical essence, refined plant spirit, elegant green form, botanical perfection, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 67,
+      "nom": "Sylvain",
+      "rareté": "Épique",
+      "description": "Un gardien sylvestre",
+      "prompt_ia": "A sylvan guardian, forest protector creature, tree-like humanoid, wise woodland defender, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 68,
+      "nom": "Sylvanos",
+      "rareté": "Épique",
+      "description": "Le titan de la forêt",
+      "prompt_ia": "The forest titan, massive woodland giant, enormous tree being, powerful nature colossus, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 69,
+      "nom": "Sylvanoctis",
+      "rareté": "Épique",
+      "description": "Le seigneur suprême des forêts",
+      "prompt_ia": "The supreme forest lord, ultimate woodland ruler, ancient tree deity, majestic forest sovereign, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 70,
+      "nom": "Carnivora",
+      "rareté": "Épique",
+      "description": "Une plante carnivore géante",
+      "prompt_ia": "A giant carnivorous plant, huge venus flytrap creature, sharp teeth and trap jaws, menacing plant predator, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 71,
+      "nom": "Carnivorax",
+      "rareté": "Épique",
+      "description": "Un monstre végétal dévoreur",
+      "prompt_ia": "A devouring plant monster, massive carnivorous plant beast, multiple trap mouths, terrifying plant creature, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 72,
+      "nom": "Racinos",
+      "rareté": "Épique",
+      "description": "Des racines vivantes",
+      "prompt_ia": "Living roots, animated root creature, thick underground roots surfacing, earthy power, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 73,
+      "nom": "Racinoctis",
+      "rareté": "Épique",
+      "description": "Le titan racinaire",
+      "prompt_ia": "The root titan, massive root system being, enormous underground network, colossal root creature, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 74,
+      "nom": "Sporius",
+      "rareté": "Épique",
+      "description": "Une nuée de spores toxiques",
+      "prompt_ia": "A swarm of toxic spores, poisonous spore cloud creature, purple and green spores, hazardous mushroom being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 75,
+      "nom": "Verdamor",
+      "rareté": "Épique",
+      "description": "L'amour de la verdure incarné",
+      "prompt_ia": "The love of greenery incarnate, embodiment of plant life, beautiful green spirit, nature's love personified, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 76,
+      "nom": "Ygdrasyl",
+      "rareté": "Légendaire",
+      "description": "L'arbre monde",
+      "prompt_ia": "The world tree, cosmic tree deity, massive tree connecting worlds, legendary Yggdrasil, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 77,
+      "nom": "Gaia Prime",
+      "rareté": "Légendaire",
+      "description": "L'esprit originel de la nature",
+      "prompt_ia": "The original spirit of nature, primordial nature deity, earth mother being, legendary Gaia essence, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 78,
+      "nom": "Chloros Eternis",
+      "rareté": "Mythique",
+      "description": "Le dieu primordial de la végétation",
+      "prompt_ia": "The primordial god of vegetation, supreme plant deity, divine green entity, ultimate botanical being, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    }
+  ]
+}

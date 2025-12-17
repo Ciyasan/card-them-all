@@ -1,0 +1,279 @@
+{
+  "type": "Air / Wind",
+  "format": "Les prompts incluent 'square format, 1:1 aspect ratio' pour générer des images carrées adaptées aux cartes",
+  "monstres": [
+    {
+      "id": 274,
+      "nom": "Briselin",
+      "rareté": "Commun",
+      "description": "Une petite brise légère",
+      "prompt_ia": "A light gentle breeze, small wind creature, soft air currents, light blue and white, airy and delicate, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 275,
+      "nom": "Briseus",
+      "rareté": "Commun",
+      "description": "Un vent puissant",
+      "prompt_ia": "A powerful wind, strong wind creature, swirling air currents, blue and white gusts, forceful appearance, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 276,
+      "nom": "Briséthor",
+      "rareté": "Commun",
+      "description": "Une tornade dévastatrice",
+      "prompt_ia": "A devastating tornado, tornado creature, swirling vortex of air, destructive wind spiral, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 277,
+      "nom": "Plumix",
+      "rareté": "Commun",
+      "description": "Une plume volante",
+      "prompt_ia": "A flying feather, floating feather creature, white and light, graceful in the wind, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 278,
+      "nom": "Aviorix",
+      "rareté": "Commun",
+      "description": "Un oiseau du vent",
+      "prompt_ia": "A wind bird, aerial bird creature, flying with wind currents, light blue and white feathers, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 279,
+      "nom": "Courantin",
+      "rareté": "Commun",
+      "description": "Un courant d'air faible",
+      "prompt_ia": "A weak air current, gentle air flow creature, soft breeze, barely visible wind, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 280,
+      "nom": "Courantix",
+      "rareté": "Commun",
+      "description": "Un vent tourbillonnant",
+      "prompt_ia": "A swirling wind, whirlwind creature, spinning air currents, circular wind motion, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 281,
+      "nom": "Nuagix",
+      "rareté": "Commun",
+      "description": "Un petit nuage blanc",
+      "prompt_ia": "A small white cloud, cute cloud creature, fluffy white cloud, floating peacefully, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 282,
+      "nom": "Soufflis",
+      "rareté": "Commun",
+      "description": "Un souffle léger",
+      "prompt_ia": "A light breath, gentle breeze creature, soft air puff, barely there wind, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 283,
+      "nom": "Zéphix",
+      "rareté": "Peu Commun",
+      "description": "Le vent d'ouest",
+      "prompt_ia": "The west wind, western breeze creature, gentle wind from the west, light blue and white, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 284,
+      "nom": "Zéphyros",
+      "rareté": "Peu Commun",
+      "description": "Le maître du vent d'ouest",
+      "prompt_ia": "The master of the west wind, Zephyrus creature, powerful western wind deity, elegant wind being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 285,
+      "nom": "Zéphyrodonte",
+      "rareté": "Peu Commun",
+      "description": "Le dragon des vents",
+      "prompt_ia": "The dragon of winds, wind dragon creature, dragon made of air currents, flowing wind form, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 286,
+      "nom": "Cyclis",
+      "rareté": "Peu Commun",
+      "description": "Un petit cyclone",
+      "prompt_ia": "A small cyclone, mini cyclone creature, spinning wind vortex, compact storm, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 287,
+      "nom": "Cyclonis",
+      "rareté": "Peu Commun",
+      "description": "Un cyclone dévastateur",
+      "prompt_ia": "A devastating cyclone, powerful cyclone creature, massive spinning storm, destructive wind spiral, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 288,
+      "nom": "Faucorin",
+      "rareté": "Peu Commun",
+      "description": "Un faucon du vent",
+      "prompt_ia": "A wind falcon, wind hawk creature, sleek bird with air currents, fast and graceful, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 289,
+      "nom": "Faucorius",
+      "rareté": "Peu Commun",
+      "description": "Le seigneur faucon",
+      "prompt_ia": "The lord falcon, falcon lord creature, majestic hawk with wind powers, aerial predator, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 290,
+      "nom": "Ventorus",
+      "rareté": "Peu Commun",
+      "description": "Un vent violent",
+      "prompt_ia": "A violent wind, fierce wind creature, powerful gusts, aggressive air currents, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 291,
+      "nom": "Bourrasque",
+      "rareté": "Peu Commun",
+      "description": "Une bourrasque soudaine",
+      "prompt_ia": "A sudden gust, sudden squall creature, quick burst of wind, unexpected air blast, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 292,
+      "nom": "Tempestus",
+      "rareté": "Rare",
+      "description": "L'esprit de la tempête",
+      "prompt_ia": "The spirit of the storm, tempest spirit creature, storm embodiment, swirling clouds and wind, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 293,
+      "nom": "Tempestior",
+      "rareté": "Rare",
+      "description": "Le seigneur de la tempête",
+      "prompt_ia": "The lord of the storm, storm lord creature, commanding storms and winds, powerful weather deity, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 294,
+      "nom": "Tempestagon",
+      "rareté": "Rare",
+      "description": "Le dragon des tempêtes",
+      "prompt_ia": "The dragon of storms, storm dragon creature, dragon made of tempest, wind and clouds combined, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 295,
+      "nom": "Aquilus",
+      "rareté": "Rare",
+      "description": "Un aigle majestueux",
+      "prompt_ia": "A majestic eagle, regal eagle creature, powerful wings, king of the skies, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 296,
+      "nom": "Aquilonis",
+      "rareté": "Rare",
+      "description": "Le roi des cieux",
+      "prompt_ia": "The king of the heavens, sky king eagle, supreme aerial ruler, majestic bird deity, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 297,
+      "nom": "Tornadus",
+      "rareté": "Rare",
+      "description": "Une tornade furieuse",
+      "prompt_ia": "A furious tornado, raging tornado creature, violent wind spiral, terrifying twister, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 298,
+      "nom": "Tornadior",
+      "rareté": "Rare",
+      "description": "Le maître des tornades",
+      "prompt_ia": "The master of tornadoes, tornado master creature, controlling multiple twisters, supreme wind vortex, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 299,
+      "nom": "Sirocco",
+      "rareté": "Rare",
+      "description": "Le vent du désert",
+      "prompt_ia": "The desert wind, sirocco wind creature, hot dry wind, sand and air combined, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 300,
+      "nom": "Mistral",
+      "rareté": "Rare",
+      "description": "Le vent du nord",
+      "prompt_ia": "The north wind, mistral creature, cold northern breeze, powerful mountain wind, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 301,
+      "nom": "Ouragix",
+      "rareté": "Épique",
+      "description": "Un ouragan naissant",
+      "prompt_ia": "A nascent hurricane, forming hurricane creature, swirling storm system, beginning of destruction, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 302,
+      "nom": "Ouragius",
+      "rareté": "Épique",
+      "description": "Un ouragan dévastateur",
+      "prompt_ia": "A devastating hurricane, massive hurricane creature, enormous storm system, total destruction, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 303,
+      "nom": "Ouragoctis",
+      "rareté": "Épique",
+      "description": "Le dieu des ouragans",
+      "prompt_ia": "The god of hurricanes, hurricane deity, supreme storm being, controlling all hurricanes, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 304,
+      "nom": "Phénixis Aéris",
+      "rareté": "Épique",
+      "description": "Le phénix du vent",
+      "prompt_ia": "The wind phoenix, air phoenix creature, bird made of wind currents, ethereal flying being, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 305,
+      "nom": "Phénixis Rex",
+      "rareté": "Épique",
+      "description": "Le roi phénix céleste",
+      "prompt_ia": "The celestial phoenix king, supreme wind phoenix, majestic air bird deity, eternal flying being, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 306,
+      "nom": "Ventopex",
+      "rareté": "Épique",
+      "description": "Le sommet du vent",
+      "prompt_ia": "The apex of wind, wind summit being, highest point of air currents, peak wind power, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 307,
+      "nom": "Ventorex",
+      "rareté": "Épique",
+      "description": "Le roi des vents",
+      "prompt_ia": "The king of winds, wind king deity, ruler of all air currents, supreme wind monarch, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 308,
+      "nom": "Typhonis",
+      "rareté": "Épique",
+      "description": "Le typhon destructeur",
+      "prompt_ia": "The destructive typhoon, typhoon creature, massive Pacific storm, devastating wind and rain, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 309,
+      "nom": "Aetherion",
+      "rareté": "Épique",
+      "description": "L'esprit de l'éther",
+      "prompt_ia": "The spirit of ether, ethereal air being, upper atmosphere entity, cosmic wind spirit, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 310,
+      "nom": "Éole",
+      "rareté": "Légendaire",
+      "description": "Le dieu des vents",
+      "prompt_ia": "The god of winds, Aeolus deity, Greek wind god, master of all winds, legendary epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 311,
+      "nom": "Fujin",
+      "rareté": "Légendaire",
+      "description": "Le dieu japonais du vent",
+      "prompt_ia": "The Japanese god of wind, Fujin deity, wind bag carrier, powerful Japanese wind deity, legendary epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 312,
+      "nom": "Ventus Primordialis",
+      "rareté": "Mythique",
+      "description": "Le premier souffle de vie, le vent originel",
+      "prompt_ia": "The first breath of life the original wind, primordial air deity, cosmic first breeze, birth of all air, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    }
+  ]
+}

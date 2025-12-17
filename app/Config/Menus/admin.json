@@ -17,7 +17,7 @@
       },
       "Types": {
         "title": "Types de monstres",
-        "url": "/admin/types-monstre",
+        "url": "/admin/types-monstres",
         "icon": "fas fa-shapes"
       },
       "Raretés": {

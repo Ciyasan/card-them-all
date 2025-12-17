@@ -1,0 +1,279 @@
+{
+  "type": "Électrique / Electric",
+  "format": "Les prompts incluent 'square format, 1:1 aspect ratio' pour générer des images carrées adaptées aux cartes",
+  "monstres": [
+    {
+      "id": 235,
+      "nom": "Voltix",
+      "rareté": "Commun",
+      "description": "Une petite décharge électrique",
+      "prompt_ia": "A small electric discharge, tiny lightning spark creature, yellow and blue electricity, cute electric being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 236,
+      "nom": "Voltron",
+      "rareté": "Commun",
+      "description": "Un courant électrique puissant",
+      "prompt_ia": "A powerful electric current, strong electricity creature, flowing electric energy, yellow and white bolts, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 237,
+      "nom": "Voltaris",
+      "rareté": "Commun",
+      "description": "Une tempête électrique",
+      "prompt_ia": "An electric storm, electrical storm creature, swirling lightning, thunder and electricity, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 238,
+      "nom": "Étinclair",
+      "rareté": "Commun",
+      "description": "Une étincelle vive",
+      "prompt_ia": "A bright spark, lively spark creature, golden sparkle with energy trail, quick and energetic, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 239,
+      "nom": "Éclairius",
+      "rareté": "Commun",
+      "description": "Un éclair foudroyant",
+      "prompt_ia": "A striking lightning bolt, lightning bolt creature, jagged electric beam, powerful strike, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 240,
+      "nom": "Pikabot",
+      "rareté": "Commun",
+      "description": "Un robot électrique miniature",
+      "prompt_ia": "A miniature electric robot, small electric robot creature, metallic with electric sparks, cute mechanical being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 241,
+      "nom": "Électrobot",
+      "rareté": "Commun",
+      "description": "Un robot chargé d'électricité",
+      "prompt_ia": "An electricity-charged robot, electric robot creature, glowing with energy, mechanical with lightning, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 242,
+      "nom": "Ampoule",
+      "rareté": "Commun",
+      "description": "Une ampoule électrique animée",
+      "prompt_ia": "An animated light bulb, living lightbulb creature, glowing with electricity, bright and cheerful, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 243,
+      "nom": "Statix",
+      "rareté": "Commun",
+      "description": "Une charge statique",
+      "prompt_ia": "A static charge, static electricity creature, crackling energy, electric field around it, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 244,
+      "nom": "Foudrin",
+      "rareté": "Peu Commun",
+      "description": "Un esprit de foudre",
+      "prompt_ia": "A thunder spirit, lightning spirit creature, ethereal electric form, yellow and white energy, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 245,
+      "nom": "Foudros",
+      "rareté": "Peu Commun",
+      "description": "Un coup de foudre dévastateur",
+      "prompt_ia": "A devastating lightning strike, powerful thunderbolt creature, massive electric discharge, destructive energy, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 246,
+      "nom": "Foudragor",
+      "rareté": "Peu Commun",
+      "description": "Un dragon de foudre",
+      "prompt_ia": "A thunder dragon, lightning dragon creature, dragon made of electricity, yellow scales with bolts, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 247,
+      "nom": "Plasma",
+      "rareté": "Peu Commun",
+      "description": "Une boule de plasma",
+      "prompt_ia": "A plasma ball, plasma orb creature, glowing ball of energy, purple and blue plasma, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 248,
+      "nom": "Plasmor",
+      "rareté": "Peu Commun",
+      "description": "Une tempête de plasma",
+      "prompt_ia": "A plasma storm, plasma storm creature, swirling plasma energy, purple, blue and white, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 249,
+      "nom": "Magnéto",
+      "rareté": "Peu Commun",
+      "description": "Un champ magnétique vivant",
+      "prompt_ia": "A living magnetic field, magnetic force creature, blue and red magnetic waves, invisible force made visible, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 250,
+      "nom": "Magnétis",
+      "rareté": "Peu Commun",
+      "description": "Le maître du magnétisme",
+      "prompt_ia": "The master of magnetism, magnetic master creature, controlling metal and electricity, powerful magnetic aura, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 251,
+      "nom": "Courriel",
+      "rareté": "Peu Commun",
+      "description": "Un courant électrique continu",
+      "prompt_ia": "A continuous electric current, steady current creature, flowing electricity stream, constant electric flow, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 252,
+      "nom": "Généralis",
+      "rareté": "Peu Commun",
+      "description": "Un générateur vivant",
+      "prompt_ia": "A living generator, generator creature, producing endless electricity, mechanical and electric, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 253,
+      "nom": "Électrus",
+      "rareté": "Rare",
+      "description": "L'incarnation de l'électricité",
+      "prompt_ia": "The incarnation of electricity, electric embodiment, humanoid electric form, pure electrical energy, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 254,
+      "nom": "Électron",
+      "rareté": "Rare",
+      "description": "Le titan électrique",
+      "prompt_ia": "The electric titan, electric giant creature, massive being of lightning, overwhelming electric power, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 255,
+      "nom": "Électragon",
+      "rareté": "Rare",
+      "description": "Le dragon électrique suprême",
+      "prompt_ia": "The supreme electric dragon, ultimate lightning dragon, majestic electric dragon, yellow and blue with crackling energy, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 256,
+      "nom": "Oragius",
+      "rareté": "Rare",
+      "description": "L'esprit de l'orage",
+      "prompt_ia": "The spirit of the storm, thunderstorm spirit creature, dark clouds with lightning, storm embodiment, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 257,
+      "nom": "Oragedon",
+      "rareté": "Rare",
+      "description": "Le seigneur de l'orage",
+      "prompt_ia": "The lord of the storm, storm lord creature, commanding thunder and lightning, powerful storm deity, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 258,
+      "nom": "Teslor",
+      "rareté": "Rare",
+      "description": "Une bobine Tesla vivante",
+      "prompt_ia": "A living Tesla coil, Tesla coil creature, electric coils generating arcs, scientific electric being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 259,
+      "nom": "Teslaris",
+      "rareté": "Rare",
+      "description": "Le maître de l'énergie",
+      "prompt_ia": "The master of energy, energy master creature, controlling all forms of electricity, supreme electric being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 260,
+      "nom": "Ampérus",
+      "rareté": "Rare",
+      "description": "La mesure du courant incarnée",
+      "prompt_ia": "The measurement of current incarnate, amperage embodiment, scientific electric concept alive, precise electric being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 261,
+      "nom": "Ionix",
+      "rareté": "Rare",
+      "description": "Une ionisation vivante",
+      "prompt_ia": "A living ionization, ion creature, charged particles glowing, electric chemistry being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 262,
+      "nom": "Fulguris",
+      "rareté": "Épique",
+      "description": "La fulgurance incarnée",
+      "prompt_ia": "Fulguration incarnate, lightning flash embodiment, instant electric strike, blinding speed and power, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 263,
+      "nom": "Fulgurion",
+      "rareté": "Épique",
+      "description": "Le titan fulgurant",
+      "prompt_ia": "The fulgurant titan, lightning titan being, enormous electric entity, devastating electric power, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 264,
+      "nom": "Fulguroctis",
+      "rareté": "Épique",
+      "description": "Le dieu de la fulgurance",
+      "prompt_ia": "The god of fulguration, lightning deity, divine electric being, ultimate flash power, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 265,
+      "nom": "Tonitrus",
+      "rareté": "Épique",
+      "description": "Le tonnerre vivant",
+      "prompt_ia": "The living thunder, thunder embodiment creature, sound and lightning combined, roaring electric being, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 266,
+      "nom": "Tonitrax",
+      "rareté": "Épique",
+      "description": "Le maître du tonnerre",
+      "prompt_ia": "The master of thunder, thunder master deity, commanding thunderclaps and lightning, supreme storm being, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 267,
+      "nom": "Zéphyrus Volt",
+      "rareté": "Épique",
+      "description": "Le vent électrifié",
+      "prompt_ia": "The electrified wind, electric wind creature, wind and lightning combined, charged air currents, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 268,
+      "nom": "Zéphyrus Magnus",
+      "rareté": "Épique",
+      "description": "La tempête électrique ultime",
+      "prompt_ia": "The ultimate electric storm, supreme electric tempest, massive storm with endless lightning, ultimate electric weather, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 269,
+      "nom": "Voltaïque",
+      "rareté": "Épique",
+      "description": "La tension pure",
+      "prompt_ia": "Pure voltage, voltage embodiment creature, raw electric potential, pure electric tension, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 270,
+      "nom": "Energis Prime",
+      "rareté": "Épique",
+      "description": "L'énergie primordiale",
+      "prompt_ia": "Primordial energy, primeval electric energy being, first spark of electricity, origin of all power, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 271,
+      "nom": "Zeus",
+      "rareté": "Légendaire",
+      "description": "Le dieu de la foudre et du tonnerre",
+      "prompt_ia": "The god of lightning and thunder, Zeus deity, Greek god with thunderbolts, supreme sky god, legendary epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 272,
+      "nom": "Raijin",
+      "rareté": "Légendaire",
+      "description": "Le dieu japonais du tonnerre",
+      "prompt_ia": "The Japanese god of thunder, Raijin deity, thunder drums and lightning, powerful Japanese storm god, legendary epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 273,
+      "nom": "Fulmen Primordius",
+      "rareté": "Mythique",
+      "description": "L'éclair originel, la première étincelle de l'univers",
+      "prompt_ia": "The original lightning first spark of the universe, primordial thunder deity, cosmic first electricity, birth of all energy, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    }
+  ]
+}
