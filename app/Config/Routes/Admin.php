@@ -22,6 +22,7 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'gr
         $routes->post('delete-logo', 'Settings::deleteLogo');
     });
 
+    //Routes pour la gestion des monstres
     $routes->group('monstres', ['filter' => 'group:admin'], function ($routes) {
         $routes->get('/', 'Monster::index');
         $routes->get('form', 'Monster::form');              // Création
@@ -29,9 +30,9 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'gr
         $routes->post('save', 'Monster::save');             // Sauvegarde création
         $routes->post('save/(:num)', 'Monster::save/$1');   // Sauvegarde mise à jour
         $routes->post('delete', 'Monster::delete');         // Suppression AJAX
-        $routes->get('delete/(:num)', 'Monster::delete/$1'); // Suppression classique
+        $routes->get('delete/(:num)', 'Monster::delete/$1'); // Suppression classique 
     });
-
+    
     $routes->group('rarity', ['filter' => 'group:admin'], function ($routes) {
         $routes->get('/', 'Rarity::index');
         $routes->post('insert', 'Rarity::insert');
@@ -41,17 +42,13 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'gr
 
     $routes->group('types-monstres', ['filter' => 'group:admin'], function($routes) {
         $routes->get('/', 'MonsterType::index');
-        $routes->get('create', 'MonsterType::create');
-        $routes->post('edit', 'MonsterType::edit');
+        $routes->get('form', 'MonsterType::form');
         $routes->get('edit/(:num)', 'MonsterType::edit/$1');
-        $routes->post('store', 'MonsterType::store');
+        $routes->post('insert', 'MonsterType::insert');
         $routes->post('update', 'MonsterType::update');
-        $routes->post('update/(:num)', 'MonsterType::update/$1');
-        $routes->post('saveEffectiveness', 'MonsterType::saveEffectiveness');
         $routes->post('delete', 'MonsterType::delete');
-        $routes->post('deleteImage', 'MonsterType::deleteImage');
     });
-
+});
     $routes->group('generation', ['filter' => 'group:admin'], function ($routes) {
         $routes->get('/', 'Generation::index');
         $routes->post('save/(:num)', 'Generation::save/$1');
@@ -66,26 +63,3 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'gr
         $routes->post('save', 'BattleTeam::save');
         $routes->post('delete/(:num)', 'BattleTeam::delete/$1');
     });
-
-    $routes->group('boosters', ['filter' => 'group:admin'], function ($routes) {
-        $routes->get('/', 'Booster::index');
-        $routes->get('form', 'Booster::form');
-        $routes->get('form/(:num)', 'Booster::form/$1');
-        $routes->post('save', 'Booster::save');
-        $routes->post('save/(:num)', 'Booster::save/$1');
-        $routes->post('delete/(:num)', 'Booster::delete/$1');
-        $routes->get('delete/(:num)', 'Booster::delete/$1');
-    });
-
-    $routes->group('types-batailles', ['filter' => 'group:admin'], function ($routes) {
-        $routes->get('/', 'BattleType::index');
-        $routes->post('save/(:num)', 'BattleType::save/$1');
-        $routes->post('save', 'BattleType::save');
-        $routes->post('delete/(:num)', 'BattleType::delete/$1');
-    });
-
-    $routes->group('batailles', ['filter' => 'group:admin'], function ($routes) {
-        $routes->get('/', 'Battle::index');
-        $routes->post('delete/(:num)', 'Battle::delete/$1');
-    });
-});
