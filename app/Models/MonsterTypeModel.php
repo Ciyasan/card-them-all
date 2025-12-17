@@ -48,4 +48,37 @@ class MonsterTypeModel extends Model
     protected $afterFind      = [];
     protected $beforeDelete   = [];
     protected $afterDelete    = [];
+
+    public function getAllTypes(){
+        $this->select('monster_type.id, name, color, media.file_path as logo');
+        $this->join('media', 'media.entity_id = monster_type.id AND media.entity_type = "monster_type"', 'left');
+        return $this->findAll();
+    }
+
+    public function getTypeWithEffectiveness(int $id): ?array{$type = $this->find($id);
+        if (!$type) {
+            return null;}
+
+        $effectivenessModel = new TypeEffectivenessModel();
+
+        // RÃ©cupÃ©rer les forces (attaque x1.5)
+        $type['strengths'] = $effectivenessModel
+            ->select('type_effectiveness., monster_type.name as defending_name')
+            ->join('monster_type', 'monster_type.id = type_effectiveness.id_defending_type')
+            ->where('id_attacking_type', $id)
+            ->where('multiplier', 1.5)
+            ->findAll();
+
+        // RÃ©cupÃ©rer les faiblesses (attaque x0.5)
+        $type['weaknesses'] = $effectivenessModel
+            ->select('type_effectiveness., monster_type.name as defending_name')
+            ->join('monster_type', 'monster_type.id = type_effectiveness.id_defending_type')
+            ->where('id_attacking_type', $id)
+            ->where('multiplier', 0.5)
+            ->findAll();
+
+        return $type;
+    }
+
+    
 }

@@ -1,5 +1,4 @@
 <?php
-// app/Controllers/Admin/MonsterType.php
 
 namespace App\Controllers\Admin;
 
@@ -8,483 +7,277 @@ use CodeIgniter\HTTP\ResponseInterface;
 
 class MonsterType extends AdminController
 {
-    protected $breadcrumb = [['text' => 'Dashboard', 'url' => '/admin/dashboard']];
 
     public function index()
     {
+        $alltypes =model('MonsterTypeModel')->getAllTypes();
+        foreach($alltypes as & $type){
+            $type['effectiveness'] = model('TypeEffectivenessModel')->getEffectivenessByAttackingId($type['id']);
+        }   
         $data = [
             'title' => 'Liste des types de monstres',
+            'alltypes' => $alltypes,
+        
         ];
-        $this->addBreadcrumb('Types de monstres', '');
+//        echo "<pre>";print_r($data);"</pre>";die;
         return $this->render('admin/types-monstres/index', $data);
     }
 
-    /**
-     * Récupère les détails d'un type avec ses efficacités (AJAX)
-     */
-    public function get($id)
+    public function form()
     {
-        if (!$this->request->isAJAX()) {
-            return $this->response->setStatusCode(403)->setJSON([
-                'success' => false,
-                'message' => 'Requête non autorisée'
-            ]);
-        }
-
-        $mtm = model('MonsterTypeModel');
-        $mm = model('MediaModel');
-
-        $type = $mtm->getTypeWithEffectiveness($id);
-
-        if (!$type) {
-            return $this->response->setJSON([
-                'success' => false,
-                'message' => 'Type non trouvé'
-            ]);
-        }
-
-        // Récupérer l'image
-        $logo = $mm->getEntityLogo($id, 'monster_type');
-        $type['image_url'] = $logo ? $logo->file_path : null;
-
-        return $this->response->setJSON([
-            'success' => true,
-            'data' => $type
-        ]);
+        $data = [
+            'title'    => 'Créer un type de monstre',
+            'types' => model('MonsterTypeModel')->getAllTypes(),
+        ];
+        return $this->render('admin/types-monstres/form', $data);
     }
 
-    /**
-     * Affiche la page de modification avec les efficacités
-     */
     public function edit($id)
     {
         $mtm = model('MonsterTypeModel');
-        $type = $mtm->getTypeWithEffectiveness($id);
-
-        if (!$type) {
-            throw \CodeIgniter\Exceptions\PageNotFoundException::forPageNotFound();
-        }
-
-        // Récupérer tous les types pour les selects
-        $allTypes = $mtm->findAll();
-
-        $data = [
-            'title' => 'Modifier le type : ' . $type['name'],
-            'type' => $type,
-            'all_types' => $allTypes
-        ];
-
-        $this->addBreadcrumb('Types de monstres', '/admin/types-monstres');
-        $this->addBreadcrumb('Modifier', '');
-
-        return $this->render('admin/types-monstres/edit', $data);
-    }
-
-    /**
-     * Sauvegarde les efficacités d'un type (AJAX)
-     */
-    public function saveEffectiveness($typeId)
-    {
-        if (!$this->request->isAJAX()) {
-            return $this->response->setStatusCode(403)->setJSON([
-                'success' => false,
-                'message' => 'Requête non autorisée'
-            ]);
-        }
-
-        $tem = model('TypeEffectivenessModel');
-        $data = $this->request->getJSON(true);
-
-        $db = \Config\Database::connect();
-        $db->transStart();
-
-        try {
-            // Supprimer les anciennes efficacités pour ce type
-            $db->table('type_effectiveness')
-                ->where('id_attacking_type', $typeId)
-                ->orWhere('id_defending_type', $typeId)
-                ->delete();
-
-            // Insérer les nouvelles efficacités
-            if (!empty($data['effectiveness'])) {
-                foreach ($data['effectiveness'] as $eff) {
-                    $db->table('type_effectiveness')->insert([
-                        'id_attacking_type' => $eff['attacking_type'],
-                        'id_defending_type' => $eff['defending_type'],
-                        'multiplier' => $eff['multiplier']
-                    ]);
-                }
-            }
-
-            $db->transComplete();
-
-            if ($db->transStatus() === false) {
-                return $this->response->setJSON([
-                    'success' => false,
-                    'message' => 'Erreur lors de la sauvegarde'
-                ]);
-            }
-
-            return $this->response->setJSON([
-                'success' => true,
-                'message' => 'Efficacités sauvegardées avec succès'
-            ]);
-
-        } catch (\Exception $e) {
-            $db->transRollback();
-            log_message('error', 'Erreur saveEffectiveness: ' . $e->getMessage());
-
-            return $this->response->setJSON([
-                'success' => false,
-                'message' => 'Erreur: ' . $e->getMessage()
-            ]);
-        }
-    }
-
-    /**
-     * Supprime un type de monstre
-     */
-    public function delete($id)
-    {
-        if (!$this->request->isAJAX()) {
-            return $this->response->setStatusCode(403)->setJSON([
-                'success' => false,
-                'message' => 'Requête non autorisée'
-            ]);
-        }
-
-        $mtm = model('MonsterTypeModel');
-        $mm = model('MediaModel');
-        $monsterModel = model('MonsterModel');
-
         $type = $mtm->find($id);
 
         if (!$type) {
-            return $this->response->setJSON([
-                'success' => false,
-                'message' => 'Type non trouvé'
-            ]);
+            $this->error('Type non trouvé.');
+            return redirect()->to('/admin/types-monstres');
         }
 
-        // Vérifier qu'aucun monstre n'utilise ce type
-        $monstersWithType = $monsterModel->where('id_type', $id)->countAllResults();
+        // Récupérer l'image associée
+        $mediaModel = model('MediaModel');
+        $media = $mediaModel->where('entity_type', 'monster_type')
+                            ->where('entity_id', $id)
+                            ->first();
 
-        if ($monstersWithType > 0) {
-            return $this->response->setJSON([
-                'success' => false,
-                'message' => "Impossible de supprimer ce type car {$monstersWithType} monstre(s) l'utilise(nt)."
-            ]);
+        if ($media) {
+            $type['logo'] = is_array($media) ? $media['file_path'] : $media->file_path;
         }
 
-        $db = \Config\Database::connect();
-        $db->transStart();
+        // Récupérer les efficacités (forces et faiblesses)
+        $effectivenessModel = model('TypeEffectivenessModel');
 
-        try {
-            // Supprimer l'image si elle existe
-            if ($mm->hasEntityLogo($id, 'monster_type')) {
-                $mm->deleteEntityLogo($id, 'monster_type');
-            }
+        $type['strengths'] = $effectivenessModel
+            ->where('id_attacking_type', $id)
+            ->where('multiplier', 1.5)
+            ->findAll();
 
-            // Supprimer les efficacités liées (CASCADE devrait le faire, mais on force)
-            $db->table('type_effectiveness')
-                ->where('id_attacking_type', $id)
-                ->orWhere('id_defending_type', $id)
-                ->delete();
-
-            // Supprimer le type
-            $mtm->delete($id);
-
-            $db->transComplete();
-
-            if ($db->transStatus() === false) {
-                return $this->response->setJSON([
-                    'success' => false,
-                    'message' => 'Erreur lors de la suppression'
-                ]);
-            }
-
-            return $this->response->setJSON([
-                'success' => true,
-                'message' => 'Type supprimé avec succès'
-            ]);
-
-        } catch (\Exception $e) {
-            $db->transRollback();
-            log_message('error', 'Erreur delete type: ' . $e->getMessage());
-
-            return $this->response->setJSON([
-                'success' => false,
-                'message' => 'Erreur: ' . $e->getMessage()
-            ]);
-        }
-    }
-    ### 3. **Mettre à jour le Contrôleur avec les méthodes create, store et update**
-
-    public function create()
-    {
-        $mtm = model('MonsterTypeModel');
-        $allTypes = $mtm->findAll();
+        $type['weaknesses'] = $effectivenessModel
+            ->where('id_attacking_type', $id)
+            ->where('multiplier', 0.5)
+            ->findAll();
 
         $data = [
-            'title' => 'Créer un type de monstre',
-            'all_types' => $allTypes
+            'title' => 'Modifier un type de monstre',
+            'type' => $type,
+            'types' => $mtm->getAllTypes(),
         ];
 
-        $this->addBreadcrumb('Types de monstres', '/admin/types-monstres');
-        $this->addBreadcrumb('Créer', '');
-
-        return $this->render('admin/types-monstres/create', $data);
+        return $this->render('admin/types-monstres/form', $data);
     }
-
-    /**
-     * Enregistre un nouveau type
-     */
-    public function store()
+    public function insert()
     {
-        helper('medias');
         $mtm = model('MonsterTypeModel');
+        $mm  = model('MediaModel');
+        $tem = model('TypeEffectivenessModel');
 
         // Validation
         $rules = [
-            'name' => 'required|max_length[255]|is_unique[monster_type.name]',
-            'color' => 'required|max_length[7]|regex_match[/^#[0-9A-Fa-f]{6}$/]',
-            'image' => 'permit_empty|max_size[image,2048]|is_image[image]'
+            'name'  => 'required|max_length[255]|is_unique[monster_type.name]',
+            'color' => 'required|regex_match[/^#[0-9A-Fa-f]{6}$/]',
+            'image' => 'uploaded[image]|max_size[image,2048]|is_image[image]',
         ];
 
         if (!$this->validate($rules)) {
-            foreach ($this->validator->getErrors() as $error) {
-                $this->error($error);
-            }
-            return redirect()->back()->withInput();
+            return redirect()->back()->withInput()->with('errors', $this->validator->getErrors());
         }
 
-        $data = [
-            'name' => $this->request->getPost('name'),
-            'color' => $this->request->getPost('color')
-        ];
+        // Collecte des données
+        $name  = (string) $this->request->getPost('name');
+        $color = (string) $this->request->getPost('color');
 
-        $db = \Config\Database::connect();
-        $db->transStart();
+        $strengths  = $this->request->getPost('strengths') ?? [];
+        $weaknesses = $this->request->getPost('weaknesses') ?? [];
+
+        $image = $this->request->getFile('image');
 
         try {
-            // Créer le type
-            $typeId = $mtm->insert($data, true);
+            // 1. Insert monster_type
+            $typeId = $mtm->insert([
+                'name'  => $name,
+                'color' => $color,
+            ], true);
 
             if (!$typeId) {
-                throw new \Exception('Erreur lors de la création du type');
+                $details = $mtm->errors();
+                throw new \Exception('Insertion monster_type impossible' . (!empty($details) ? ' : ' . implode(' | ', $details) : ''));
             }
 
-            // Gérer l'upload de l'image
-            $imageFile = $this->request->getFile('image');
-            if ($imageFile && $imageFile->isValid() && !$imageFile->hasMoved()) {
-                $mediaData = [
-                    'entity_id' => $typeId,
-                    'entity_type' => 'monster_type',
-                    'title' => $data['name'],
-                    'alt' => $data['name']
-                ];
+            // 2. Upload + insert media
+            if (!$image || !$image->isValid() || $image->hasMoved()) {
+                throw new \Exception('Image invalide.');
+            }
 
-                $result = upload_file(
-                    $imageFile,
-                    'types-monstress',
-                    url_title($data['name'], '-', true),
-                    $mediaData,
-                    false
-                );
-
-                if (is_array($result) && isset($result['status']) && $result['status'] === 'error') {
-                    $this->error($result['message']);
+            $uploadDir = FCPATH . 'uploads/types';
+            if (!is_dir($uploadDir)) {
+                if (!mkdir($uploadDir, 0775, true) && !is_dir($uploadDir)) {
+                    throw new \Exception('Impossible de créer le dossier uploads/types.');
                 }
             }
 
-            // Sauvegarder les efficacités en attaque
-            $attackingEff = $this->request->getPost('attacking_effectiveness');
-            if ($attackingEff) {
-                foreach ($attackingEff as $eff) {
-                    if (!empty($eff['defending_type']) && !empty($eff['multiplier'])) {
-                        $db->table('type_effectiveness')->insert([
-                            'id_attacking_type' => $typeId,
-                            'id_defending_type' => $eff['defending_type'],
-                            'multiplier' => $eff['multiplier']
-                        ]);
-                    }
-                }
-            }
+            $newName = $image->getRandomName();
+            $image->move($uploadDir, $newName);
 
-            // Sauvegarder les efficacités en défense
-            $defendingEff = $this->request->getPost('defending_effectiveness');
-            if ($defendingEff) {
-                foreach ($defendingEff as $eff) {
-                    if (!empty($eff['attacking_type']) && !empty($eff['multiplier'])) {
-                        $db->table('type_effectiveness')->insert([
-                            'id_attacking_type' => $eff['attacking_type'],
-                            'id_defending_type' => $typeId,
-                            'multiplier' => $eff['multiplier']
-                        ]);
-                    }
-                }
-            }
+            $mm->insert([
+                'entity_type' => 'monster_type',
+                'entity_id'   => (int) $typeId,
+                'file_path'   => 'uploads/types/' . $newName,
+                'file_type'   => (string) $image->getClientMimeType(),
+            ]);
 
-            $db->transComplete();
+            // 3. Insert type_effectiveness
+            $tem->insertEffectiveness($typeId, $strengths, $weaknesses);
 
-            if ($db->transStatus() === false) {
-                throw new \Exception('Erreur lors de la transaction');
-            }
-
-            $this->success('Type créé avec succès');
-            return redirect()->to('admin/types-monstres');
-
-        } catch (\Exception $e) {
-            $db->transRollback();
-            log_message('error', 'Erreur store type: ' . $e->getMessage());
-            $this->error('Erreur : ' . $e->getMessage());
+            $this->success('Type créé avec succès.');
+            return redirect()->to('/admin/types-monstres');
+        } catch (\Throwable $e) {
+            log_message('error', 'MonsterType insert error: ' . $e->getMessage());
+            $this->error('Erreur lors de la création: ' . $e->getMessage());
             return redirect()->back()->withInput();
         }
     }
 
-    /**
-     * Met à jour un type existant
-     */
-    public function update($id)
-    {
-        helper('medias');
-        $mtm = model('MonsterTypeModel');
-        $mm = model('MediaModel');
 
-        $type = $mtm->find($id);
-        if (!$type) {
-            $this->error('Type non trouvé');
-            return redirect()->to('admin/types-monstres');
+    public function update()
+    {
+        $mtm = model('MonsterTypeModel');
+        $mm  = model('MediaModel');
+        $tem = model('TypeEffectivenessModel');
+
+        $id = $this->request->getPost('id');
+
+        if (!$id) {
+            $this->error('ID manquant.');
+            return redirect()->back()->withInput();
         }
 
-        // Validation
+        // Vérifier que le type existe
+        $existingType = $mtm->find($id);
+        if (!$existingType) {
+            $this->error('Type non trouvé.');
+            return redirect()->to('/admin/types-monstres');
+        }
+
+        // Validation (nom unique sauf pour le type actuel)
         $rules = [
-            'name' => "required|max_length[255]|is_unique[monster_type.name,id,{$id}]",
-            'color' => 'required|max_length[7]|regex_match[/^#[0-9A-Fa-f]{6}$/]',
-            'image' => 'permit_empty|max_size[image,2048]|is_image[image]'
+            'name'  => "required|max_length[255]|is_unique[monster_type.name,id,{$id}]",
+            'color' => 'required|regex_match[/^#[0-9A-Fa-f]{6}$/]',
         ];
+
+        // Si une image est uploadée, on la valide
+        $image = $this->request->getFile('image');
+        if ($image && $image->isValid()) {
+            $rules['image'] = 'max_size[image,2048]|is_image[image]';
+        }
 
         if (!$this->validate($rules)) {
-            foreach ($this->validator->getErrors() as $error) {
-                $this->error($error);
-            }
-            return redirect()->back()->withInput();
+            return redirect()->back()->withInput()->with('errors', $this->validator->getErrors());
         }
 
-        $data = [
-            'name' => $this->request->getPost('name'),
-            'color' => $this->request->getPost('color')
-        ];
+        // Collecte des données
+        $name  = (string) $this->request->getPost('name');
+        $color = (string) $this->request->getPost('color');
 
-        $db = \Config\Database::connect();
-        $db->transStart();
+        $strengths  = $this->request->getPost('strengths') ?? [];
+        $weaknesses = $this->request->getPost('weaknesses') ?? [];
 
         try {
-            // Mettre à jour le type
-            if (!$mtm->update($id, $data)) {
-                throw new \Exception('Erreur lors de la mise à jour du type');
-            }
+            // 1. Mise à jour du type
+            $mtm->update($id, [
+                'name'  => $name,
+                'color' => $color,
+            ]);
 
-            // Gérer l'upload de l'image
-            $imageFile = $this->request->getFile('image');
-            if ($imageFile && $imageFile->isValid() && !$imageFile->hasMoved()) {
-                $mediaData = [
-                    'entity_id' => $id,
+            // 2. Gérer l'upload d'image si présente
+            if ($image && $image->isValid() && !$image->hasMoved()) {
+                $uploadDir = FCPATH . 'uploads/types';
+                if (!is_dir($uploadDir)) {
+                    if (!mkdir($uploadDir, 0775, true) && !is_dir($uploadDir)) {
+                        throw new \Exception('Impossible de créer le dossier uploads/types.');
+                    }
+                }
+
+                // Supprimer l'ancienne image
+                $mm->deleteEntityLogo($id, 'monster_type');
+
+                // Upload nouvelle image
+                $newName = $image->getRandomName();
+                $image->move($uploadDir, $newName);
+
+                $mm->insert([
                     'entity_type' => 'monster_type',
-                    'title' => $data['name'],
-                    'alt' => $data['name']
-                ];
-
-                $result = upload_file(
-                    $imageFile,
-                    'types-monstress',
-                    url_title($data['name'], '-', true),
-                    $mediaData,
-                    false
-                );
-
-                if (is_array($result) && isset($result['status']) && $result['status'] === 'error') {
-                    $this->error($result['message']);
-                }
+                    'entity_id'   => (int) $id,
+                    'file_path'   => 'uploads/types/' . $newName,
+                    'file_type'   => (string) $image->getClientMimeType(),
+                ]);
             }
 
-            // Supprimer les anciennes efficacités
-            $db->table('type_effectiveness')
-               ->where('id_attacking_type', $id)
-               ->orWhere('id_defending_type', $id)
-               ->delete();
+            // 3. Supprimer et réinsérer les efficacités
+            $tem->deleteByAttackingType($id);
+            $tem->insertEffectiveness($id, $strengths, $weaknesses);
 
-            // Sauvegarder les nouvelles efficacités en attaque
-            $attackingEff = $this->request->getPost('attacking_effectiveness');
-            if ($attackingEff) {
-                foreach ($attackingEff as $eff) {
-                    if (!empty($eff['defending_type']) && !empty($eff['multiplier'])) {
-                        $db->table('type_effectiveness')->insert([
-                            'id_attacking_type' => $id,
-                            'id_defending_type' => $eff['defending_type'],
-                            'multiplier' => $eff['multiplier']
-                        ]);
-                    }
-                }
-            }
-
-            // Sauvegarder les nouvelles efficacités en défense
-            $defendingEff = $this->request->getPost('defending_effectiveness');
-            if ($defendingEff) {
-                foreach ($defendingEff as $eff) {
-                    if (!empty($eff['attacking_type']) && !empty($eff['multiplier'])) {
-                        $db->table('type_effectiveness')->insert([
-                            'id_attacking_type' => $eff['attacking_type'],
-                            'id_defending_type' => $id,
-                            'multiplier' => $eff['multiplier']
-                        ]);
-                    }
-                }
-            }
-
-            $db->transComplete();
-
-            if ($db->transStatus() === false) {
-                throw new \Exception('Erreur lors de la transaction');
-            }
-
-            $this->success('Type mis à jour avec succès');
-            return redirect()->to('admin/types-monstres');
-
-        } catch (\Exception $e) {
-            $db->transRollback();
-            log_message('error', 'Erreur update type: ' . $e->getMessage());
-            $this->error('Erreur : ' . $e->getMessage());
+            $this->success('Type modifié avec succès.');
+            return redirect()->to('/admin/types-monstres');
+        } catch (\Throwable $e) {
+            log_message('error', 'MonsterType update error: ' . $e->getMessage());
+            $this->error('Erreur lors de la modification: ' . $e->getMessage());
             return redirect()->back()->withInput();
         }
     }
 
-    /**
-     * Supprime l'image d'un type (AJAX)
-     */
-    public function deleteImage($id)
+    public function delete()
     {
-        if (!$this->request->isAJAX()) {
-            return $this->response->setStatusCode(403)->setJSON([
+        // Récupérer l'ID depuis POST
+        $id = $this->request->getPost('id');
+
+        if (!$id) {
+            return $this->response->setJSON([
                 'success' => false,
-                'message' => 'Requête non autorisée'
+                'message' => 'ID manquant.'
             ]);
         }
 
-        $mm = model('MediaModel');
+        $mtm = model('MonsterTypeModel');
+        $mm  = model('MediaModel');
+        $tem = model('TypeEffectivenessModel');
 
-        if ($mm->hasEntityLogo($id, 'monster_type')) {
-            if ($mm->deleteEntityLogo($id, 'monster_type')) {
-                return $this->response->setJSON([
-                    'success' => true,
-                    'message' => 'Image supprimée avec succès'
-                ]);
-            }
+        $type = $mtm->find($id);
+
+        if (!$type) {
+            return $this->response->setJSON([
+                'success' => false,
+                'message' => 'Type non trouvé.'
+            ]);
         }
 
-        return $this->response->setJSON([
-            'success' => false,
-            'message' => 'Aucune image à supprimer'
-        ]);
+        try {
+            // 1. Supprimer les efficacités liées (attaquant et défenseur)
+            $tem->deleteByType($id);
+
+            // 2. Supprimer l'image associée
+            $mm->deleteEntityLogo($id, 'monster_type');
+
+            // 3. Supprimer le type
+            $mtm->delete($id);
+
+            return $this->response->setJSON([
+                'success' => true,
+                'message' => 'Type supprimé avec succès.'
+            ]);
+        } catch (\Throwable $e) {
+            log_message('error', 'MonsterType delete error: ' . $e->getMessage());
+            return $this->response->setJSON([
+                'success' => false,
+                'message' => 'Erreur lors de la suppression: ' . $e->getMessage()
+            ]);
+        }
     }
 }

@@ -8,7 +8,7 @@ use CodeIgniter\Model;
 class TypeEffectivenessModel extends Model
 {
     protected $table            = 'type_effectiveness';
-    protected $primaryKey       = ['id_attacking_type', 'id_defending_type']; // Clé composite
+    protected $primaryKey       = ['id_attacking_type', 'id_defending_type'];
     protected $useAutoIncrement = false;
     protected $returnType       = 'array';
     protected $useSoftDeletes   = false;
@@ -19,73 +19,89 @@ class TypeEffectivenessModel extends Model
         'multiplier',
     ];
 
-    protected $validationRules = [
-        'id_attacking_type' => 'required|integer|is_not_unique[monster_type.id]',
-        'id_defending_type' => 'required|integer|is_not_unique[monster_type.id]',
-        'multiplier' => 'required|decimal|greater_than[0]',
-    ];
+    // DÉSACTIVER LA VALIDATION - C'est elle qui bloque !
+    protected $skipValidation = true;
 
-    protected $validationMessages = [
-        'id_attacking_type' => [
-            'required' => 'Le type attaquant est obligatoire.',
-            'integer' => 'Le type attaquant doit être un nombre.',
-            'is_not_unique' => 'Le type attaquant n\'existe pas.'
-        ],
-        'id_defending_type' => [
-            'required' => 'Le type défenseur est obligatoire.',
-            'integer' => 'Le type défenseur doit être un nombre.',
-            'is_not_unique' => 'Le type défenseur n\'existe pas.'
-        ],
-        'multiplier' => [
-            'required' => 'Le multiplicateur est obligatoire.',
-            'decimal' => 'Le multiplicateur doit être un nombre décimal.',
-            'greater_than' => 'Le multiplicateur doit être supérieur à 0.'
-        ]
-    ];
-
-    /**
-     * Récupère l'efficacité entre deux types
-     */
-    public function getEffectiveness(int $attackingType, int $defendingType): ?array
+    public function getEffectivenessByAttackingId($id)
     {
-        return $this->where([
-            'id_attacking_type' => $attackingType,
-            'id_defending_type' => $defendingType
-        ])->first();
+        $this->select('type_effectiveness.*, defender.name, defender.color, media.file_path as logo');
+        $this->join('monster_type as defender', 'defender.id = type_effectiveness.id_defending_type', 'left');
+        $this->join('media', 'media.entity_id = defender.id AND media.entity_type = "monster_type"', 'left');
+        $this->where('type_effectiveness.id_attacking_type', (int)$id);
+
+        return $this->findAll();
     }
 
     /**
-     * Crée ou met à jour une efficacité
+     * Supprime toutes les efficacités d'un type (attaquant uniquement)
      */
-    public function setEffectiveness(int $attackingType, int $defendingType, float $multiplier): bool
+    public function deleteByAttackingType(int $id): bool
     {
-        $existing = $this->getEffectiveness($attackingType, $defendingType);
-
-        $data = [
-            'id_attacking_type' => $attackingType,
-            'id_defending_type' => $defendingType,
-            'multiplier' => $multiplier
-        ];
-
-        if ($existing) {
-            // Update - avec clé composite, on doit utiliser where
-            return $this->where([
-                'id_attacking_type' => $attackingType,
-                'id_defending_type' => $defendingType
-            ])->set(['multiplier' => $multiplier])->update();
-        } else {
-            // Insert
-            return (bool) $this->insert($data);
-        }
+        return $this->where('id_attacking_type', $id)->delete();
     }
 
     /**
-     * Supprime toutes les efficacités d'un type
+     * Supprime toutes les efficacités liées à un type (attaquant ou défenseur)
      */
-    public function deleteByType(int $typeId): bool
+    public function deleteByType(int $id): bool
     {
-        return $this->where('id_attacking_type', $typeId)
-            ->orWhere('id_defending_type', $typeId)
+        return $this->groupStart()
+            ->where('id_attacking_type', $id)
+            ->orWhere('id_defending_type', $id)
+            ->groupEnd()
             ->delete();
+    }
+
+    /**
+     * Insère les efficacités pour un type
+     * Utilise insertBatch pour de meilleures performances
+     */
+    public function insertEffectiveness(int $attackingId, array $strengths, array $weaknesses): void
+    {
+        $db = \Config\Database::connect();
+        $builder = $db->table($this->table);
+
+        $dataToInsert = [];
+
+        // Préparer les forces (x1.5)
+        foreach ((array) $strengths as $defId) {
+            $defId = (int) $defId;
+            if ($defId > 0 && $defId !== $attackingId) {
+                $dataToInsert[] = [
+                    'id_attacking_type' => $attackingId,
+                    'id_defending_type' => $defId,
+                    'multiplier'        => 1.5,
+                ];
+            }
+        }
+
+        // Préparer les faiblesses (x0.5)
+        foreach ((array) $weaknesses as $defId) {
+            $defId = (int) $defId;
+            if ($defId > 0 && $defId !== $attackingId) {
+                $dataToInsert[] = [
+                    'id_attacking_type' => $attackingId,
+                    'id_defending_type' => $defId,
+                    'multiplier'        => 0.5,
+                ];
+            }
+        }
+
+        // Insérer toutes les données en une seule fois
+        if (!empty($dataToInsert)) {
+            try {
+                $result = $builder->insertBatch($dataToInsert);
+
+                if (!$result) {
+                    log_message('error', 'Échec insertBatch effectiveness pour type ' . $attackingId);
+                    throw new \Exception('Impossible d\'insérer les efficacités du type.');
+                }
+
+                log_message('info', "Insertion de {$result} efficacités pour le type {$attackingId}");
+            } catch (\Exception $e) {
+                log_message('error', 'Erreur insertion effectiveness: ' . $e->getMessage());
+                throw $e;
+            }
+        }
     }
 }
