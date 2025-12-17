@@ -17,7 +17,7 @@
       },
       "Types": {
         "title": "Types de monstres",
-        "url": "/admin/types-monstre",
+        "url": "/admin/types-monstres",
         "icon": "fas fa-shapes"
       },
       "Raretés": {
@@ -35,7 +35,7 @@
     "subs": {
       "Boosters": {
         "title": "Booster",
-        "url": "/admin/boosters",
+        "url": "/admin/booster",
         "icon": "fas fa-rocket"
       },
       "Génération": {
