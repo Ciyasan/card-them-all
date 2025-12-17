@@ -35,7 +35,7 @@
     "subs": {
       "Boosters": {
         "title": "Booster",
-        "url": "/admin/booster",
+        "url": "/admin/boosters",
         "icon": "fas fa-rocket"
       },
       "Génération": {
