@@ -19,7 +19,7 @@ class UserCollectionSeeder extends Seeder
 
     // ========== ADMIN (id: 1) ==========
     // Récupérer l'ID de l'admin
-    $adminId = $db->query("SELECT id FROM users WHERE email = 'admin@cardthemall.local'")->getRow()->id;
+    $adminId = $db->query("SELECT id FROM users WHERE username = 'adminfullcard'")->getRow()->id;
 
     // Tous les monstres en 20 exemplaires
     $adminMonsters = [];
@@ -55,7 +55,7 @@ class UserCollectionSeeder extends Seeder
 
     // ========== UTILISATEUR INTERMÉDIAIRE (id: 2) ==========
     // Récupérer l'ID de l'utilisateur intermédiaire
-    $intermediateUserId = $db->query("SELECT id FROM users WHERE email = 'intermediaire@cardthemall.local'")->getRow()->id;
+    $intermediateUserId = $db->query("SELECT id FROM users WHERE username = 'joueur_intermediaire'")->getRow()->id;
 
     // 100 monstres répartis aléatoirement
     $intermediateMonsters = [];
@@ -120,7 +120,7 @@ class UserCollectionSeeder extends Seeder
 
     // ========== UTILISATEUR DÉBUTANT (id: 3) ==========
     // Récupérer l'ID de l'utilisateur débutant
-    $beginnerUserId = $db->query("SELECT id FROM users WHERE email = 'debutant@cardthemall.local'")->getRow()->id;
+    $beginnerUserId = $db->query("SELECT id FROM users WHERE username = 'nouveau_joueur'")->getRow()->id;
 
     // 5 boosters de base (Commun)
     $beginnerBoosters = [
