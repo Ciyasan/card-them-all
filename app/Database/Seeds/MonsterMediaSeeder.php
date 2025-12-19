@@ -10,14 +10,10 @@ class MonsterMediaSeeder extends Seeder
   {
     // Images des monstres via le système Media
     // Les fichiers générés sont dans uploads/monsters/2025/12/
-    // Format: monstre_1.png, monstre_2.png, etc.
-    // Pour les types non générés, on utilise un placeholder (assets/img/default.png)
+    // Format: monster_1.png, monster_2.png, etc.
 
-    $year = '2025';
-    $month = '12';
-
-    // Types avec images générées : Feu (1), Plante (2), Eau (3)
-    $generatedTypes = [1, 2, 3];
+    $year = date('Y');
+    $month = date('m');
 
     // Récupérer tous les monstres
     $monsterModel = new \App\Models\MonsterModel();
@@ -28,14 +24,16 @@ class MonsterMediaSeeder extends Seeder
     foreach ($monsters as $monster) {
       $monsterId = $monster->id;
       $monsterName = $monster->name;
-      $typeId = $monster->id_type;
 
-      // Si le type a été généré, utiliser l'image réelle
-      if (in_array($typeId, $generatedTypes)) {
-        $filePath = "uploads/monsters/{$year}/{$month}/monstre_{$monsterId}.png";
-      } else {
-        // Sinon, utiliser le placeholder
-        $filePath = "assets/img/default.png";
+      // Chemin de l'image du monstre
+      $filePath = "uploads/monsters/{$year}/{$month}/monster_{$monsterId}.png";
+
+      // Vérifier si le fichier existe physiquement
+      $fullPath = FCPATH . $filePath;
+
+      if (!file_exists($fullPath)) {
+        // Si l'image n'existe pas, utiliser une image par défaut
+        $filePath = "assets/img/default-monster.png";
       }
 
       $medias[] = [
