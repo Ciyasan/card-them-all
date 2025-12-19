@@ -26,9 +26,9 @@ class MonsterMediaSeeder extends Seeder
     $medias = [];
 
     foreach ($monsters as $monster) {
-      $monsterId = $monster['id'];
-      $monsterName = $monster['name'];
-      $typeId = $monster['id_type'];
+      $monsterId = $monster->id;
+      $monsterName = $monster->name;
+      $typeId = $monster->id_type;
 
       // Si le type a été généré, utiliser l'image réelle
       if (in_array($typeId, $generatedTypes)) {
