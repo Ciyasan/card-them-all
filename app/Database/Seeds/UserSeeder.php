@@ -14,7 +14,10 @@ class UserSeeder extends Seeder
     // ========== ADMIN ==========
     $admin = new User([
       'username' => 'admin',
-      'email'    => 'admin@cardthemall.local',
+      'password' => 'admin123',
+    ]);
+    $admin->createEmailIdentity([
+      'email' => 'admin@cardthemall.local',
       'password' => 'admin123',
     ]);
     $users->save($admin);
@@ -24,7 +27,10 @@ class UserSeeder extends Seeder
     // ========== JOUEUR INTERMÉDIAIRE ==========
     $intermediate = new User([
       'username' => 'joueur_intermediaire',
-      'email'    => 'intermediaire@cardthemall.local',
+      'password' => 'password123',
+    ]);
+    $intermediate->createEmailIdentity([
+      'email' => 'intermediaire@cardthemall.local',
       'password' => 'password123',
     ]);
     $users->save($intermediate);
@@ -32,7 +38,10 @@ class UserSeeder extends Seeder
     // ========== JOUEUR DÉBUTANT ==========
     $beginner = new User([
       'username' => 'nouveau_joueur',
-      'email'    => 'debutant@cardthemall.local',
+      'password' => 'password123',
+    ]);
+    $beginner->createEmailIdentity([
+      'email' => 'debutant@cardthemall.local',
       'password' => 'password123',
     ]);
     $users->save($beginner);
