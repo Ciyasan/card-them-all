@@ -1,0 +1,279 @@
+{
+  "type": "Terre / Earth",
+  "format": "Les prompts incluent 'square format, 1:1 aspect ratio' pour générer des images carrées adaptées aux cartes",
+  "monstres": [
+    {
+      "id": 313,
+      "nom": "Caillotin",
+      "rareté": "Commun",
+      "description": "Un petit caillou vivant",
+      "prompt_ia": "A small living pebble, cute pebble creature, tiny stone with eyes, gray and brown, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 314,
+      "nom": "Rocheus",
+      "rareté": "Commun",
+      "description": "Un rocher imposant",
+      "prompt_ia": "An imposing rock, large rock creature, massive stone being, sturdy and solid, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 315,
+      "nom": "Rochardus",
+      "rareté": "Commun",
+      "description": "Un titan de pierre",
+      "prompt_ia": "A stone titan, rock titan creature, enormous stone being, powerful and ancient, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 316,
+      "nom": "Terrix",
+      "rareté": "Commun",
+      "description": "Une motte de terre",
+      "prompt_ia": "A clod of earth, dirt clump creature, earth and soil being, brown with grass, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 317,
+      "nom": "Terradus",
+      "rareté": "Commun",
+      "description": "Un golem de terre",
+      "prompt_ia": "An earth golem, dirt golem creature, humanoid earth being, soil and clay body, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 318,
+      "nom": "Sablix",
+      "rareté": "Commun",
+      "description": "Un esprit du sable",
+      "prompt_ia": "A sand spirit, sand creature, flowing sand being, golden and beige, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 319,
+      "nom": "Sablorus",
+      "rareté": "Commun",
+      "description": "Un tourbillon de sable",
+      "prompt_ia": "A sand whirlwind, sandstorm creature, swirling sand vortex, desert tornado, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 320,
+      "nom": "Glaisix",
+      "rareté": "Commun",
+      "description": "Une boule d'argile",
+      "prompt_ia": "A ball of clay, clay sphere creature, soft moldable earth, gray and brown clay, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 321,
+      "nom": "Gravilix",
+      "rareté": "Commun",
+      "description": "Un petit gravier animé",
+      "prompt_ia": "A small animated gravel, tiny gravel creature, little stones grouped together, gray pebbles, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 322,
+      "nom": "Granitix",
+      "rareté": "Peu Commun",
+      "description": "Un bloc de granit",
+      "prompt_ia": "A granite block, granite creature, solid granite stone, speckled gray and black, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 323,
+      "nom": "Granitius",
+      "rareté": "Peu Commun",
+      "description": "Le titan de granit",
+      "prompt_ia": "The granite titan, granite giant creature, massive granite being, incredibly hard stone, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 324,
+      "nom": "Granigor",
+      "rareté": "Peu Commun",
+      "description": "Le dragon de granit",
+      "prompt_ia": "The granite dragon, stone dragon creature, dragon made of granite, rocky scales and wings, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 325,
+      "nom": "Quarzis",
+      "rareté": "Peu Commun",
+      "description": "Un cristal de quartz",
+      "prompt_ia": "A quartz crystal, quartz crystal creature, transparent crystal with facets, shiny and geometric, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 326,
+      "nom": "Quarzalis",
+      "rareté": "Peu Commun",
+      "description": "Le gardien de cristal",
+      "prompt_ia": "The crystal guardian, crystal protector creature, made of multiple quartz crystals, glowing mineral being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 327,
+      "nom": "Stalactin",
+      "rareté": "Peu Commun",
+      "description": "Une stalactite vivante",
+      "prompt_ia": "A living stalactite, stalactite creature, hanging stone formation, dripping with minerals, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 328,
+      "nom": "Stalactius",
+      "rareté": "Peu Commun",
+      "description": "Le seigneur des cavernes",
+      "prompt_ia": "The lord of caverns, cave lord creature, master of underground, stalactite and stalagmite being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 329,
+      "nom": "Silex",
+      "rareté": "Peu Commun",
+      "description": "Une pierre taillée",
+      "prompt_ia": "A carved flint stone, flint creature, sharp edged stone, prehistoric tool being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 330,
+      "nom": "Minéris",
+      "rareté": "Peu Commun",
+      "description": "Un minerai précieux",
+      "prompt_ia": "A precious ore, ore mineral creature, metallic minerals in stone, shiny veins in rock, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 331,
+      "nom": "Talpix",
+      "rareté": "Rare",
+      "description": "Une taupe creuseuse",
+      "prompt_ia": "A digging mole, cute mole creature with large digging claws, brown fur with pink nose, underground digger, small but determined, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 332,
+      "nom": "Tejonix",
+      "rareté": "Rare",
+      "description": "Un blaireau de terre",
+      "prompt_ia": "An earth badger, powerful badger creature with reinforced claws, black and white striped fur, muscular digger, fierce and territorial, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 333,
+      "nom": "Ursagon",
+      "rareté": "Rare",
+      "description": "Un ours de pierre titan",
+      "prompt_ia": "A titan stone bear, massive bear covered in rock armor, brown bear with stone plates, colossal earth guardian beast, powerful and imposing, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 334,
+      "nom": "Diamantix",
+      "rareté": "Rare",
+      "description": "Un diamant vivant",
+      "prompt_ia": "A living diamond, diamond creature, brilliant gemstone being, sparkling and transparent, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 335,
+      "nom": "Diamantalis",
+      "rareté": "Rare",
+      "description": "Le roi des gemmes",
+      "prompt_ia": "The king of gems, gem king creature, supreme diamond being, multi-faceted jewel deity, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 336,
+      "nom": "Séismix",
+      "rareté": "Rare",
+      "description": "Un tremblement de terre",
+      "prompt_ia": "An earthquake, earthquake creature, ground shaking being, cracks and tremors, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 337,
+      "nom": "Séismor",
+      "rareté": "Rare",
+      "description": "Le maître des séismes",
+      "prompt_ia": "The master of earthquakes, seismic master creature, controlling earth tremors, ground splitting power, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 338,
+      "nom": "Scarabor",
+      "rareté": "Rare",
+      "description": "Un scarabée doré",
+      "prompt_ia": "A golden scarab beetle, elegant scarab with golden metallic shell, ancient Egyptian style beetle, shimmering gold and bronze colors, sacred beetle guardian, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 339,
+      "nom": "Tatouix",
+      "rareté": "Rare",
+      "description": "Un tatou blindé",
+      "prompt_ia": "An armored armadillo, armadillo creature with reinforced shell plates, gray and brown armored plating, defensive ball form, sturdy earth defender, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 340,
+      "nom": "Lithorus",
+      "rareté": "Épique",
+      "description": "L'esprit de la roche",
+      "prompt_ia": "The spirit of rock, rock spirit creature, ethereal stone being, ancient earth entity, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 341,
+      "nom": "Lithorax",
+      "rareté": "Épique",
+      "description": "Le titan de roche",
+      "prompt_ia": "The rock titan, rock titan creature, colossal stone giant, mountain-sized being, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 342,
+      "nom": "Lithodonte",
+      "rareté": "Épique",
+      "description": "Le dieu de la pierre",
+      "prompt_ia": "The god of stone, stone deity, divine rock being, supreme mineral entity, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 343,
+      "nom": "Adamantix",
+      "rareté": "Épique",
+      "description": "Le métal indestructible",
+      "prompt_ia": "The indestructible metal, adamantine creature, unbreakable metal being, mythical hardness, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 344,
+      "nom": "Adamantis Rex",
+      "rareté": "Épique",
+      "description": "Le roi indestructible",
+      "prompt_ia": "The indestructible king, adamantine king creature, supreme unbreakable being, eternal metal monarch, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 345,
+      "nom": "Montagnard",
+      "rareté": "Épique",
+      "description": "L'esprit de la montagne",
+      "prompt_ia": "The spirit of the mountain, mountain spirit creature, enormous peak being, majestic highland entity, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 346,
+      "nom": "Montagnorius",
+      "rareté": "Épique",
+      "description": "Le titan des montagnes",
+      "prompt_ia": "The titan of mountains, mountain titan, living mountain range, colossal peak being, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 347,
+      "nom": "Pétronis",
+      "rareté": "Épique",
+      "description": "Le pouvoir de pétrification",
+      "prompt_ia": "The power of petrification, petrification creature, turning all to stone, fossilizing gaze, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 348,
+      "nom": "Telluris Prime",
+      "rareté": "Épique",
+      "description": "L'essence de la terre",
+      "prompt_ia": "The essence of earth, primordial earth being, core of the planet, fundamental ground entity, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 349,
+      "nom": "Gaïa",
+      "rareté": "Légendaire",
+      "description": "La déesse de la terre",
+      "prompt_ia": "The goddess of earth, Gaia deity, Earth Mother being, nurturing planet goddess, legendary epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 350,
+      "nom": "Atlas",
+      "rareté": "Légendaire",
+      "description": "Le titan qui porte le monde",
+      "prompt_ia": "The titan who carries the world, Atlas deity, holding the earth on shoulders, powerful burden bearer, legendary epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 351,
+      "nom": "Terra Aeterna",
+      "rareté": "Mythique",
+      "description": "La terre éternelle, la fondation de toute vie",
+      "prompt_ia": "The eternal earth foundation of all life, supreme earth deity, primordial ground being, origin of all solid matter, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    }
+  ]
+}

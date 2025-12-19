@@ -1,0 +1,279 @@
+{
+  "type": "Ténèbres / Dark",
+  "format": "Les prompts incluent 'square format, 1:1 aspect ratio' pour générer des images carrées adaptées aux cartes",
+  "monstres": [
+    {
+      "id": 196,
+      "nom": "Ombrelin",
+      "rareté": "Commun",
+      "description": "Une petite ombre mouvante",
+      "prompt_ia": "A small moving shadow, tiny shadow creature, dark silhouette with glowing eyes, black and purple colors, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 197,
+      "nom": "Ombrius",
+      "rareté": "Commun",
+      "description": "Une ombre plus dense",
+      "prompt_ia": "A denser shadow, thick shadow creature, dark form with substance, black and deep purple, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 198,
+      "nom": "Ombradros",
+      "rareté": "Commun",
+      "description": "Un être d'ombre pure",
+      "prompt_ia": "A being of pure shadow, shadow entity creature, complete darkness form, menacing silhouette, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 199,
+      "nom": "Noctis",
+      "rareté": "Commun",
+      "description": "Un fragment de nuit",
+      "prompt_ia": "A fragment of night, night shard creature, dark blue and black, starry essence, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 200,
+      "nom": "Nocturus",
+      "rareté": "Commun",
+      "description": "Une créature nocturne",
+      "prompt_ia": "A nocturnal creature, night being, dark colors with moonlight touches, mysterious appearance, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 201,
+      "nom": "Crépuscule",
+      "rareté": "Commun",
+      "description": "Un esprit du crépuscule",
+      "prompt_ia": "A twilight spirit, dusk creature, purple and orange shadows, transition between day and night, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 202,
+      "nom": "Crépusculor",
+      "rareté": "Commun",
+      "description": "Le gardien du crépuscule",
+      "prompt_ia": "The guardian of twilight, dusk protector, deep purple and dark orange, twilight guardian being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 203,
+      "nom": "Fantômin",
+      "rareté": "Commun",
+      "description": "Un petit fantôme timide",
+      "prompt_ia": "A small shy ghost, cute ghost creature, transparent with white and light blue, timid appearance, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 204,
+      "nom": "Ténébrix",
+      "rareté": "Commun",
+      "description": "Une petite ténèbre",
+      "prompt_ia": "A small darkness, tiny dark creature, black with purple aura, shadowy presence, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 205,
+      "nom": "Spectris",
+      "rareté": "Peu Commun",
+      "description": "Un spectre errant",
+      "prompt_ia": "A wandering specter, ghostly creature, ethereal form with pale glow, haunting presence, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 206,
+      "nom": "Spectralis",
+      "rareté": "Peu Commun",
+      "description": "Un spectre vengeur",
+      "prompt_ia": "A vengeful specter, avenging ghost creature, menacing ethereal form, dark energy, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 207,
+      "nom": "Spectradros",
+      "rareté": "Peu Commun",
+      "description": "Le roi des spectres",
+      "prompt_ia": "The king of specters, ghost king creature, regal ghostly form, crown of darkness, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 208,
+      "nom": "Ébénix",
+      "rareté": "Peu Commun",
+      "description": "Une essence d'ébène",
+      "prompt_ia": "An ebony essence, dark wood spirit, deep black with wood texture, elegant darkness, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 209,
+      "nom": "Ébenor",
+      "rareté": "Peu Commun",
+      "description": "L'obscurité d'ébène",
+      "prompt_ia": "The ebony darkness, dark ebony creature, rich black color, refined shadow, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 210,
+      "nom": "Vambrelin",
+      "rareté": "Peu Commun",
+      "description": "Un petit vampire",
+      "prompt_ia": "A small vampire, cute vampire creature, fangs and cape, pale skin with red accents, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 211,
+      "nom": "Vampyrus",
+      "rareté": "Peu Commun",
+      "description": "Un vampire assoiffé",
+      "prompt_ia": "A thirsty vampire, vampire creature, sharp fangs and claws, red eyes, dark cape, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 212,
+      "nom": "Corbelin",
+      "rareté": "Peu Commun",
+      "description": "Un corbeau de mauvais augure",
+      "prompt_ia": "An omen raven, dark crow creature, black feathers, glowing eyes, ominous presence, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 213,
+      "nom": "Obscuris",
+      "rareté": "Peu Commun",
+      "description": "Une obscurité vivante",
+      "prompt_ia": "A living darkness, living shadow creature, shifting dark form, pure obscurity, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 214,
+      "nom": "Ténébros",
+      "rareté": "Rare",
+      "description": "Un démon des ténèbres",
+      "prompt_ia": "A demon of darkness, dark demon creature, horns and wings, black and red colors, menacing appearance, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 215,
+      "nom": "Ténébrax",
+      "rareté": "Rare",
+      "description": "Le seigneur des ténèbres",
+      "prompt_ia": "The lord of darkness, dark lord creature, powerful demon with dark aura, commanding presence, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 216,
+      "nom": "Ténébragon",
+      "rareté": "Rare",
+      "description": "Le dragon des ténèbres",
+      "prompt_ia": "The dragon of darkness, dark dragon creature, black scales with purple energy, shadow dragon, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 217,
+      "nom": "Lupombryx",
+      "rareté": "Rare",
+      "description": "Un loup des ombres",
+      "prompt_ia": "A shadow wolf, dark wolf with black fur and glowing red eyes, smoke and shadows emanating from body, fierce predator of the night, menacing but elegant, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 218,
+      "nom": "Lupoctis",
+      "rareté": "Rare",
+      "description": "Le loup alpha noir",
+      "prompt_ia": "The black alpha wolf, massive dark wolf pack leader, pitch black fur with purple aura, glowing violet eyes, commanding presence, powerful shadow beast, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 219,
+      "nom": "Pantherix",
+      "rareté": "Rare",
+      "description": "Une panthère noire féline",
+      "prompt_ia": "A black panther feline, sleek black panther with yellow eyes, muscular and agile, shadows following its movements, silent nocturnal hunter, elegant and dangerous, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 220,
+      "nom": "Pantheroctis",
+      "rareté": "Rare",
+      "description": "La panthère des ténèbres",
+      "prompt_ia": "The panther of darkness, enormous shadow panther with dark aura, black fur with purple energy patterns, mystical feline predator, legendary night beast, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 221,
+      "nom": "Démonis",
+      "rareté": "Rare",
+      "description": "Un démon mineur",
+      "prompt_ia": "A minor demon, lesser demon creature, horns and tail, red and black colors, devilish appearance, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 222,
+      "nom": "Nyctalope",
+      "rareté": "Rare",
+      "description": "Une bête nocturne",
+      "prompt_ia": "A nocturnal beast, night predator creature, dark fur with glowing eyes, stalking in shadows, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 223,
+      "nom": "Hadès",
+      "rareté": "Épique",
+      "description": "Le gardien des enfers",
+      "prompt_ia": "The guardian of the underworld, Hades creature, underworld deity, black robes with flames, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 224,
+      "nom": "Hadéron",
+      "rareté": "Épique",
+      "description": "Le seigneur des enfers",
+      "prompt_ia": "The lord of hell, hell lord being, powerful underworld ruler, dark flames and shadows, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 225,
+      "nom": "Hadéros Rex",
+      "rareté": "Épique",
+      "description": "Le roi des enfers",
+      "prompt_ia": "The king of hell, hell king deity, supreme underworld monarch, throne of darkness, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 226,
+      "nom": "Vampirius",
+      "rareté": "Épique",
+      "description": "Un vampire ancestral",
+      "prompt_ia": "An ancestral vampire, ancient vampire creature, elegant and powerful, red eyes and dark cape, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 227,
+      "nom": "Vampirius Rex",
+      "rareté": "Épique",
+      "description": "Le comte vampire suprême",
+      "prompt_ia": "The supreme vampire count, vampire lord, regal vampire with castle backdrop, elegant dark attire, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 228,
+      "nom": "Démonor",
+      "rareté": "Épique",
+      "description": "Un archidémon",
+      "prompt_ia": "An archdemon, powerful demon being, large wings and horns, fire and shadow, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 229,
+      "nom": "Démogorgon",
+      "rareté": "Épique",
+      "description": "Le prince des démons",
+      "prompt_ia": "The prince of demons, demon prince creature, multiple heads, powerful dark form, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 230,
+      "nom": "Nécrosis",
+      "rareté": "Épique",
+      "description": "La mort incarnée",
+      "prompt_ia": "Death incarnate, death embodiment creature, skeletal form with dark robes, scythe wielder, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 231,
+      "nom": "Voidus",
+      "rareté": "Épique",
+      "description": "Le vide incarné",
+      "prompt_ia": "The void incarnate, void embodiment, empty darkness form, black hole-like being, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 232,
+      "nom": "Érèbe Prime",
+      "rareté": "Légendaire",
+      "description": "L'incarnation des ténèbres primordiales",
+      "prompt_ia": "The incarnation of primordial darkness, Erebus deity, ancient darkness being, before light existed, legendary epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 233,
+      "nom": "Lucifer",
+      "rareté": "Légendaire",
+      "description": "L'ange déchu, porteur de lumière devenu ténèbres",
+      "prompt_ia": "The fallen angel light-bringer turned darkness, Lucifer creature, corrupted angel with dark wings, tragic beauty, legendary epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 234,
+      "nom": "Nox Aeterna",
+      "rareté": "Mythique",
+      "description": "La nuit éternelle, l'ombre qui existait avant la lumière",
+      "prompt_ia": "The eternal night shadow that existed before light, supreme darkness deity, primordial night being, ultimate dark entity, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    }
+  ]
+}

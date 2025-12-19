@@ -1,0 +1,279 @@
+{
+  "type": "Feu / Fire",
+  "format": "Les prompts incluent 'square format, 1:1 aspect ratio' pour générer des images carrées adaptées aux cartes",
+  "monstres": [
+    {
+      "id": 1,
+      "nom": "Flammèche",
+      "rareté": "Commun",
+      "description": "Une petite flamme timide",
+      "prompt_ia": "A small, shy flame creature with innocent eyes, cute fire spirit, orange and yellow colors, glowing embers, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 2,
+      "nom": "Flambard",
+      "rareté": "Commun",
+      "description": "Une flamme plus vive et audacieuse",
+      "prompt_ia": "A brighter, bolder flame creature with confident expression, energetic fire spirit, vibrant orange and red flames, cartoon style, colorful illustration, animated, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 3,
+      "nom": "Brasibus",
+      "rareté": "Commun",
+      "description": "Un brasier intense et incontrolable",
+      "prompt_ia": "An intense, wild blazing fire creature, uncontrollable inferno being, fierce flames, red and orange fire, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 4,
+      "nom": "Félixus",
+      "rareté": "Commun",
+      "description": "Un chaton de feu espiègle",
+      "prompt_ia": "A playful fire kitten, cute baby cat with fur made of flames, small orange and red fire kitten, big innocent eyes with flame whiskers, fluffy tail of fire, adorable feline fire spirit, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 5,
+      "nom": "Pyrofélis",
+      "rareté": "Commun",
+      "description": "Un chat de feu élégant",
+      "prompt_ia": "An elegant fire cat, sleek adult cat with flowing flames for fur, graceful feline with bright orange and red fire coat, sharp fiery eyes and flame whiskers, long burning tail, agile fire predator, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 6,
+      "nom": "Lanterneau",
+      "rareté": "Commun",
+      "description": "Une petite lanterne de feu",
+      "prompt_ia": "A small fire lantern creature, cute animated lantern with glowing flame inside, metal frame with glass panels showing orange fire, warm light emanating, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 7,
+      "nom": "Lustrier",
+      "rareté": "Commun",
+      "description": "Un lustre majestueux enflammé",
+      "prompt_ia": "A majestic flaming chandelier creature, elegant multi-armed chandelier with flames on each candle holder, ornate golden metal with crystal decorations, bright orange flames, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 8,
+      "nom": "Briquet",
+      "rareté": "Commun",
+      "description": "Un simple briquet animé",
+      "prompt_ia": "An animated lighter creature with small flame on top, cute metal lighter with face, small yellow flame, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 9,
+      "nom": "Chandelle",
+      "rareté": "Commun",
+      "description": "Une bougie vivante",
+      "prompt_ia": "A living candle creature with melting wax, animated candle with flame, warm yellow and orange light, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 10,
+      "nom": "Pyrotin",
+      "rareté": "Peu Commun",
+      "description": "Un petit dragon de feu",
+      "prompt_ia": "A small fire dragon with cute features, baby fire-breathing dragon, red scales with flame patterns, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 11,
+      "nom": "Pyrodactyle",
+      "rareté": "Peu Commun",
+      "description": "Un dragon enflammé",
+      "prompt_ia": "A flaming dragon creature with wings of fire, majestic fire dragon, red and orange flames covering body, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 12,
+      "nom": "Pyrodon",
+      "rareté": "Peu Commun",
+      "description": "Un grand dragon cracheur de feu",
+      "prompt_ia": "A large fire-breathing dragon, powerful dragon breathing flames, massive red dragon with fire aura, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 13,
+      "nom": "Embraseur",
+      "rareté": "Peu Commun",
+      "description": "Un feu de camp vivant",
+      "prompt_ia": "A living campfire creature, animated bonfire being with dancing flames, orange and red campfire, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 14,
+      "nom": "Incendius",
+      "rareté": "Peu Commun",
+      "description": "Un incendie dévastateur",
+      "prompt_ia": "A devastating wildfire creature, massive fire beast with destructive flames, intense red and orange inferno, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 15,
+      "nom": "Salamini",
+      "rareté": "Peu Commun",
+      "description": "Une petite salamandre de feu",
+      "prompt_ia": "A small fire salamander with flames on its back, cute fire lizard, red and orange salamander with flame patterns, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 16,
+      "nom": "Salamandrus",
+      "rareté": "Peu Commun",
+      "description": "Une salamandre enflammée",
+      "prompt_ia": "A flaming Komodo dragon like creature, fire-covered lizard being, bright flames emanating from body, red scales, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 17,
+      "nom": "Torchon",
+      "rareté": "Peu Commun",
+      "description": "Une torche enflammée",
+      "prompt_ia": "A burning torch creature, animated flaming torch with wooden handle, bright orange flame on top, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 18,
+      "nom": "Avixus",
+      "rareté": "Peu Commun",
+      "description": "Un oiseau de feu vif",
+      "prompt_ia": "A lively fire bird, small flaming bird with wings made of flames, red and orange feathered fire creature, bright fiery tail feathers, agile flying fire avian, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 19,
+      "nom": "Vulpyro",
+      "rareté": "Rare",
+      "description": "Un jeune renard de feu",
+      "prompt_ia": "A young fire fox, small fox with fur made of flames, single fluffy tail of fire, orange and red fox with flame patterns, cute fiery eyes, agile posture, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 20,
+      "nom": "Kitsunox",
+      "rareté": "Rare",
+      "description": "Un renard à trois queues de feu",
+      "prompt_ia": "A three-tailed fire fox, mystical fox with three flaming tails, elegant fire fox with magical aura, orange and golden flames, wise expression, majestic stance, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 21,
+      "nom": "Kyuubis",
+      "rareté": "Rare",
+      "description": "Le renard légendaire à neuf queues",
+      "prompt_ia": "A legendary nine-tailed fire fox, majestic fox with nine flowing flaming tails spread out, powerful mystical fox deity, golden-orange flames with divine aura, regal and wise expression, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 22,
+      "nom": "Scaraflam",
+      "rareté": "Rare",
+      "description": "Un scarabée de lave",
+      "prompt_ia": "A lava beetle creature, scarab beetle with shell made of volcanic rock and flowing lava, glowing orange lava veins on black rock carapace, insect legs, fiery mandibles, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 23,
+      "nom": "Titanscarab",
+      "rareté": "Rare",
+      "description": "Un titan scarabée de feu",
+      "prompt_ia": "A giant titan fire beetle, massive scarab beetle with armored volcanic shell, huge insect with molten lava pouring from cracks, powerful horn and pincers, imposing beetle warrior, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 24,
+      "nom": "Cindéra",
+      "rareté": "Rare",
+      "description": "Un amas de cendres ardentes",
+      "prompt_ia": "A mass of burning ash, swirling ash creature with glowing embers, gray ash with orange glow, ethereal ash being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 25,
+      "nom": "Cindragon",
+      "rareté": "Rare",
+      "description": "Un dragon de cendres",
+      "prompt_ia": "An ash dragon, dragon made of burning ash and embers, gray-black dragon with glowing orange cracks, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 26,
+      "nom": "Météorus",
+      "rareté": "Rare",
+      "description": "Une météorite enflammée vivante",
+      "prompt_ia": "A living flaming meteorite, sentient meteor with rocky surface covered in flames, trailing fire as it moves, glowing hot rock with orange-red flames, space rock creature with burning tail, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 27,
+      "nom": "Pyralis",
+      "rareté": "Rare",
+      "description": "Un esprit pyromancie",
+      "prompt_ia": "A pyromancy spirit, magical fire mage entity, mystical fire being with arcane flames, purple and orange fire magic, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 28,
+      "nom": "Serpentis",
+      "rareté": "Épique",
+      "description": "Un serpent de feu sinueux",
+      "prompt_ia": "A sinuous fire serpent, elegant snake with scales made of flames, long slithering body of fire, orange and red serpent with flaming tongue, cobra-like hood with fire, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 29,
+      "nom": "Basiliscus",
+      "rareté": "Épique",
+      "description": "Un basilic de feu royal",
+      "prompt_ia": "A royal fire basilisk, large serpent with crown-like crest of flames, powerful snake with majestic hood, intense fiery eyes, scales shimmering with flame patterns, regal fire serpent, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 30,
+      "nom": "Hydraflame",
+      "rareté": "Épique",
+      "description": "L'hydre de feu à trois têtes",
+      "prompt_ia": "A three-headed fire hydra, powerful serpent with three dragon-like heads breathing fire, massive multi-headed snake with flaming bodies, each head with fierce expression, orange and red flames covering scales, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 31,
+      "nom": "Cavalier",
+      "rareté": "Épique",
+      "description": "Un jeune cheval de feu",
+      "prompt_ia": "A young fire horse with flames for mane, small flame pony with fiery hooves, orange and red fire horse, cute foal with flame tail, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 32,
+      "nom": "Pégase",
+      "rareté": "Épique",
+      "description": "Un cheval ailé de feu",
+      "prompt_ia": "A winged fire horse with flaming wings, majestic pegasus with fire mane and tail, orange and red flames, flying fire horse with flame feathers, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 33,
+      "nom": "Flaméon",
+      "rareté": "Épique",
+      "description": "Un lionceau de feu courageux",
+      "prompt_ia": "A brave fire lion cub, young lion cub with small flame mane, orange and red fire baby lion, cute with big eyes and tiny paws, playful fire kitten, developing mane of flames, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 34,
+      "nom": "Flaméos Rex",
+      "rareté": "Épique",
+      "description": "Le roi des lions de feu",
+      "prompt_ia": "The king of fire lions, royal flame lion with crown and golden fire mane, majestic burning lion ruler, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 35,
+      "nom": "Pyroclaste",
+      "rareté": "Épique",
+      "description": "Né des éruptions volcaniques",
+      "prompt_ia": "Born from volcanic eruptions, explosive fire creature with volcanic ash cloud, lava and ash being, eruption energy, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 36,
+      "nom": "Blazior",
+      "rareté": "Épique",
+      "description": "Une tempête de feu vivante",
+      "prompt_ia": "A living firestorm, whirlwind of flames creature, tornado of fire and heat, swirling orange and red flames, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 37,
+      "nom": "Solaris",
+      "rareté": "légendaire",
+      "description": "L'incarnation du soleil",
+      "prompt_ia": "A living sun creature, massive spherical burning star with corona, solar prominences and sunspots, bright yellow-white core with orange solar flares, space sun entity, epic cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 38,
+      "nom": "Phénixis",
+      "rareté": "légendaire",
+      "description": "Le phénix légendaire",
+      "prompt_ia": "The legendary phoenix, majestic bird of flames with spread wings, golden-red phoenix with eternal fire, rebirth flames, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+    },
+    {
+      "id": 39,
+      "nom": "Ignis Ultima",
+      "rareté": "Mythique",
+      "description": "Le dieu ancestral du feu",
+      "prompt_ia": "The ancestral god of fire, supreme fire deity with divine flames, cosmic fire entity, white-hot divine flames, ultimate fire being, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+    }
+  ]
+}

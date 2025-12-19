@@ -1,0 +1,60 @@
+{
+  "format": "Prompts pour générer des logos/icônes de types de monstres. Format circulaire rond pour une intégration cohérente",
+  "style": "Logo simple, icône reconnaissable, design épuré avec l'élément symbolique du type, badge circulaire",
+  "types": [
+    {
+      "id": 1,
+      "name": "Feu",
+      "color": "#FF4500",
+      "prompt_ia": "Fire type logo icon, stylized flame symbol, orange and red fire emblem, bold flame shape, simple iconic design, clean lines, circular badge, round format, logo style, flat design"
+    },
+    {
+      "id": 2,
+      "name": "Plante",
+      "color": "#228B22",
+      "prompt_ia": "Plant type logo icon, stylized leaf symbol, green nature emblem, botanical leaf shape, simple iconic design, clean lines, circular badge, round format, logo style, flat design"
+    },
+    {
+      "id": 3,
+      "name": "Eau",
+      "color": "#1E90FF",
+      "prompt_ia": "Water type logo icon, stylized water drop or wave symbol, blue water emblem, flowing water shape, simple iconic design, clean lines, circular badge, round format, logo style, flat design"
+    },
+    {
+      "id": 4,
+      "name": "Normal",
+      "color": "#A8A878",
+      "prompt_ia": "Normal type logo icon, stylized star or neutral symbol, beige-gray emblem, balanced geometric shape, simple iconic design, clean lines, circular badge, round format, logo style, flat design"
+    },
+    {
+      "id": 5,
+      "name": "Lumière",
+      "color": "#FFFACD",
+      "prompt_ia": "Light type logo icon, stylized sun or radiant symbol, yellow-white light emblem, glowing rays shape, simple iconic design, clean lines, circular badge, round format, logo style, flat design"
+    },
+    {
+      "id": 6,
+      "name": "Ténèbres",
+      "color": "#191970",
+      "prompt_ia": "Dark type logo icon, stylized crescent moon or shadow symbol, dark blue-purple emblem, mysterious shape, simple iconic design, clean lines, circular badge, round format, logo style, flat design"
+    },
+    {
+      "id": 7,
+      "name": "Électrique",
+      "color": "#FFD700",
+      "prompt_ia": "Electric type logo icon, stylized lightning bolt symbol, golden-yellow electricity emblem, sharp zigzag lightning shape, simple iconic design, clean lines, circular badge, round format, logo style, flat design"
+    },
+    {
+      "id": 8,
+      "name": "Air",
+      "color": "#87CEEB",
+      "prompt_ia": "Air type logo icon, stylized wind swirl or cloud symbol, light blue sky emblem, flowing wind shape, simple iconic design, clean lines, circular badge, round format, logo style, flat design"
+    },
+    {
+      "id": 9,
+      "name": "Terre",
+      "color": "#8B4513",
+      "prompt_ia": "Earth type logo icon, stylized mountain or rock symbol, brown earth emblem, solid ground shape, simple iconic design, clean lines, circular badge, round format, logo style, flat design"
+    }
+  ]
+}
