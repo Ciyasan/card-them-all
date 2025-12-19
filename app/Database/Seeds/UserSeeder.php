@@ -36,6 +36,30 @@ class UserSeeder extends Seeder
       $admin->addGroup('admin');
     }
 
+    // ========== ADMIN (admin) ==========
+    $existingSimpleAdmin = $this->db->table('users')->where('username', 'admin')->get()->getRow();
+
+    if (!$existingSimpleAdmin) {
+      $simpleAdmin = new User([
+        'username' => 'admin',
+      ]);
+      $users->save($simpleAdmin);
+      $simpleAdmin = $users->findById($users->getInsertID());
+
+      // Insérer directement l'identité email dans la table
+      $this->db->table('auth_identities')->insert([
+        'user_id' => $simpleAdmin->id,
+        'type' => 'email_password',
+        'secret' => 'admin@admin.fr',
+        'secret2' => password_hash('adminadmin', PASSWORD_DEFAULT),
+        'force_reset' => 0,
+        'created_at' => date('Y-m-d H:i:s'),
+        'updated_at' => date('Y-m-d H:i:s')
+      ]);
+
+      $simpleAdmin->addGroup('admin');
+    }
+
     // ========== JOUEUR INTERMÉDIAIRE ==========
     $existingIntermediate = $this->db->table('users')->where('username', 'joueur_intermediaire')->get()->getRow();
 
