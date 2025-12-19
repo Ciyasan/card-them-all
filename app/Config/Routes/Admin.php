@@ -85,4 +85,14 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'gr
         $routes->get('/', 'Battle::index');
         $routes->post('delete/(:num)', 'Battle::delete/$1');
     });
+
+    $routes->group('collections-monstres', ['filter' => 'group:admin'], function ($routes) {
+        $routes->get('/', 'MonsterCollection::index');
+        $routes->post('delete/(:num)', 'MonsterCollection::delete/$1');
+    });
+
+    $routes->group('collections-boosters', ['filter' => 'group:admin'], function ($routes) {
+        $routes->get('/', 'BoosterCollection::index');
+        $routes->post('delete/(:num)', 'BoosterCollection::delete/$1');
+    });
 });
