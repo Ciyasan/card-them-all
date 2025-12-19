@@ -71,23 +71,23 @@ class PlantMonsterSeeder extends Seeder
 
       // ============ RARETÉ ÉPIQUE (9 monstres) ============
       // Lignée 1 Épique : 3 évolutions
-      ['id' => 67, 'name' => 'Sylvain', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 98, 'health_points' => 112, 'evolution_stage' => 0, 'description' => 'Un gardien sylvestre.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 68, 'name' => 'Sylvanos', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 113, 'health_points' => 127, 'evolution_stage' => 1, 'description' => 'Le titan de la forêt.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 69, 'name' => 'Sylvanoctis', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 128, 'health_points' => 142, 'evolution_stage' => 2, 'description' => 'Le seigneur suprême des forêts.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 67, 'name' => 'Chameleonis', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 98, 'health_points' => 112, 'evolution_stage' => 0, 'description' => 'Un caméléon de la jungle.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 68, 'name' => 'Iguanix', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 113, 'health_points' => 127, 'evolution_stage' => 1, 'description' => 'Un iguane végétal géant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 69, 'name' => 'Varanoctis', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 128, 'health_points' => 142, 'evolution_stage' => 2, 'description' => 'Le dragon de Komodo végétal.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Épique : 2 évolutions
-      ['id' => 70, 'name' => 'Carnivora', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 103, 'health_points' => 117, 'evolution_stage' => 0, 'description' => 'Une plante carnivore géante.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 71, 'name' => 'Carnivorax', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 118, 'health_points' => 132, 'evolution_stage' => 1, 'description' => 'Un monstre végétal dévoreur.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 70, 'name' => 'Mantis', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 103, 'health_points' => 117, 'evolution_stage' => 0, 'description' => 'Une mante religieuse végétale.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 71, 'name' => 'Mantoctis', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 118, 'health_points' => 132, 'evolution_stage' => 1, 'description' => 'La mante religieuse titanesque.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 3 Épique : 2 évolutions
-      ['id' => 72, 'name' => 'Racinos', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 100, 'health_points' => 114, 'evolution_stage' => 0, 'description' => 'Des racines vivantes.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 73, 'name' => 'Racinoctis', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 115, 'health_points' => 129, 'evolution_stage' => 1, 'description' => 'Le titan racinaire.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 72, 'name' => 'Ranixus', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 100, 'health_points' => 114, 'evolution_stage' => 0, 'description' => 'Une grenouille de la jungle.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 73, 'name' => 'Bufonoctis', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 115, 'health_points' => 129, 'evolution_stage' => 1, 'description' => 'Le crapaud géant des marais.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Épique : sans évolution
-      ['id' => 74, 'name' => 'Sporius', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 106, 'health_points' => 120, 'evolution_stage' => 0, 'description' => 'Une nuée de spores toxiques.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 74, 'name' => 'Locustix', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 106, 'health_points' => 120, 'evolution_stage' => 0, 'description' => 'Une sauterelle destructrice.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Épique : sans évolution
-      ['id' => 75, 'name' => 'Verdamor', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 108, 'health_points' => 122, 'evolution_stage' => 0, 'description' => 'L\'amour de la verdure incarné.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 75, 'name' => 'Koalix', 'id_rarity' => 4, 'id_type' => 2, 'attack_power' => 108, 'health_points' => 122, 'evolution_stage' => 0, 'description' => 'Un koala des eucalyptus.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // ============ LÉGENDAIRES (2 monstres) ============
       ['id' => 76, 'name' => 'Ygdrasyl', 'id_rarity' => 5, 'id_type' => 2, 'attack_power' => 158, 'health_points' => 185, 'evolution_stage' => 0, 'description' => 'L\'arbre monde.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],

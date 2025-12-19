@@ -130,24 +130,24 @@
     },
     {
       "id": 175,
-      "nom": "Luminaris",
+      "nom": "Colibryx",
       "rareté": "Rare",
-      "description": "Un ange de lumière",
-      "prompt_ia": "A light angel, angelic light being, humanoid with wings of light, white and gold, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un colibri lumineux",
+      "prompt_ia": "A luminous hummingbird, tiny glowing hummingbird with iridescent feathers, rainbow colors shimmering, fast wings creating light trails, magical small bird, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 176,
-      "nom": "Lumindrax",
+      "nom": "Cygnalix",
       "rareté": "Rare",
-      "description": "Un archange lumineux",
-      "prompt_ia": "A luminous archangel, powerful light angel, large wings and radiant armor, golden being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un cygne de lumière",
+      "prompt_ia": "A light swan, elegant swan glowing with pure white light, graceful long neck, luminous feathers, majestic water bird radiating light, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 177,
-      "nom": "Lumindrax Rex",
+      "nom": "Phénixlux",
       "rareté": "Rare",
-      "description": "Le prince des anges",
-      "prompt_ia": "The prince of angels, regal archangel, commanding presence with divine light, majestic wings, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un phénix de lumière pure",
+      "prompt_ia": "A pure light phoenix, majestic phoenix made of radiant light, golden and white flames, wings of pure luminescence, legendary rebirth bird, divine aura, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 178,
@@ -179,17 +179,17 @@
     },
     {
       "id": 182,
-      "nom": "Éblouix",
+      "nom": "Papillux",
       "rareté": "Rare",
-      "description": "Un flash aveuglant",
-      "prompt_ia": "A blinding flash, dazzling light creature, intense white burst, overwhelming brightness, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un papillon lumineux",
+      "prompt_ia": "A luminous butterfly, magical butterfly with glowing wings, iridescent wings with light patterns, pastel rainbow colors, delicate and beautiful, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 183,
-      "nom": "Clarion",
+      "nom": "Lucila",
       "rareté": "Rare",
-      "description": "La clarté absolue",
-      "prompt_ia": "The absolute clarity, pure transparent light being, crystal clear radiance, perfection of light, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une luciole dorée",
+      "prompt_ia": "A golden firefly, elegant firefly with golden glow, large glowing abdomen emitting warm light, graceful wings, magical night insect, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 184,

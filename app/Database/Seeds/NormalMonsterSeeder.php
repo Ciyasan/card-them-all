@@ -51,9 +51,9 @@ class NormalMonsterSeeder extends Seeder
 
       // ============ RARETÉ RARE (9 monstres) ============
       // Lignée 1 Rare : 3 évolutions
-      ['id' => 136, 'name' => 'Panthéon', 'id_rarity' => 3, 'id_type' => 4, 'attack_power' => 64, 'health_points' => 78, 'evolution_stage' => 0, 'description' => 'Une panthère agile et mortelle.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 137, 'name' => 'Tigron', 'id_rarity' => 3, 'id_type' => 4, 'attack_power' => 79, 'health_points' => 93, 'evolution_stage' => 1, 'description' => 'Un tigre majestueux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 138, 'name' => 'Tigron Rex', 'id_rarity' => 3, 'id_type' => 4, 'attack_power' => 94, 'health_points' => 108, 'evolution_stage' => 2, 'description' => 'Le roi des tigres.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 136, 'name' => 'Pandoux', 'id_rarity' => 3, 'id_type' => 4, 'attack_power' => 64, 'health_points' => 78, 'evolution_stage' => 0, 'description' => 'Un panda roux joueur.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 137, 'name' => 'Pandor', 'id_rarity' => 3, 'id_type' => 4, 'attack_power' => 79, 'health_points' => 93, 'evolution_stage' => 1, 'description' => 'Un panda géant paisible.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 138, 'name' => 'Pandoctis', 'id_rarity' => 3, 'id_type' => 4, 'attack_power' => 94, 'health_points' => 108, 'evolution_stage' => 2, 'description' => 'Le panda légendaire.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Rare : 2 évolutions
       ['id' => 139, 'name' => 'Aviarus', 'id_rarity' => 3, 'id_type' => 4, 'attack_power' => 67, 'health_points' => 81, 'evolution_stage' => 0, 'description' => 'Un oiseau de proie.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
@@ -87,7 +87,7 @@ class NormalMonsterSeeder extends Seeder
       ['id' => 152, 'name' => 'Éléphantos', 'id_rarity' => 4, 'id_type' => 4, 'attack_power' => 110, 'health_points' => 125, 'evolution_stage' => 0, 'description' => 'Un éléphant géant et sage.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Épique : sans évolution
-      ['id' => 153, 'name' => 'Mammouth', 'id_rarity' => 4, 'id_type' => 4, 'attack_power' => 112, 'health_points' => 122, 'evolution_stage' => 0, 'description' => 'Un mammouth préhistorique.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 153, 'name' => 'Kangarix', 'id_rarity' => 4, 'id_type' => 4, 'attack_power' => 112, 'health_points' => 122, 'evolution_stage' => 0, 'description' => 'Un kangourou boxeur.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // ============ LÉGENDAIRES (2 monstres) ============
       ['id' => 154, 'name' => 'Primalis', 'id_rarity' => 5, 'id_type' => 4, 'attack_power' => 157, 'health_points' => 186, 'evolution_stage' => 0, 'description' => 'La créature ancestrale originelle.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],

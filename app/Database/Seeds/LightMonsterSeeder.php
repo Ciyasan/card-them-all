@@ -51,9 +51,9 @@ class LightMonsterSeeder extends Seeder
 
       // ============ RARETÉ RARE (9 monstres) ============
       // Lignée 1 Rare : 3 évolutions
-      ['id' => 175, 'name' => 'Luminaris', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 71, 'health_points' => 75, 'evolution_stage' => 0, 'description' => 'Un ange gardien.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 176, 'name' => 'Lumindrax', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 86, 'health_points' => 90, 'evolution_stage' => 1, 'description' => 'Un archange rayonnant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 177, 'name' => 'Lumindrax Rex', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 101, 'health_points' => 105, 'evolution_stage' => 2, 'description' => 'Le prince des anges.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 175, 'name' => 'Colibryx', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 71, 'health_points' => 75, 'evolution_stage' => 0, 'description' => 'Un colibri lumineux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 176, 'name' => 'Cygnalix', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 86, 'health_points' => 90, 'evolution_stage' => 1, 'description' => 'Un cygne de lumière.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 177, 'name' => 'Phénixlux', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 101, 'health_points' => 105, 'evolution_stage' => 2, 'description' => 'Un phénix de lumière pure.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Rare : 2 évolutions
       ['id' => 178, 'name' => 'Célestus', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 75, 'health_points' => 79, 'evolution_stage' => 0, 'description' => 'Un messager céleste.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
@@ -64,10 +64,10 @@ class LightMonsterSeeder extends Seeder
       ['id' => 181, 'name' => 'Prismalis', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 83, 'health_points' => 97, 'evolution_stage' => 1, 'description' => 'Un arc-en-ciel vivant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Rare : sans évolution
-      ['id' => 182, 'name' => 'Divinor', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 77, 'health_points' => 83, 'evolution_stage' => 0, 'description' => 'Une divinité mineure.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 182, 'name' => 'Papillux', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 77, 'health_points' => 83, 'evolution_stage' => 0, 'description' => 'Un papillon lumineux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Rare : sans évolution
-      ['id' => 183, 'name' => 'Sanctus', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 79, 'health_points' => 85, 'evolution_stage' => 0, 'description' => 'Un esprit sacré.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 183, 'name' => 'Lucila', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 79, 'health_points' => 85, 'evolution_stage' => 0, 'description' => 'Une luciole dorée.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // ============ RARETÉ ÉPIQUE (9 monstres) ============
       // Lignée 1 Épique : 3 évolutions

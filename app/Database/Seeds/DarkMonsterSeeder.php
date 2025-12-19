@@ -56,12 +56,12 @@ class DarkMonsterSeeder extends Seeder
       ['id' => 216, 'name' => 'Ténébragon', 'id_rarity' => 3, 'id_type' => 6, 'attack_power' => 99, 'health_points' => 107, 'evolution_stage' => 2, 'description' => 'Le dragon des ténèbres.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Rare : 2 évolutions
-      ['id' => 217, 'name' => 'Abyssor', 'id_rarity' => 3, 'id_type' => 6, 'attack_power' => 72, 'health_points' => 80, 'evolution_stage' => 0, 'description' => 'Une créature abyssale.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 218, 'name' => 'Abyssalis', 'id_rarity' => 3, 'id_type' => 6, 'attack_power' => 87, 'health_points' => 95, 'evolution_stage' => 1, 'description' => 'Le gardien des abysses.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 217, 'name' => 'Lupombryx', 'id_rarity' => 3, 'id_type' => 6, 'attack_power' => 72, 'health_points' => 80, 'evolution_stage' => 0, 'description' => 'Un loup des ombres.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 218, 'name' => 'Lupoctis', 'id_rarity' => 3, 'id_type' => 6, 'attack_power' => 87, 'health_points' => 95, 'evolution_stage' => 1, 'description' => 'Le loup alpha noir.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 3 Rare : 2 évolutions
-      ['id' => 219, 'name' => 'Noircius', 'id_rarity' => 3, 'id_type' => 6, 'attack_power' => 70, 'health_points' => 78, 'evolution_stage' => 0, 'description' => 'L\'essence du noir absolu.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 220, 'name' => 'Noidrax', 'id_rarity' => 3, 'id_type' => 6, 'attack_power' => 85, 'health_points' => 93, 'evolution_stage' => 1, 'description' => 'Le titan de l\'obscurité.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 219, 'name' => 'Pantherix', 'id_rarity' => 3, 'id_type' => 6, 'attack_power' => 70, 'health_points' => 78, 'evolution_stage' => 0, 'description' => 'Une panthère noire féline.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 220, 'name' => 'Pantheroctis', 'id_rarity' => 3, 'id_type' => 6, 'attack_power' => 85, 'health_points' => 93, 'evolution_stage' => 1, 'description' => 'La panthère des ténèbres.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Rare : sans évolution
       ['id' => 221, 'name' => 'Démonis', 'id_rarity' => 3, 'id_type' => 6, 'attack_power' => 75, 'health_points' => 83, 'evolution_stage' => 0, 'description' => 'Un démon mineur.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],

@@ -51,9 +51,9 @@ class EarthMonsterSeeder extends Seeder
 
       // ============ RARETÉ RARE (9 monstres) ============
       // Lignée 1 Rare : 3 évolutions
-      ['id' => 331, 'name' => 'Golemius', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 68, 'health_points' => 78, 'evolution_stage' => 0, 'description' => 'Un golem de pierre ancestral.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 332, 'name' => 'Golemor', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 83, 'health_points' => 93, 'evolution_stage' => 1, 'description' => 'Le titan golem.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 333, 'name' => 'Golemagon', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 98, 'health_points' => 108, 'evolution_stage' => 2, 'description' => 'Le dragon golem.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 331, 'name' => 'Talpix', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 68, 'health_points' => 78, 'evolution_stage' => 0, 'description' => 'Une taupe creuseuse.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 332, 'name' => 'Tejonix', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 83, 'health_points' => 93, 'evolution_stage' => 1, 'description' => 'Un blaireau de terre.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 333, 'name' => 'Ursagon', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 98, 'health_points' => 108, 'evolution_stage' => 2, 'description' => 'Un ours de pierre titan.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Rare : 2 évolutions
       ['id' => 334, 'name' => 'Diamantix', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 70, 'health_points' => 76, 'evolution_stage' => 0, 'description' => 'Un diamant vivant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
@@ -64,10 +64,10 @@ class EarthMonsterSeeder extends Seeder
       ['id' => 337, 'name' => 'Séismor', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 89, 'health_points' => 95, 'evolution_stage' => 1, 'description' => 'Le maître des séismes.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Rare : sans évolution
-      ['id' => 338, 'name' => 'Obsidiis', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 78, 'health_points' => 82, 'evolution_stage' => 0, 'description' => 'L\'obsidienne noire.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 338, 'name' => 'Scarabor', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 78, 'health_points' => 82, 'evolution_stage' => 0, 'description' => 'Un scarabée doré.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Rare : sans évolution
-      ['id' => 339, 'name' => 'Marbralis', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 76, 'health_points' => 84, 'evolution_stage' => 0, 'description' => 'Le marbre éternel.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 339, 'name' => 'Tatouix', 'id_rarity' => 3, 'id_type' => 9, 'attack_power' => 76, 'health_points' => 84, 'evolution_stage' => 0, 'description' => 'Un tatou blindé.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // ============ RARETÉ ÉPIQUE (9 monstres) ============
       // Lignée 1 Épique : 3 évolutions

@@ -51,17 +51,17 @@ class AirMonsterSeeder extends Seeder
 
       // ============ RARETÉ RARE (9 monstres) ============
       // Lignée 1 Rare : 3 évolutions
-      ['id' => 292, 'name' => 'Tempestus', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 76, 'health_points' => 70, 'evolution_stage' => 0, 'description' => 'L\'esprit de la tempête.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 293, 'name' => 'Tempestior', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 91, 'health_points' => 85, 'evolution_stage' => 1, 'description' => 'Le seigneur de la tempête.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 294, 'name' => 'Tempestagon', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 106, 'health_points' => 100, 'evolution_stage' => 2, 'description' => 'Le dragon des tempêtes.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 292, 'name' => 'Libellus', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 76, 'health_points' => 70, 'evolution_stage' => 0, 'description' => 'Une libellule rapide.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 293, 'name' => 'Libellior', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 91, 'health_points' => 85, 'evolution_stage' => 1, 'description' => 'Une libellule géante chasseuse.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 294, 'name' => 'Libelloctis', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 106, 'health_points' => 100, 'evolution_stage' => 2, 'description' => 'Le titan libellule.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Rare : 2 évolutions
       ['id' => 295, 'name' => 'Aquilus', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 74, 'health_points' => 72, 'evolution_stage' => 0, 'description' => 'Un aigle majestueux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
       ['id' => 296, 'name' => 'Aquilonis', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 89, 'health_points' => 87, 'evolution_stage' => 1, 'description' => 'Le roi des cieux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 3 Rare : 2 évolutions
-      ['id' => 297, 'name' => 'Tornadus', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 78, 'health_points' => 74, 'evolution_stage' => 0, 'description' => 'Une tornade furieuse.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 298, 'name' => 'Tornadior', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 93, 'health_points' => 89, 'evolution_stage' => 1, 'description' => 'Le maître des tornades.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 297, 'name' => 'Apix', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 78, 'health_points' => 74, 'evolution_stage' => 0, 'description' => 'Une abeille travailleuse.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 298, 'name' => 'Vespior', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 93, 'health_points' => 89, 'evolution_stage' => 1, 'description' => 'Un frelon géant féroce.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Rare : sans évolution
       ['id' => 299, 'name' => 'Sirocco', 'id_rarity' => 3, 'id_type' => 8, 'attack_power' => 82, 'health_points' => 78, 'evolution_stage' => 0, 'description' => 'Le vent du désert.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],

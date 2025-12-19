@@ -193,66 +193,66 @@
     },
     {
       "id": 67,
-      "nom": "Sylvain",
+      "nom": "Chameleonis",
       "rareté": "Épique",
-      "description": "Un gardien sylvestre",
-      "prompt_ia": "A sylvan guardian, forest protector creature, tree-like humanoid, wise woodland defender, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un caméléon de la jungle",
+      "prompt_ia": "A jungle chameleon, colorful chameleon with green and yellow scales, long curled tail, color-changing reptile, plant camouflage expert, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 68,
-      "nom": "Sylvanos",
+      "nom": "Iguanix",
       "rareté": "Épique",
-      "description": "Le titan de la forêt",
-      "prompt_ia": "The forest titan, massive woodland giant, enormous tree being, powerful nature colossus, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un iguane végétal géant",
+      "prompt_ia": "A giant plant iguana, large green iguana with leaf-like dorsal spines, forest green scales with plant patterns, powerful jungle reptile, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 69,
-      "nom": "Sylvanoctis",
+      "nom": "Varanoctis",
       "rareté": "Épique",
-      "description": "Le seigneur suprême des forêts",
-      "prompt_ia": "The supreme forest lord, ultimate woodland ruler, ancient tree deity, majestic forest sovereign, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le dragon de Komodo végétal",
+      "prompt_ia": "The plant Komodo dragon, massive jungle monitor lizard, enormous reptile with moss and vines growing on scales, legendary forest predator, powerful nature beast, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 70,
-      "nom": "Carnivora",
+      "nom": "Mantis",
       "rareté": "Épique",
-      "description": "Une plante carnivore géante",
-      "prompt_ia": "A giant carnivorous plant, huge venus flytrap creature, sharp teeth and trap jaws, menacing plant predator, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une mante religieuse végétale",
+      "prompt_ia": "A plant praying mantis, green mantis insect with leaf-like wings, sharp front legs for hunting, elegant predator of the garden, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 71,
-      "nom": "Carnivorax",
+      "nom": "Mantoctis",
       "rareté": "Épique",
-      "description": "Un monstre végétal dévoreur",
-      "prompt_ia": "A devouring plant monster, massive carnivorous plant beast, multiple trap mouths, terrifying plant creature, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "La mante religieuse titanesque",
+      "prompt_ia": "The titanic praying mantis, enormous mantis warrior, giant insect predator with blade-like arms, forest green exoskeleton with leaf patterns, legendary garden hunter, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 72,
-      "nom": "Racinos",
+      "nom": "Ranixus",
       "rareté": "Épique",
-      "description": "Des racines vivantes",
-      "prompt_ia": "Living roots, animated root creature, thick underground roots surfacing, earthy power, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une grenouille de la jungle",
+      "prompt_ia": "A jungle frog, bright green tree frog with large eyes, sticky toe pads, tropical rainforest amphibian, cute and agile, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 73,
-      "nom": "Racinoctis",
+      "nom": "Bufonoctis",
       "rareté": "Épique",
-      "description": "Le titan racinaire",
-      "prompt_ia": "The root titan, massive root system being, enormous underground network, colossal root creature, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le crapaud géant des marais",
+      "prompt_ia": "The giant swamp toad, enormous toad with mossy back, powerful amphibian covered in vegetation, bulging eyes and wide mouth, legendary forest toad, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 74,
-      "nom": "Sporius",
+      "nom": "Locustix",
       "rareté": "Épique",
-      "description": "Une nuée de spores toxiques",
-      "prompt_ia": "A swarm of toxic spores, poisonous spore cloud creature, purple and green spores, hazardous mushroom being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une sauterelle destructrice",
+      "prompt_ia": "A destructive grasshopper, large green locust insect, powerful jumping legs, leaf-eating pest, garden menace, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 75,
-      "nom": "Verdamor",
+      "nom": "Koalix",
       "rareté": "Épique",
-      "description": "L'amour de la verdure incarné",
-      "prompt_ia": "The love of greenery incarnate, embodiment of plant life, beautiful green spirit, nature's love personified, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un koala des eucalyptus",
+      "prompt_ia": "An eucalyptus koala, cute gray koala with fuzzy ears, holding eucalyptus leaves, sleepy tree-dwelling marsupial, adorable forest dweller, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 76,

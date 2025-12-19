@@ -130,24 +130,24 @@
     },
     {
       "id": 292,
-      "nom": "Tempestus",
+      "nom": "Libellus",
       "rareté": "Rare",
-      "description": "L'esprit de la tempête",
-      "prompt_ia": "The spirit of the storm, tempest spirit creature, storm embodiment, swirling clouds and wind, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une libellule rapide",
+      "prompt_ia": "A fast dragonfly, swift dragonfly creature with iridescent wings, blue and green metallic colors, four transparent wings, agile aerial hunter, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 293,
-      "nom": "Tempestior",
+      "nom": "Libellior",
       "rareté": "Rare",
-      "description": "Le seigneur de la tempête",
-      "prompt_ia": "The lord of the storm, storm lord creature, commanding storms and winds, powerful weather deity, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une libellule géante chasseuse",
+      "prompt_ia": "A giant hunter dragonfly, large predatory dragonfly with powerful mandibles, emerald green and sapphire blue colors, massive transparent wings with intricate patterns, fierce aerial predator, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 294,
-      "nom": "Tempestagon",
+      "nom": "Libelloctis",
       "rareté": "Rare",
-      "description": "Le dragon des tempêtes",
-      "prompt_ia": "The dragon of storms, storm dragon creature, dragon made of tempest, wind and clouds combined, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Le titan libellule",
+      "prompt_ia": "The dragonfly titan, colossal dragonfly with six wings, rainbow iridescent colors, enormous compound eyes, ancient aerial guardian, multiple layered wings creating wind vortexes, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 295,
@@ -165,17 +165,17 @@
     },
     {
       "id": 297,
-      "nom": "Tornadus",
+      "nom": "Apix",
       "rareté": "Rare",
-      "description": "Une tornade furieuse",
-      "prompt_ia": "A furious tornado, raging tornado creature, violent wind spiral, terrifying twister, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une abeille travailleuse",
+      "prompt_ia": "A hardworking bee, diligent bee creature with fuzzy body, yellow and black stripes, transparent wings, carrying pollen, friendly pollinator, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 298,
-      "nom": "Tornadior",
+      "nom": "Vespior",
       "rareté": "Rare",
-      "description": "Le maître des tornades",
-      "prompt_ia": "The master of tornadoes, tornado master creature, controlling multiple twisters, supreme wind vortex, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un frelon géant féroce",
+      "prompt_ia": "A fierce giant hornet, massive hornet warrior with powerful stinger, orange and black aggressive colors, large mandibles, intimidating wings, dangerous aerial fighter, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 299,

@@ -130,24 +130,24 @@
     },
     {
       "id": 253,
-      "nom": "Électrus",
+      "nom": "Anguillix",
       "rareté": "Rare",
-      "description": "L'incarnation de l'électricité",
-      "prompt_ia": "The incarnation of electricity, electric embodiment, humanoid electric form, pure electrical energy, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une anguille électrique",
+      "prompt_ia": "An electric eel, sleek electric eel creature with glowing yellow stripes, serpentine body crackling with electricity, blue and yellow colors, dangerous aquatic predator, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 254,
-      "nom": "Électron",
+      "nom": "Anguillor",
       "rareté": "Rare",
-      "description": "Le titan électrique",
-      "prompt_ia": "The electric titan, electric giant creature, massive being of lightning, overwhelming electric power, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une anguille titan",
+      "prompt_ia": "A titan eel, massive electric eel with powerful electrical discharge, enormous serpentine creature, bright yellow lightning patterns on dark blue body, intimidating aquatic beast, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 255,
-      "nom": "Électragon",
+      "nom": "Anguiloctis",
       "rareté": "Rare",
-      "description": "Le dragon électrique suprême",
-      "prompt_ia": "The supreme electric dragon, ultimate lightning dragon, majestic electric dragon, yellow and blue with crackling energy, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Le léviathan électrique",
+      "prompt_ia": "The electric leviathan, colossal electric sea serpent, legendary eel with dragon features, multiple electric arcs surrounding body, golden yellow and electric blue, mythical underwater beast, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 256,
@@ -179,17 +179,17 @@
     },
     {
       "id": 260,
-      "nom": "Ampérus",
+      "nom": "Raylis",
       "rareté": "Rare",
-      "description": "La mesure du courant incarnée",
-      "prompt_ia": "The measurement of current incarnate, amperage embodiment, scientific electric concept alive, precise electric being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une raie électrique",
+      "prompt_ia": "An electric ray, flat electric stingray creature with glowing spots, elegant ray with electric organs, blue and yellow patterns, graceful underwater glider, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 261,
-      "nom": "Ionix",
+      "nom": "Globix",
       "rareté": "Rare",
-      "description": "Une ionisation vivante",
-      "prompt_ia": "A living ionization, ion creature, charged particles glowing, electric chemistry being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un poisson-globe électrique",
+      "prompt_ia": "An electric pufferfish, round pufferfish with electric spikes, inflated body covered in electric quills, yellow with blue electric spots, cute but dangerous, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 262,

@@ -4,24 +4,24 @@
   "monstres": [
     {
       "id": 79,
-      "nom": "Gouttelette",
+      "nom": "Delphinix",
       "rareté": "Commun",
-      "description": "Une simple goutte d'eau dotée de conscience",
-      "prompt_ia": "A small, conscious water droplet creature with cute eyes, tiny water spirit, blue and light blue colors, transparent and shiny, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un jeune dauphin joueur",
+      "prompt_ia": "A playful young dolphin, cute baby dolphin with smooth blue-gray skin, friendly smile with intelligent eyes, small marine mammal, agile swimmer, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 80,
-      "nom": "Flaquix",
+      "nom": "Orcalius",
       "rareté": "Commun",
-      "description": "Une flaque d'eau qui glisse",
-      "prompt_ia": "A sliding water puddle creature, playful puddle being, blue water with ripples, fluid movement, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une orque majestueuse",
+      "prompt_ia": "A majestic orca whale, killer whale with black and white patterns, powerful marine predator, distinctive white eye patches, sleek body with dorsal fin, intelligent ocean hunter, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 81,
-      "nom": "Ondulus",
+      "nom": "Baleinus",
       "rareté": "Commun",
-      "description": "Des ondulations puissantes",
-      "prompt_ia": "A powerful wave ripple creature, strong water waves being, blue and white water waves, dynamic motion, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une baleine colossale",
+      "prompt_ia": "A colossal whale, massive blue whale with enormous size, gentle giant of the ocean, streamlined body with baleen plates, water spout from blowhole, largest marine mammal, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 82,
@@ -130,59 +130,59 @@
     },
     {
       "id": 97,
-      "nom": "Marinus",
+      "nom": "Tortugon",
       "rareté": "Rare",
-      "description": "Une créature des profondeurs",
-      "prompt_ia": "A deep sea creature, mysterious ocean depths being, dark blue with bioluminescent spots, aquatic and mystical, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une jeune tortue marine",
+      "prompt_ia": "A young sea turtle, cute marine turtle with flippers, green shell with blue accents, swimming gracefully, friendly ocean turtle, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 98,
-      "nom": "Marinthos",
+      "nom": "Tortugoss",
       "rareté": "Rare",
-      "description": "Le seigneur des abysses",
-      "prompt_ia": "The lord of the abyss, powerful deep sea ruler, dark blue with glowing features, majestic underwater being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une tortue géante ancestrale",
+      "prompt_ia": "A giant ancient sea turtle, massive turtle with weathered shell, wise old marine turtle, large flippers, coral and barnacles on shell, majestic ocean guardian, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 99,
-      "nom": "Marindros Rex",
+      "nom": "Tortugoctis",
       "rareté": "Rare",
-      "description": "Le roi des océans profonds",
-      "prompt_ia": "The king of deep oceans, regal ocean monarch with crown, dark blue and silver colors, royal deep sea being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Le titan tortue des océans",
+      "prompt_ia": "The ocean turtle titan, colossal sea turtle carrying islands on shell, legendary massive turtle, ancient oceanic deity, mountains and vegetation on back, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 100,
-      "nom": "Cascados",
+      "nom": "Loutrelin",
       "rareté": "Rare",
-      "description": "Une cascade vivante",
-      "prompt_ia": "A living waterfall creature, animated cascade being, flowing blue water with white foam, powerful water flow, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un bébé loutre joueur",
+      "prompt_ia": "A playful baby otter, cute baby otter with fluffy brown fur, small water mammal with tiny paws, round innocent eyes, swimming playfully, adorable young otter, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 101,
-      "nom": "Catarax",
+      "nom": "Loutragos",
       "rareté": "Rare",
-      "description": "Une cataracte dévastatrice",
-      "prompt_ia": "A devastating cataract creature, massive waterfall being with intense power, blue and white crashing water, destructive force, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une loutre adulte agile",
+      "prompt_ia": "An agile adult otter, sleek otter with smooth brown fur, powerful swimmer with webbed paws, playful and intelligent water mammal, graceful movements, expert fisher, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 102,
-      "nom": "Vaporin",
+      "nom": "Médusix",
       "rareté": "Rare",
-      "description": "Un esprit de vapeur",
-      "prompt_ia": "A steam spirit creature, ethereal mist being, light blue and white vapor, misty and translucent, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une méduse élégante",
+      "prompt_ia": "An elegant jellyfish, graceful jellyfish creature with flowing tentacles, translucent body with glowing blue and purple, bioluminescent patterns, floating peacefully, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 103,
-      "nom": "Vaporon",
+      "nom": "Médusalis",
       "rareté": "Rare",
-      "description": "Le maître de la vapeur",
-      "prompt_ia": "The master of steam, powerful vapor controller, white and light blue mist clouds, commanding presence, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une méduse géante venimeuse",
+      "prompt_ia": "A giant venomous jellyfish, massive jellyfish with long stinging tentacles, bright pink and electric blue colors, dangerous and majestic, glowing patterns, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 104,
-      "nom": "Hydrus",
+      "nom": "Hippocampus",
       "rareté": "Rare",
-      "description": "L'essence de l'eau pure",
-      "prompt_ia": "The essence of pure water, crystal clear water elemental, pristine blue transparent form, pure and luminous, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un hippocampe majestueux",
+      "prompt_ia": "A majestic seahorse, elegant seahorse creature with ornate features, golden and turquoise colors, curled tail, regal appearance, detailed scales and fins, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 105,
@@ -193,24 +193,24 @@
     },
     {
       "id": 106,
-      "nom": "Tsunamin",
+      "nom": "Clownix",
       "rareté": "Épique",
-      "description": "Une vague destructrice naissante",
-      "prompt_ia": "A nascent destructive wave, emerging tsunami being, massive blue wave forming, powerful water force, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un poisson clown vif et coloré",
+      "prompt_ia": "A lively clownfish, vibrant orange and white striped fish, small tropical clownfish with black outlines, playful sea anemone dweller, bright colors with friendly appearance, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 107,
-      "nom": "Tsunamis",
+      "nom": "Thunos",
       "rareté": "Épique",
-      "description": "Une force océanique dévastatrice",
-      "prompt_ia": "A devastating ocean force, huge tsunami wave creature, towering blue and white water wall, immense power, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un thon puissant et rapide",
+      "prompt_ia": "A powerful fast tuna, sleek bluefin tuna with streamlined body, silver and blue metallic scales, muscular fast swimmer, ocean speedster, dynamic pose, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 108,
-      "nom": "Tsunamoctis",
+      "nom": "Sharkus",
       "rareté": "Épique",
-      "description": "Le raz-de-marée ultime",
-      "prompt_ia": "The ultimate tidal wave, colossal tsunami being, gigantic blue wave with white foam, supreme water force, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un requin redoutable et majestueux",
+      "prompt_ia": "A formidable majestic shark, powerful great white shark with gray body and white underbelly, sharp teeth visible, intimidating apex predator, muscular ocean hunter, fierce but noble, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 109,
@@ -249,10 +249,10 @@
     },
     {
       "id": 114,
-      "nom": "Océanis",
+      "nom": "Mantarion",
       "rareté": "Épique",
-      "description": "L'incarnation de l'océan",
-      "prompt_ia": "The incarnation of the ocean, ocean deity creature, deep blue water with waves and currents, powerful sea entity, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une raie manta géante majestueuse",
+      "prompt_ia": "A giant majestic manta ray, colossal manta ray with enormous wingspan, graceful blue and white patterns, elegant ocean glider with flowing fins, peaceful gentle giant of the sea, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 115,
@@ -272,8 +272,8 @@
       "id": 117,
       "nom": "Aqua Infinitus",
       "rareté": "Mythique",
-      "description": "Le dieu primordial de l'eau",
-      "prompt_ia": "The primordial water god, supreme water deity with cosmic powers, glowing blue and white divine water, ultimate aquatic being, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "L'essence cosmique de toutes les eaux",
+      "prompt_ia": "The cosmic essence of all waters, ethereal water entity made of pure flowing energy, galaxies and stars within translucent liquid form, cosmic blue and white nebula patterns, transcendent being beyond physical form, infinite ocean of space and time, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     }
   ]
 }

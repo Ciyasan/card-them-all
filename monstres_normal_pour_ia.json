@@ -130,24 +130,24 @@
     },
     {
       "id": 136,
-      "nom": "Panthéon",
+      "nom": "Pandoux",
       "rareté": "Rare",
-      "description": "Une panthère noire élégante",
-      "prompt_ia": "An elegant black panther, sleek panther creature, black fur with piercing eyes, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un panda roux joueur",
+      "prompt_ia": "A playful red panda, cute red panda with russet fur and ringed tail, climbing and agile, adorable tree dweller, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 137,
-      "nom": "Pantheros",
+      "nom": "Pandor",
       "rareté": "Rare",
-      "description": "Une panthère sauvage",
-      "prompt_ia": "A wild panther, fierce panther creature, powerful predator with sharp claws, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un panda géant paisible",
+      "prompt_ia": "A peaceful giant panda, large panda with black and white fur, bamboo eater, gentle and strong, round body with distinctive markings, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 138,
-      "nom": "Panthodonte",
+      "nom": "Pandoctis",
       "rareté": "Rare",
-      "description": "Un félin légendaire à sabres",
-      "prompt_ia": "A legendary saber-toothed feline, panther with long fangs, prehistoric predator, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Le panda légendaire",
+      "prompt_ia": "The legendary panda, enormous ancient panda warrior, massive black and white bear with mystical aura, powerful bamboo guardian, majestic and wise, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 139,
@@ -249,10 +249,10 @@
     },
     {
       "id": 153,
-      "nom": "Rhinocor",
+      "nom": "Kangarix",
       "rareté": "Épique",
-      "description": "Un rhinocéros blindé",
-      "prompt_ia": "An armored rhinoceros, heavily plated rhino creature, thick armor with powerful horn, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un kangourou boxeur",
+      "prompt_ia": "A boxing kangaroo, powerful kangaroo with muscular arms, fighting stance with raised fists, strong tail for balance, Australian outback warrior, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 154,

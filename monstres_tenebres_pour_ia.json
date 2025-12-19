@@ -151,31 +151,31 @@
     },
     {
       "id": 217,
-      "nom": "Abyssor",
+      "nom": "Lupombryx",
       "rareté": "Rare",
-      "description": "Une créature abyssale",
-      "prompt_ia": "An abyssal creature, deep abyss being, dark blue and black, otherworldly form, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un loup des ombres",
+      "prompt_ia": "A shadow wolf, dark wolf with black fur and glowing red eyes, smoke and shadows emanating from body, fierce predator of the night, menacing but elegant, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 218,
-      "nom": "Abyssalis",
+      "nom": "Lupoctis",
       "rareté": "Rare",
-      "description": "Le gardien des abysses",
-      "prompt_ia": "The guardian of the abyss, abyss protector, massive dark form, deep sea darkness, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Le loup alpha noir",
+      "prompt_ia": "The black alpha wolf, massive dark wolf pack leader, pitch black fur with purple aura, glowing violet eyes, commanding presence, powerful shadow beast, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 219,
-      "nom": "Noircius",
+      "nom": "Pantherix",
       "rareté": "Rare",
-      "description": "L'essence du noir absolu",
-      "prompt_ia": "The essence of absolute black, pure black creature, perfect darkness embodied, void-like being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une panthère noire féline",
+      "prompt_ia": "A black panther feline, sleek black panther with yellow eyes, muscular and agile, shadows following its movements, silent nocturnal hunter, elegant and dangerous, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 220,
-      "nom": "Noidrax",
+      "nom": "Pantheroctis",
       "rareté": "Rare",
-      "description": "Le titan de l'obscurité",
-      "prompt_ia": "The titan of obscurity, darkness titan, enormous shadow being, overwhelming dark presence, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "La panthère des ténèbres",
+      "prompt_ia": "The panther of darkness, enormous shadow panther with dark aura, black fur with purple energy patterns, mystical feline predator, legendary night beast, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 221,

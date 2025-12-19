@@ -51,9 +51,9 @@ class ElectricMonsterSeeder extends Seeder
 
       // ============ RARETÉ RARE (9 monstres) ============
       // Lignée 1 Rare : 3 évolutions
-      ['id' => 253, 'name' => 'Électrus', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 72, 'health_points' => 74, 'evolution_stage' => 0, 'description' => 'L\'incarnation de l\'électricité.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 254, 'name' => 'Électron', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 87, 'health_points' => 89, 'evolution_stage' => 1, 'description' => 'Le titan électrique.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 255, 'name' => 'Électragon', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 102, 'health_points' => 104, 'evolution_stage' => 2, 'description' => 'Le dragon électrique suprême.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 253, 'name' => 'Anguillix', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 72, 'health_points' => 74, 'evolution_stage' => 0, 'description' => 'Une anguille électrique.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 254, 'name' => 'Anguillor', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 87, 'health_points' => 89, 'evolution_stage' => 1, 'description' => 'Une anguille titan.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 255, 'name' => 'Anguiloctis', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 102, 'health_points' => 104, 'evolution_stage' => 2, 'description' => 'Le léviathan électrique.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Rare : 2 évolutions
       ['id' => 256, 'name' => 'Oragius', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 74, 'health_points' => 78, 'evolution_stage' => 0, 'description' => 'L\'esprit de l\'orage.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
@@ -64,10 +64,10 @@ class ElectricMonsterSeeder extends Seeder
       ['id' => 259, 'name' => 'Teslaris', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 91, 'health_points' => 91, 'evolution_stage' => 1, 'description' => 'Le maître de l\'énergie.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Rare : sans évolution
-      ['id' => 260, 'name' => 'Ampérus', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 78, 'health_points' => 82, 'evolution_stage' => 0, 'description' => 'La mesure du courant incarnée.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 260, 'name' => 'Raylis', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 78, 'health_points' => 82, 'evolution_stage' => 0, 'description' => 'Une raie électrique.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Rare : sans évolution
-      ['id' => 261, 'name' => 'Ionix', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 80, 'health_points' => 84, 'evolution_stage' => 0, 'description' => 'Une ionisation vivante.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 261, 'name' => 'Globix', 'id_rarity' => 3, 'id_type' => 7, 'attack_power' => 80, 'health_points' => 84, 'evolution_stage' => 0, 'description' => 'Un poisson-globe électrique.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // ============ RARETÉ ÉPIQUE (9 monstres) ============
       // Lignée 1 Épique : 3 évolutions

@@ -16,12 +16,12 @@ class FireMonsterSeeder extends Seeder
       ['id' => 3, 'name' => 'Brasibus', 'id_rarity' => 1, 'id_type' => 1, 'attack_power' => 50, 'health_points' => 60, 'evolution_stage' => 2, 'description' => 'Un brasier intense et incontrôlable.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Commun : 2 évolutions (stade 0, 1)
-      ['id' => 4, 'name' => 'Brindille', 'id_rarity' => 1, 'id_type' => 1, 'attack_power' => 18, 'health_points' => 32, 'evolution_stage' => 0, 'description' => 'Un petit bâton enflammé.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 5, 'name' => 'Bûcheron', 'id_rarity' => 1, 'id_type' => 1, 'attack_power' => 33, 'health_points' => 47, 'evolution_stage' => 1, 'description' => 'Une bûche brûlante.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 4, 'name' => 'Félixus', 'id_rarity' => 1, 'id_type' => 1, 'attack_power' => 18, 'health_points' => 32, 'evolution_stage' => 0, 'description' => 'Un chaton de feu espiègle.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 5, 'name' => 'Pyrofélis', 'id_rarity' => 1, 'id_type' => 1, 'attack_power' => 33, 'health_points' => 47, 'evolution_stage' => 1, 'description' => 'Un chat de feu élégant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 3 Commun : 2 évolutions (stade 0, 1)
-      ['id' => 6, 'name' => 'Étin', 'id_rarity' => 1, 'id_type' => 1, 'attack_power' => 22, 'health_points' => 28, 'evolution_stage' => 0, 'description' => 'Une étincelle vive.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 7, 'name' => 'Crépitus', 'id_rarity' => 1, 'id_type' => 1, 'attack_power' => 37, 'health_points' => 43, 'evolution_stage' => 1, 'description' => 'Un feu crépitant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 6, 'name' => 'Lanterneau', 'id_rarity' => 1, 'id_type' => 1, 'attack_power' => 22, 'health_points' => 28, 'evolution_stage' => 0, 'description' => 'Une petite lanterne de feu.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 7, 'name' => 'Lustrier', 'id_rarity' => 1, 'id_type' => 1, 'attack_power' => 37, 'health_points' => 43, 'evolution_stage' => 1, 'description' => 'Un lustre majestueux enflammé.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Commun : sans évolution
       ['id' => 8, 'name' => 'Briquet', 'id_rarity' => 1, 'id_type' => 1, 'attack_power' => 15, 'health_points' => 25, 'evolution_stage' => 0, 'description' => 'Un simple briquet animé.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
@@ -47,40 +47,40 @@ class FireMonsterSeeder extends Seeder
       ['id' => 17, 'name' => 'Torchon', 'id_rarity' => 2, 'id_type' => 1, 'attack_power' => 45, 'health_points' => 55, 'evolution_stage' => 0, 'description' => 'Une torche enflammée.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Peu commun : sans évolution
-      ['id' => 18, 'name' => 'Fumerol', 'id_rarity' => 2, 'id_type' => 1, 'attack_power' => 41, 'health_points' => 51, 'evolution_stage' => 0, 'description' => 'Un esprit de fumée brûlante.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 18, 'name' => 'Avixus', 'id_rarity' => 2, 'id_type' => 1, 'attack_power' => 41, 'health_points' => 51, 'evolution_stage' => 0, 'description' => 'Un oiseau de feu vif.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // ============ RARETÉ RARE (9 monstres) ============
       // Lignée 1 Rare : 3 évolutions
-      ['id' => 19, 'name' => 'Ignitus', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 65, 'health_points' => 75, 'evolution_stage' => 0, 'description' => 'Un esprit de feu ancestral.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 20, 'name' => 'Infernox', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 80, 'health_points' => 90, 'evolution_stage' => 1, 'description' => 'Un brasier incarné.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 21, 'name' => 'Infernus Rex', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 95, 'health_points' => 105, 'evolution_stage' => 2, 'description' => 'Le roi des brasiers.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 19, 'name' => 'Vulpyro', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 65, 'health_points' => 75, 'evolution_stage' => 0, 'description' => 'Un jeune renard de feu.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 20, 'name' => 'Kitsunox', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 80, 'health_points' => 90, 'evolution_stage' => 1, 'description' => 'Un renard à trois queues de feu.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 21, 'name' => 'Kyuubis', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 95, 'health_points' => 105, 'evolution_stage' => 2, 'description' => 'Le renard légendaire à neuf queues.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Rare : 2 évolutions
-      ['id' => 22, 'name' => 'Volcanis', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 70, 'health_points' => 80, 'evolution_stage' => 0, 'description' => 'Un monstre volcanique.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 23, 'name' => 'Volcandros', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 85, 'health_points' => 95, 'evolution_stage' => 1, 'description' => 'Un volcan vivant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 22, 'name' => 'Scaraflam', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 70, 'health_points' => 80, 'evolution_stage' => 0, 'description' => 'Un scarabée de lave.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 23, 'name' => 'Titanscarab', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 85, 'health_points' => 95, 'evolution_stage' => 1, 'description' => 'Un titan scarabée de feu.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 3 Rare : 2 évolutions
       ['id' => 24, 'name' => 'Cindéra', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 68, 'health_points' => 78, 'evolution_stage' => 0, 'description' => 'Un amas de cendres ardentes.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
       ['id' => 25, 'name' => 'Cindragon', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 83, 'health_points' => 93, 'evolution_stage' => 1, 'description' => 'Un dragon de cendres.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Rare : sans évolution
-      ['id' => 26, 'name' => 'Combustor', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 72, 'health_points' => 82, 'evolution_stage' => 0, 'description' => 'Une combustion pure.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 26, 'name' => 'Météorus', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 72, 'health_points' => 82, 'evolution_stage' => 0, 'description' => 'Une météorite enflammée vivante.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Rare : sans évolution
       ['id' => 27, 'name' => 'Pyralis', 'id_rarity' => 3, 'id_type' => 1, 'attack_power' => 74, 'health_points' => 84, 'evolution_stage' => 0, 'description' => 'Un esprit pyromancie.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // ============ RARETÉ ÉPIQUE (9 monstres) ============
       // Lignée 1 Épique : 3 évolutions
-      ['id' => 28, 'name' => 'Magmor', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 100, 'health_points' => 110, 'evolution_stage' => 0, 'description' => 'Une créature de magma pur.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 29, 'name' => 'Magmarok', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 115, 'health_points' => 125, 'evolution_stage' => 1, 'description' => 'Un titan de lave.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 30, 'name' => 'Magmalodon', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 130, 'health_points' => 140, 'evolution_stage' => 2, 'description' => 'Le seigneur du magma.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 28, 'name' => 'Serpentis', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 100, 'health_points' => 110, 'evolution_stage' => 0, 'description' => 'Un serpent de feu sinueux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 29, 'name' => 'Basiliscus', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 115, 'health_points' => 125, 'evolution_stage' => 1, 'description' => 'Un basilic de feu royal.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 30, 'name' => 'Hydraflame', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 130, 'health_points' => 140, 'evolution_stage' => 2, 'description' => 'L\'hydre de feu à trois têtes.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Épique : 2 évolutions
-      ['id' => 31, 'name' => 'Emberon', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 105, 'health_points' => 115, 'evolution_stage' => 0, 'description' => 'Un être de braises éternelles.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 32, 'name' => 'Emberoth', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 120, 'health_points' => 130, 'evolution_stage' => 1, 'description' => 'Le colosse des braises.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 31, 'name' => 'Cavalier', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 105, 'health_points' => 115, 'evolution_stage' => 0, 'description' => 'Un jeune cheval de feu.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 32, 'name' => 'Pégase', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 120, 'health_points' => 130, 'evolution_stage' => 1, 'description' => 'Un cheval ailé de feu.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 3 Épique : 2 évolutions
-      ['id' => 33, 'name' => 'Flaméon', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 102, 'health_points' => 112, 'evolution_stage' => 0, 'description' => 'Un lion de feu majestueux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 33, 'name' => 'Flaméon', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 102, 'health_points' => 112, 'evolution_stage' => 0, 'description' => 'Un lionceau de feu courageux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
       ['id' => 34, 'name' => 'Flaméos Rex', 'id_rarity' => 4, 'id_type' => 1, 'attack_power' => 117, 'health_points' => 127, 'evolution_stage' => 1, 'description' => 'Le roi des lions de feu.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Épique : sans évolution
