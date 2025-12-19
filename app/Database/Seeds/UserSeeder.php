@@ -19,7 +19,7 @@ class UserSeeder extends Seeder
     ]);
     $users->save($admin);
     $admin = $users->findById($users->getInsertID());
-    $admin->addGroup('superadmin');
+    $admin->addGroup('admin');
 
     // ========== JOUEUR INTERMÉDIAIRE ==========
     $intermediate = new User([
