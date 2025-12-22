@@ -7,10 +7,17 @@ $routes->group('account', ['namespace' => 'App\Controllers\Front'], function($ro
     $routes->post('register', 'Account::doRegister');
 
     // Profil (nécessite d'être connecté)
-    $routes->get('profile', 'Account::profile', ['filter' => 'session']);
-    $routes->post('profile', 'Account::updateProfile', ['filter' => 'session']);
-    $routes->post('delete-avatar', 'Account::deleteAvatar', ['filter' => 'session']);
-});
+    $routes->get('profile', 'Account::profile', ['filter' => 'group:user,admin']);
+    $routes->post('profile', 'Account::updateProfile', ['filter' => 'group:user,admin']);
+    $routes->post('delete-avatar', 'Account::deleteAvatar', ['filter' => 'group:user,admin']);
 
-//dataTable
-$routes->post('/datatable/searchdatatable', 'DataTable::searchdatatable');
+    // Routes pour la collection de monstres utilisateurs (EN DEHORS du groupe account)
+    $routes->group('collections-monstres', [ 'filter' => 'group:user, admin'], function($routes) {
+        $routes->get('/', 'MonsterCollection::index');
+    });
+
+});
+    // dataTable
+    $routes->post('datatable/searchdatatable', 'DataTable::searchdatatable');
+
+
