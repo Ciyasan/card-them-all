@@ -22,6 +22,10 @@ class MasterSeeder extends Seeder
     echo "→ Ajout des logos des types de monstres...\n";
     $this->call('MonsterTypeLogoSeeder');
 
+    // ========== 2.5. EFFICACITÉS DES TYPES ==========
+    echo "→ Configuration des forces et faiblesses des types...\n";
+    $this->call('TypeEffectivenessSeeder');
+
     // ========== 3. MONSTRES PAR TYPE ==========
     echo "→ Peuplement des monstres de type Feu...\n";
     $this->call('FireMonsterSeeder');
