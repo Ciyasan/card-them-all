@@ -6,274 +6,274 @@
       "id": 157,
       "nom": "Luciole",
       "rareté": "Commun",
-      "description": "Une petite luciole brillante",
-      "prompt_ia": "A small bright firefly, glowing firefly creature, tiny with bioluminescent light, yellow and green glow, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un petit insecte lumineux.",
+      "prompt_ia": "A small bright firefly, tiny glowing firefly creature, bioluminescent light, yellow and green glow, cute insect, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 158,
       "nom": "Lumignon",
       "rareté": "Commun",
-      "description": "Une faible source de lumière",
-      "prompt_ia": "A faint light source, small glowing orb creature, soft white light, gentle glow, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une petite lumière vive.",
+      "prompt_ia": "A small bright light, tiny glowing light creature, soft white glow, radiant orb, gentle illumination, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 159,
       "nom": "Luminor",
       "rareté": "Commun",
-      "description": "Un rai de lumière dansant",
-      "prompt_ia": "A dancing light beam, playful light ray creature, white and gold rays, graceful movement, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un être de lumière pure.",
+      "prompt_ia": "A being of pure light, radiant light entity, white and gold luminescence, pure energy form, glowing brightly, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 160,
-      "nom": "Étincel",
+      "nom": "Moineaulux",
       "rareté": "Commun",
-      "description": "Une étincelle lumineuse",
-      "prompt_ia": "A luminous spark, bright spark creature, golden sparkle with energy, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un petit moineau lumineux.",
+      "prompt_ia": "A small luminous sparrow, tiny glowing bird with soft feathers, gentle white and gold light, cute small bird with shining wings, magical songbird, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 161,
-      "nom": "Étoilix",
+      "nom": "Passerlux",
       "rareté": "Commun",
-      "description": "Une petite étoile terrestre",
-      "prompt_ia": "A small earthly star, tiny star creature, five-pointed star with cute face, yellow with white glow, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un oiseau radieux et rapide.",
+      "prompt_ia": "A radiant and swift bird, shining fast bird creature, golden feathers, graceful flying, speed and light, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 162,
-      "nom": "Lumin",
+      "nom": "Gemmalux",
       "rareté": "Commun",
-      "description": "Une sphère de lumière pure",
-      "prompt_ia": "A sphere of pure light, glowing orb creature, perfect white sphere radiating light, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une petite gemme brillante.",
+      "prompt_ia": "A small shiny gem, tiny bright gemstone creature, sparkling crystal, glowing jewel, precious light stone, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 163,
-      "nom": "Luminex",
+      "nom": "Cristalor",
       "rareté": "Commun",
-      "description": "Un cristal lumineux",
-      "prompt_ia": "A luminous crystal, glowing crystal creature, transparent with inner light, white and gold, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un cristal doré étincelant.",
+      "prompt_ia": "A sparkling golden crystal, gleaming gold crystal creature, shimmering crystalline structure, radiant golden light, precious mineral, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 164,
-      "nom": "Candélix",
+      "nom": "Chandelle",
       "rareté": "Commun",
-      "description": "Une flamme douce et claire",
-      "prompt_ia": "A soft clear flame, gentle flame creature, white fire with calming aura, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une bougie magique lumineuse.",
+      "prompt_ia": "A magical luminous candle, enchanted glowing candle creature, warm flickering flame, soft golden light, mystical wax, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 165,
-      "nom": "Rayonix",
+      "nom": "Flambelin",
       "rareté": "Commun",
-      "description": "Un rayon de soleil concentré",
-      "prompt_ia": "A concentrated sunbeam, focused sun ray creature, golden beam of light, warm glow, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une flamme lumineuse.",
+      "prompt_ia": "A luminous flame, bright fire creature, white and gold flames, warm radiant light, glowing fire, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 166,
-      "nom": "Photon",
+      "nom": "Aurorion",
       "rareté": "Peu Commun",
-      "description": "Une particule de lumière",
-      "prompt_ia": "A light particle, photon creature, tiny glowing particle, pure energy form, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un esprit d'aurore boréale.",
+      "prompt_ia": "An aurora borealis spirit, northern lights creature, flowing ribbons of light, green and blue aurora, magical sky phenomenon, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 167,
-      "nom": "Photonius",
+      "nom": "Auroralis",
       "rareté": "Peu Commun",
-      "description": "Un essaim de photons",
-      "prompt_ia": "A swarm of photons, multiple light particles, cluster of glowing energy, white and gold, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une aurore éclatante.",
+      "prompt_ia": "A dazzling aurora, bright northern lights creature, vibrant aurora display, multi-colored light waves, purple green and blue, magnificent sky lights, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 168,
-      "nom": "Photonis",
+      "nom": "Auroradros",
       "rareté": "Peu Commun",
-      "description": "La lumière incarnée",
-      "prompt_ia": "The incarnated light, embodied light creature, humanoid light form, radiant being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le maître des aurores.",
+      "prompt_ia": "The master of auroras, aurora dragon creature, dragon made of northern lights, flowing colorful energy, majestic light dragon, supreme aurora being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 169,
-      "nom": "Aurorion",
+      "nom": "Licornelin",
       "rareté": "Peu Commun",
-      "description": "Une aurore boréale miniature",
-      "prompt_ia": "A miniature northern lights, small aurora creature, flowing ribbons of light, green and blue colors, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un poulain licorne lumineux.",
+      "prompt_ia": "A luminous unicorn foal, young glowing unicorn creature, baby unicorn with shining horn, soft white coat, magical gentle light, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 170,
-      "nom": "Auroradius",
+      "nom": "Licornor",
       "rareté": "Peu Commun",
-      "description": "Un voile d'aurore colorée",
-      "prompt_ia": "A veil of colored aurora, aurora curtain creature, multi-colored light waves, purple, green, and blue, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une licorne majestueuse rayonnante.",
+      "prompt_ia": "A majestic radiant unicorn, glowing elegant unicorn, shining white horse with golden horn, noble and graceful, divine magical creature, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 171,
-      "nom": "Auroradros",
+      "nom": "Médusélia",
       "rareté": "Peu Commun",
-      "description": "Le dragon des aurores",
-      "prompt_ia": "The dragon of auroras, dragon made of aurora lights, flowing colorful energy, majestic light dragon, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une méduse bioluminescente.",
+      "prompt_ia": "A bioluminescent jellyfish, glowing jellyfish creature, translucent body with light, flowing tentacles with soft glow, ocean light creature, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 172,
-      "nom": "Halion",
+      "nom": "Médusalux",
       "rareté": "Peu Commun",
-      "description": "Un halo sacré",
-      "prompt_ia": "A sacred halo, holy ring of light, golden circle glowing, divine aura, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une méduse royale rayonnante.",
+      "prompt_ia": "A radiant royal jellyfish, majestic glowing jellyfish creature, large luminescent body, graceful light tentacles, ocean queen, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 173,
-      "nom": "Radiance",
+      "nom": "Cervix",
       "rareté": "Peu Commun",
-      "description": "Une orbe rayonnante",
-      "prompt_ia": "A radiant orb, shining sphere creature, bright white orb with rays, luminous presence, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un cerf blanc lumineux.",
+      "prompt_ia": "A luminous white deer, glowing white stag creature, magnificent antlers with light, majestic forest spirit, noble cervine, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 174,
-      "nom": "Radiax",
+      "nom": "Mirolia",
       "rareté": "Peu Commun",
-      "description": "Un soleil miniature",
-      "prompt_ia": "A miniature sun, small sun creature, glowing sphere with corona, yellow and gold, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un miroir magique réfléchissant.",
+      "prompt_ia": "A reflective magical mirror, enchanted mirror creature, shimmering reflective surface, mystical glass, light reflection magic, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 175,
       "nom": "Colibryx",
       "rareté": "Rare",
-      "description": "Un colibri lumineux",
-      "prompt_ia": "A luminous hummingbird, tiny glowing hummingbird with iridescent feathers, rainbow colors shimmering, fast wings creating light trails, magical small bird, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+      "description": "Un colibri lumineux.",
+      "prompt_ia": "A luminous hummingbird, glowing hummingbird creature, iridescent feathers with light, rainbow shimmer, fast wings with light trails, magical small bird, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 176,
       "nom": "Cygnalix",
       "rareté": "Rare",
-      "description": "Un cygne de lumière",
-      "prompt_ia": "A light swan, elegant swan glowing with pure white light, graceful long neck, luminous feathers, majestic water bird radiating light, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un cygne de lumière.",
+      "prompt_ia": "A swan of light, elegant swan glowing with pure white light, graceful long neck, luminous feathers, majestic water bird radiating light, divine swan, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 177,
       "nom": "Phénixlux",
       "rareté": "Rare",
-      "description": "Un phénix de lumière pure",
-      "prompt_ia": "A pure light phoenix, majestic phoenix made of radiant light, golden and white flames, wings of pure luminescence, legendary rebirth bird, divine aura, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un phénix de lumière pure.",
+      "prompt_ia": "A phoenix of pure light, majestic light phoenix, golden and white flames, wings of pure luminescence, legendary rebirth bird, divine radiant aura, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 178,
-      "nom": "Séraphin",
+      "nom": "Fauconlux",
       "rareté": "Rare",
-      "description": "Un séraphin à six ailes",
-      "prompt_ia": "A six-winged seraph, seraphim with multiple wings, holy being with golden light, divine warrior, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un faucon lumineux rapide.",
+      "prompt_ia": "A fast luminous falcon, swift glowing hawk creature, light speed predator bird, golden feathers, sharp hunter with radiance, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 179,
-      "nom": "Séraphon",
+      "nom": "Aquilux",
       "rareté": "Rare",
-      "description": "Un guerrier céleste",
-      "prompt_ia": "A celestial warrior, heavenly fighter, armored light being with sword, heroic angel, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un aigle doré majestueux.",
+      "prompt_ia": "A majestic golden eagle, grand glowing eagle creature, powerful wings with golden light, noble predator bird, king of the skies, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 180,
-      "nom": "Séraphoctis",
+      "nom": "Prisma",
       "rareté": "Rare",
-      "description": "Le champion des cieux",
-      "prompt_ia": "The champion of the heavens, supreme celestial warrior, powerful seraph with divine weapon, legendary angel, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un cristal de lumière",
+      "prompt_ia": "A crystal of light, crystalline prism creature, rainbow light refraction, multi-colored crystal, prismatic beauty, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 181,
-      "nom": "Éclatix",
+      "nom": "Prismalis",
       "rareté": "Rare",
-      "description": "Une explosion de lumière",
-      "prompt_ia": "An explosion of light, burst of radiance creature, expanding white light, brilliant flash, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un arc-en-ciel vivant",
+      "prompt_ia": "A living rainbow, animated rainbow creature, flowing rainbow colors, bridge of light, spectrum of colors, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 182,
       "nom": "Papillux",
       "rareté": "Rare",
       "description": "Un papillon lumineux",
-      "prompt_ia": "A luminous butterfly, magical butterfly with glowing wings, iridescent wings with light patterns, pastel rainbow colors, delicate and beautiful, cartoon style, vibrant colors, colorful illustration, square format, 1:1 aspect ratio"
+      "prompt_ia": "A luminous butterfly, magical butterfly with glowing wings, iridescent wings with light patterns, pastel rainbow colors, delicate and beautiful, graceful flyer, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 183,
       "nom": "Lucila",
       "rareté": "Rare",
       "description": "Une luciole dorée",
-      "prompt_ia": "A golden firefly, elegant firefly with golden glow, large glowing abdomen emitting warm light, graceful wings, magical night insect, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "prompt_ia": "A golden firefly, elegant firefly with golden glow, large glowing abdomen emitting warm light, graceful wings, magical night insect, radiant presence, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 184,
-      "nom": "Bénédictus",
-      "rareté": "Rare",
-      "description": "La bénédiction divine",
-      "prompt_ia": "The divine blessing, blessed light entity, holy presence with gentle glow, sacred being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "nom": "Séraphin",
+      "rareté": "Épique",
+      "description": "Un séraphin aux ailes dorées",
+      "prompt_ia": "A seraph with golden wings, six-winged seraphim, holy being with golden light, multiple radiant wings, divine warrior angel, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 185,
-      "nom": "Prisma",
+      "nom": "Séraphion",
       "rareté": "Épique",
-      "description": "Un prisme cristallin",
-      "prompt_ia": "A crystalline prism, rainbow prism creature, refracting light into colors, multi-colored crystal, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Le séraphin gardien",
+      "prompt_ia": "The guardian seraph, protective seraphim creature, powerful angelic guardian, golden armor and wings, holy protector, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 186,
-      "nom": "Prismor",
+      "nom": "Séraphoctis",
       "rareté": "Épique",
-      "description": "Un arc-en-ciel vivant",
-      "prompt_ia": "A living rainbow, animated rainbow creature, flowing colors, bridge of light, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le séraphin suprême",
+      "prompt_ia": "The supreme seraph, ultimate seraphim being, most powerful angel, legendary divine warrior, magnificent golden wings, supreme celestial, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 187,
-      "nom": "Prismalis",
+      "nom": "Prismatix",
       "rareté": "Épique",
-      "description": "Le dragon arc-en-ciel",
-      "prompt_ia": "The rainbow dragon, dragon with rainbow scales, multi-colored light dragon, prismatic being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un cristal réfractant",
+      "prompt_ia": "A refracting crystal, prismatic crystal creature, light splitting into rainbow, multi-faceted gem, spectacular light display, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 188,
-      "nom": "Sanctus",
+      "nom": "Prismadros",
       "rareté": "Épique",
-      "description": "Un gardien sacré",
-      "prompt_ia": "A sacred guardian, holy protector, armored light being with shield, divine defender, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le titan cristallin",
+      "prompt_ia": "The crystalline titan, massive crystal dragon, rainbow light dragon, prismatic scales, legendary light refraction being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 189,
-      "nom": "Celestron",
+      "nom": "Flambleu",
       "rareté": "Épique",
-      "description": "Un être céleste pur",
-      "prompt_ia": "A pure celestial being, heavenly entity, ethereal light form, angelic presence, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Une flamme de lumière blanche",
+      "prompt_ia": "A white light flame, white fire creature, pure white flames, sacred fire, holy radiant blaze, intense luminous fire, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 190,
-      "nom": "Divinix",
+      "nom": "Flambelis",
       "rareté": "Épique",
-      "description": "La puissance divine",
-      "prompt_ia": "The divine power, godly force creature, overwhelming holy energy, supreme light being, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le feu sacré",
+      "prompt_ia": "The sacred fire, holy flames creature, divine white and gold fire, blessed blaze, eternal holy flame, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 191,
-      "nom": "Omnilumin",
+      "nom": "Licornoctis",
       "rareté": "Épique",
-      "description": "La lumière omnisciente",
-      "prompt_ia": "The omniscient light, all-knowing light being, radiating wisdom and power, cosmic awareness, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "La licorne divine légendaire.",
+      "prompt_ia": "The legendary divine unicorn, mythical radiant unicorn, supreme magical horse with glowing horn, ultimate light creature, majestic powerful presence, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 192,
-      "nom": "Paradisio",
+      "nom": "Dracolux",
       "rareté": "Épique",
-      "description": "L'essence du paradis",
-      "prompt_ia": "The essence of paradise, heavenly realm embodiment, peaceful golden light, divine perfection, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un dragon de lumière pure.",
+      "prompt_ia": "A dragon of pure light, radiant light dragon, glowing white and gold scales, majestic dragon with luminous wings, powerful legendary creature, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 193,
       "nom": "Apollyon",
       "rareté": "Légendaire",
-      "description": "L'incarnation de la lumière du jour",
-      "prompt_ia": "The incarnation of daylight, sun deity, radiant golden being, legendary Apollo-like creature, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "L'incarnation de la lumière du jour.",
+      "prompt_ia": "The incarnation of daylight, sun deity creature, radiant golden being, legendary Apollo-like entity, supreme solar power, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 194,
       "nom": "Stella Divine",
       "rareté": "Légendaire",
-      "description": "L'étoile des dieux",
-      "prompt_ia": "The star of the gods, divine star being, massive celestial entity, legendary stellar deity, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "L'étoile divine.",
+      "prompt_ia": "The divine star, celestial star deity, massive stellar entity, legendary star being, cosmic divine light, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 195,
       "nom": "Lux Aeterna",
       "rareté": "Mythique",
-      "description": "La lumière éternelle primordiale",
-      "prompt_ia": "The primordial eternal light, supreme light deity, infinite radiance, ultimate divine being, omnipotent light god, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "La lumière éternelle originelle.",
+      "prompt_ia": "The original eternal light, supreme light deity, primordial luminescence, ultimate divine being, omnipotent light god, infinite radiance, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     }
   ]
 }

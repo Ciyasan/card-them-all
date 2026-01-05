@@ -18,6 +18,14 @@
  */
 ?>
 
+<?php
+// Déterminer la couleur du texte en fonction du type
+$textColor = 'text-white';
+if (isset($type['name']) && strtolower($type['name']) === 'lumière') {
+  $textColor = 'text-dark';
+}
+?>
+
 <div class="monster-card">
   <!-- En-tête de la carte -->
   <div class="monster-card-header d-flex align-items-center justify-content-between p-3" style="background-color: <?= esc($type['color'] ?? '#6c757d') ?>;">
@@ -25,10 +33,10 @@
       <?php if (!empty($type['logo'])): ?>
         <img src="<?= base_url($type['logo']) ?>" alt="<?= esc($type['name'] ?? 'Type') ?>" class="type-logo-img">
       <?php else: ?>
-        <i class="fas fa-question-circle text-white type-logo-icon"></i>
+        <i class="fas fa-question-circle <?= $textColor ?> type-logo-icon"></i>
       <?php endif; ?>
     </div>
-    <h5 class="monster-name text-white fw-bold mb-0 flex-grow-1 text-end">
+    <h5 class="monster-name <?= $textColor ?> fw-bold mb-0 flex-grow-1 text-end">
       <?= esc($monster->name ?? 'Monstre Inconnu') ?>
     </h5>
   </div>
@@ -86,7 +94,7 @@
       <!-- Faiblesses (à gauche) -->
       <div class="monster-weaknesses d-flex align-items-center gap-1">
         <?php if (!empty($weaknesses) && is_array($weaknesses)): ?>
-          <small class="text-white me-1">Faible:</small>
+          <small class="<?= $textColor ?> me-1">Faible:</small>
           <?php foreach (array_slice($weaknesses, 0, 3) as $weakness): ?>
             <?php if (!empty($weakness['logo'])): ?>
               <div class="weakness-icon" title="<?= esc($weakness['name'] ?? '') ?>">
@@ -100,7 +108,7 @@
       <!-- Forces (à droite) -->
       <div class="monster-strengths d-flex align-items-center gap-1">
         <?php if (!empty($strengths) && is_array($strengths)): ?>
-          <small class="text-white me-1">Fort:</small>
+          <small class="<?= $textColor ?> me-1">Fort:</small>
           <?php foreach (array_slice($strengths, 0, 3) as $strength): ?>
             <?php if (!empty($strength['logo'])): ?>
               <div class="strength-icon" title="<?= esc($strength['name'] ?? '') ?>">
@@ -134,12 +142,15 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    border-radius: 50%;
+    overflow: hidden;
   }
 
   .type-logo-img {
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: cover;
+    border-radius: 50%;
   }
 
   .type-logo-icon {
@@ -219,14 +230,14 @@
   .strength-icon {
     width: 28px;
     height: 28px;
-    background-color: rgba(255, 255, 255, 0.2);
     border-radius: 50%;
-    padding: 4px;
+    overflow: hidden;
   }
 
   .effectiveness-logo {
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: cover;
+    border-radius: 50%;
   }
 </style>
