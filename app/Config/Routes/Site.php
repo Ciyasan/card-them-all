@@ -17,5 +17,8 @@ $routes->group('front/collections-monstres', ['namespace' => 'App\Controllers\Fr
     $routes->get('/', 'MonsterCollection::index');
 });
 
+// Route pour réclamer le booster gratuit
+$routes->post('claim-free-booster', 'Front\Booster::claimFreeBooster', ['filter' => 'group:user,admin']);
+
 // dataTable
 $routes->post('datatable/searchdatatable', 'DataTable::searchdatatable');

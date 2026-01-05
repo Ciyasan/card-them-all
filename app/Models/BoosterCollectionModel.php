@@ -10,8 +10,8 @@ class BoosterCollectionModel extends Model
     use DataTableTrait;
 
     protected $table            = 'booster_collection';
-    protected $primaryKey       = 'id';
-    protected $useAutoIncrement = true;
+    protected $primaryKey       = ['id_user', 'id_booster'];
+    protected $useAutoIncrement = false;
     protected $returnType       = 'array';
     protected $useSoftDeletes   = false;
     protected $protectFields    = true;
