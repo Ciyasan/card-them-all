@@ -70,17 +70,20 @@
                 {
                     data: 'name'
                 },
-                columns: [
-                    {data: 'username'},
-                    {data: 'name'},
-                    {data: 'quantity'},
-                    {data: 'created_at'},
-                    {data: 'updated_at'},
-                    {
-                        data: null,
-                        orderable: false,
-                        render: function (data, type, row) {
-                            return `
+                {
+                    data: 'quantity'
+                },
+                {
+                    data: 'created_at'
+                },
+                {
+                    data: 'updated_at'
+                },
+                {
+                    data: null,
+                    orderable: false,
+                    render: function(data, type, row) {
+                        return `
                         <div class="btn">
                             <button onclick="deleteCollectionBooster(${row.id})" class="btn btn-sm btn-danger" title="Supprimer">
                                 <i class="fas fa-trash-alt"></i>
