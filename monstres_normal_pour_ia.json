@@ -6,127 +6,127 @@
       "id": 118,
       "nom": "Minou",
       "rareté": "Commun",
-      "description": "Un petit chaton mignon",
-      "prompt_ia": "A cute little kitten, adorable baby cat creature, soft fur with big eyes, playful appearance, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un petit chat ordinaire mais combatif",
+      "prompt_ia": "A tiny adorable kitten, very small baby cat with oversized round eyes, fluffy soft fur, tiny paws, playful and innocent expression, sitting pose, pastel colors with light cream and white fur, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 119,
       "nom": "Chatus",
       "rareté": "Commun",
-      "description": "Un chat aux griffes acérées",
-      "prompt_ia": "A cat with sharp claws, feline creature with extended claws, sleek body with pointy claws, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un chat plus gros et fort",
+      "prompt_ia": "A young adult cat with prominent sharp claws extended, medium-sized feline with alert eyes, darker fur markings appearing, sleek athletic body, confident stance showing claws, orange and brown striped pattern, more mature than a kitten but still youthful, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 120,
       "nom": "Félinius",
       "rareté": "Commun",
-      "description": "Un félin agile et rapide",
-      "prompt_ia": "An agile and fast feline, swift cat creature, athletic build with graceful movement, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un félin aux griffes acérées",
+      "prompt_ia": "A fully grown powerful feline, large muscular adult cat with sleek aerodynamic body, intense focused eyes, dynamic running pose showing speed, rich golden-brown fur with bold dark stripes, athletic and imposing build much larger than a house cat, powerful legs mid-sprint, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 121,
       "nom": "Rongeur",
       "rareté": "Commun",
-      "description": "Un petit rongeur malin",
-      "prompt_ia": "A clever little rodent, smart small rodent creature, quick and cunning, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une petite souris rapide",
+      "prompt_ia": "A clever little rodent, smart small mouse creature, quick and cunning, tiny and agile, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 122,
       "nom": "Raticus",
       "rareté": "Commun",
       "description": "Un rat aux dents tranchantes",
-      "prompt_ia": "A rat with sharp teeth, rodent with cutting fangs, aggressive appearance, brown fur, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "prompt_ia": "A rat with sharp teeth, rodent with cutting fangs, aggressive appearance, brown fur, larger than a mouse, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 123,
       "nom": "Cabot",
       "rareté": "Commun",
-      "description": "Un jeune chien fidèle",
-      "prompt_ia": "A young loyal dog, faithful puppy creature, friendly canine with wagging tail, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un petit chien fidèle",
+      "prompt_ia": "A young loyal dog, faithful puppy creature, friendly canine with wagging tail, small and cute, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 124,
-      "nom": "Canidius",
+      "nom": "Canisor",
       "rareté": "Commun",
-      "description": "Un chien de combat robuste",
-      "prompt_ia": "A robust combat dog, strong fighting canine, muscular body with fierce look, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un chien de garde féroce",
+      "prompt_ia": "A fierce guard dog, strong protective canine, muscular body with alert stance, loyal and powerful, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 125,
-      "nom": "Canisor",
+      "nom": "Lapinou",
       "rareté": "Commun",
-      "description": "Un canidé puissant",
-      "prompt_ia": "A powerful canid, strong dog-like creature, powerful jaws and stance, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un lapin tout mignon",
+      "prompt_ia": "A very cute rabbit, adorable bunny creature, soft fluffy fur with big ears, gentle and innocent, pastel colors, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 126,
-      "nom": "Lapereau",
+      "nom": "Écureuil",
       "rareté": "Commun",
-      "description": "Un lapin bondissant",
-      "prompt_ia": "A jumping rabbit, bouncing bunny creature, long ears and fluffy tail, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un écureuil vif et agile",
+      "prompt_ia": "A quick and agile squirrel, lively squirrel creature, bushy tail with acrobatic moves, brown and orange fur, nimble tree climber, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 127,
       "nom": "Lupelin",
       "rareté": "Peu Commun",
       "description": "Un louveteau sauvage",
-      "prompt_ia": "A wild wolf pup, young wolf creature, gray fur with sharp eyes, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "prompt_ia": "A wild wolf pup, young wolf creature, gray fur with sharp eyes, small but fierce, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 128,
       "nom": "Lupus",
       "rareté": "Peu Commun",
-      "description": "Un loup aux crocs acérés",
-      "prompt_ia": "A wolf with sharp fangs, fierce wolf creature, gray and white fur with powerful jaws, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un loup redoutable",
+      "prompt_ia": "A formidable wolf, fierce wolf creature, gray and white fur with powerful jaws, strong and intimidating, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 129,
       "nom": "Lupodonte",
       "rareté": "Peu Commun",
-      "description": "Un loup alpha majestueux",
-      "prompt_ia": "A majestic alpha wolf, leader wolf creature, commanding presence with strong build, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le loup alpha ancestral",
+      "prompt_ia": "An ancestral alpha wolf, ancient leader wolf creature, commanding presence with massive build, legendary gray wolf, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 130,
       "nom": "Renardeau",
       "rareté": "Peu Commun",
-      "description": "Un renardeau rusé",
-      "prompt_ia": "A cunning fox kit, clever baby fox creature, orange fur with bushy tail, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un renard rusé",
+      "prompt_ia": "A cunning fox, clever fox creature, orange fur with bushy tail, intelligent eyes, sly and agile, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 131,
-      "nom": "Vulpinus",
+      "nom": "Vulpéon",
       "rareté": "Peu Commun",
-      "description": "Un renard agile",
-      "prompt_ia": "An agile fox, swift fox creature, sleek orange body with white markings, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le renard rusé majeur",
+      "prompt_ia": "A master cunning fox, supreme clever fox creature, sleek orange body with white markings, majestic bushy tail, wise and powerful, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 132,
-      "nom": "Vulpéon",
+      "nom": "Cervidé",
       "rareté": "Peu Commun",
-      "description": "Un renard spirituel",
-      "prompt_ia": "A spiritual fox, mystical fox creature, elegant with ethereal aura, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un jeune cerf gracieux",
+      "prompt_ia": "A young graceful deer, elegant young deer creature, small developing antlers, gentle and swift, brown coat with white spots, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 133,
-      "nom": "Cervidius",
+      "nom": "Cervulon",
       "rareté": "Peu Commun",
       "description": "Un cerf majestueux",
-      "prompt_ia": "A majestic deer, regal deer creature, large antlers and proud stance, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "prompt_ia": "A majestic deer, regal deer creature, large impressive antlers and proud stance, noble bearing, rich brown coat, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 134,
-      "nom": "Cervadon",
+      "nom": "Blaireau",
       "rareté": "Peu Commun",
-      "description": "Un cerf royal aux bois impressionnants",
-      "prompt_ia": "A royal deer with impressive antlers, king stag creature, massive antlers and noble bearing, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un blaireau têtu et fort",
+      "prompt_ia": "A stubborn and strong badger, tough badger creature, black and white striped face, powerful claws, resilient fighter, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 135,
-      "nom": "Écureuil",
+      "nom": "Hérissor",
       "rareté": "Peu Commun",
-      "description": "Un écureuil rapide",
-      "prompt_ia": "A fast squirrel, quick squirrel creature, bushy tail with acrobatic moves, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un hérisson aux piquants défensifs",
+      "prompt_ia": "A hedgehog with defensive spikes, spiky hedgehog creature, covered in sharp quills, small but protective, brown and tan colors, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 136,
@@ -151,101 +151,101 @@
     },
     {
       "id": 139,
-      "nom": "Tigron",
+      "nom": "Aviarus",
       "rareté": "Rare",
-      "description": "Un tigre féroce",
-      "prompt_ia": "A fierce tiger, powerful tiger creature, orange with black stripes, intimidating presence, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un oiseau de proie",
+      "prompt_ia": "A bird of prey, fierce raptor creature, sharp talons and curved beak, powerful wings spread wide, keen eyes, brown and white feathers, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 140,
-      "nom": "Tigrius",
+      "nom": "Aquilior",
       "rareté": "Rare",
-      "description": "Un tigre royal",
-      "prompt_ia": "A royal tiger, majestic tiger creature, regal striped coat with commanding aura, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un aigle royal gigantesque",
+      "prompt_ia": "A gigantic royal eagle, massive majestic eagle creature, enormous wingspan with golden-brown plumage, powerful talons, commanding presence in flight, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 141,
-      "nom": "Tigron Rex",
+      "nom": "Serpentin",
       "rareté": "Rare",
-      "description": "Le roi des tigres",
-      "prompt_ia": "The king of tigers, tiger monarch creature, massive build with royal bearing, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un serpent venimeux",
+      "prompt_ia": "A venomous snake, poisonous serpent creature, coiled body with forked tongue, green and yellow scales, menacing fangs, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 142,
-      "nom": "Léonar",
+      "nom": "Serpendros",
       "rareté": "Rare",
-      "description": "Un jeune lion courageux",
-      "prompt_ia": "A brave young lion, courageous lion cub creature, developing mane with fierce spirit, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un serpent colossal",
+      "prompt_ia": "A colossal snake, enormous serpent creature, massive thick body coiled, powerful constrictor, dark scales with mystical patterns, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 143,
-      "nom": "Léonis",
+      "nom": "Rhinocer",
       "rareté": "Rare",
-      "description": "Un lion majestueux",
-      "prompt_ia": "A majestic lion, regal lion creature, full mane with powerful presence, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un rhinocéros blindé",
+      "prompt_ia": "An armored rhinoceros, heavily armored rhino creature, thick gray skin like armor plates, large horn on nose, massive and intimidating, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 144,
-      "nom": "Léonis Rex",
+      "nom": "Crocodilus",
       "rareté": "Rare",
-      "description": "Le roi de la savane",
-      "prompt_ia": "The king of the savanna, lion king creature, magnificent mane and commanding stature, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un crocodile géant",
+      "prompt_ia": "A giant crocodile, enormous crocodile creature, massive jaws with sharp teeth, armored scaly body, green and brown reptile, fearsome water predator, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 145,
-      "nom": "Ursidius",
+      "nom": "Léonar",
       "rareté": "Épique",
-      "description": "Un ours brun puissant",
-      "prompt_ia": "A powerful brown bear, mighty bear creature, large build with strong paws, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Un lion noble et puissant",
+      "prompt_ia": "A noble and powerful lion, regal young lion creature, developing golden mane with fierce spirit, strong muscular build, proud stance, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 146,
-      "nom": "Ursagon",
+      "nom": "Léonis",
       "rareté": "Épique",
-      "description": "Un ours géant",
-      "prompt_ia": "A giant bear, massive bear creature, enormous size with terrifying strength, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Le lion alpha majestueux",
+      "prompt_ia": "A majestic alpha lion, king lion creature, full magnificent golden mane, powerful commanding presence, muscular body with royal bearing, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 147,
-      "nom": "Ursadon",
+      "nom": "Léonis Rex",
       "rareté": "Épique",
-      "description": "L'ours ancestral",
-      "prompt_ia": "The ancestral bear, ancient bear creature, primordial bear with prehistoric power, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le roi lion ultime",
+      "prompt_ia": "The ultimate lion king, supreme lion monarch, enormous with legendary golden mane, ultimate power and majesty, ruler of all beasts, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 148,
-      "nom": "Gorillus",
+      "nom": "Ursidius",
       "rareté": "Épique",
-      "description": "Un gorille imposant",
-      "prompt_ia": "An imposing gorilla, massive gorilla creature, muscular build with dominant presence, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un ours colossal",
+      "prompt_ia": "A colossal bear, massive brown bear creature, enormous build with strong paws, thick fur and powerful frame, intimidating size, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 149,
-      "nom": "Gorillos",
+      "nom": "Ursadon",
       "rareté": "Épique",
-      "description": "Un gorille des montagnes",
-      "prompt_ia": "A mountain gorilla, powerful highland gorilla creature, silverback with immense strength, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le titan ursidé",
+      "prompt_ia": "The bear titan, titanic ancient bear creature, prehistoric massive size with terrifying strength, legendary primordial power, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 150,
-      "nom": "Gorilloctis",
+      "nom": "Gorillus",
       "rareté": "Épique",
-      "description": "Le titan simien",
-      "prompt_ia": "The simian titan, colossal ape creature, enormous gorilla-like being, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un gorille titanesque",
+      "prompt_ia": "A titanic gorilla, massive gorilla creature, enormous muscular build with dominant silverback presence, powerful fists, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 151,
-      "nom": "Éléphon",
+      "nom": "Gorilloctis",
       "rareté": "Épique",
-      "description": "Un éléphant majestueux",
-      "prompt_ia": "A majestic elephant, regal elephant creature, large tusks and trunk, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Le roi kong suprême",
+      "prompt_ia": "The supreme king kong, colossal ape creature, enormous gorilla-like being with legendary strength, titan of primates, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 152,
-      "nom": "Mammotix",
+      "nom": "Éléphantos",
       "rareté": "Épique",
-      "description": "Un mammouth laineux",
-      "prompt_ia": "A woolly mammoth, prehistoric mammoth creature, shaggy fur with curved tusks, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "Un éléphant géant et sage",
+      "prompt_ia": "A giant wise elephant, enormous sage elephant creature, massive tusks and trunk, ancient wisdom in eyes, gray wrinkled skin, majestic and intelligent, cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 153,
@@ -258,22 +258,22 @@
       "id": 154,
       "nom": "Primalis",
       "rareté": "Légendaire",
-      "description": "La créature primordiale",
-      "prompt_ia": "The primordial creature, ancient primal beast, mix of all animal forms, legendary being, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "description": "La créature ancestrale originelle",
+      "prompt_ia": "The primordial ancestral creature, ancient primal beast, mix of all animal forms, legendary original being, mystical aura, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     },
     {
       "id": 155,
       "nom": "Chimère Royale",
       "rareté": "Légendaire",
-      "description": "L'union de tous les animaux nobles",
-      "prompt_ia": "The union of all noble animals, chimera with lion, eagle, and dragon parts, majestic hybrid, epic cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
+      "description": "Une fusion mythique de créatures légendaires",
+      "prompt_ia": "A mythical fusion of legendary creatures, royal chimera with lion, eagle, and dragon parts, majestic powerful hybrid, epic and magnificent, cartoon style, colorful illustration, vibrant colors, square format, 1:1 aspect ratio"
     },
     {
       "id": 156,
       "nom": "Genesis Bestia",
       "rareté": "Mythique",
       "description": "L'essence de toute vie animale",
-      "prompt_ia": "The essence of all animal life, supreme animal deity, divine beast embodying all creatures, ultimate being, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
+      "prompt_ia": "The essence of all animal life, supreme animal deity, divine beast embodying all creatures, ultimate cosmic being, godlike presence, epic cartoon style, vibrant colors, animated illustration, square format, 1:1 aspect ratio"
     }
   ]
 }

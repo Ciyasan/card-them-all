@@ -62,24 +62,12 @@ class TypeEffectivenessSeeder extends Seeder
         'id_defending_type' => 6,
         'multiplier' => 1.5
       ],
-      // Lumière (5) < Ténèbres (6)
-      [
-        'id_attacking_type' => 5,
-        'id_defending_type' => 6,
-        'multiplier' => 0.5
-      ],
 
       // Ténèbres (6) > Lumière (5)
       [
         'id_attacking_type' => 6,
         'id_defending_type' => 5,
         'multiplier' => 1.5
-      ],
-      // Ténèbres (6) < Lumière (5)
-      [
-        'id_attacking_type' => 6,
-        'id_defending_type' => 5,
-        'multiplier' => 0.5
       ],
 
       // Électrique (7) > Eau (3)

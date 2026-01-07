@@ -1,7 +1,7 @@
 <?php
 
 // Routes pour les comptes utilisateurs
-$routes->group('account', ['namespace' => 'App\Controllers\Front'], function($routes) {
+$routes->group('account', ['namespace' => 'App\Controllers\Front'], function ($routes) {
     // Inscription
     $routes->get('register', 'Account::register');
     $routes->post('register', 'Account::doRegister');
@@ -10,10 +10,13 @@ $routes->group('account', ['namespace' => 'App\Controllers\Front'], function($ro
     $routes->get('profile', 'Account::profile', ['filter' => 'group:user,admin']);
     $routes->post('profile', 'Account::updateProfile', ['filter' => 'group:user,admin']);
     $routes->post('delete-avatar', 'Account::deleteAvatar', ['filter' => 'group:user,admin']);
-
 });
-    // dataTable
-    $routes->post('datatable/searchdatatable', 'DataTable::searchdatatable');
+
+// Route pour réclamer le booster gratuit
+$routes->post('claim-free-booster', 'Front\Booster::claimFreeBooster', ['filter' => 'group:user,admin']);
+
+// dataTable
+$routes->post('datatable/searchdatatable', 'DataTable::searchdatatable');
 
 // Routes pour la collection de monstres utilisateurs
 $routes->group('front/collections-monstres', ['namespace' => 'App\Controllers\Front', 'filter' => 'group:user,admin'], function($routes) {

@@ -16,15 +16,15 @@ class LightMonsterSeeder extends Seeder
       ['id' => 159, 'name' => 'Luminor', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 53, 'health_points' => 59, 'evolution_stage' => 2, 'description' => 'Un être de lumière pure.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Commun : 2 évolutions
-      ['id' => 160, 'name' => 'Étincella', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 24, 'health_points' => 28, 'evolution_stage' => 0, 'description' => 'Une étincelle de lumière.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 161, 'name' => 'Étincelux', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 39, 'health_points' => 43, 'evolution_stage' => 1, 'description' => 'Un scintillement aveuglant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 160, 'name' => 'Moineaulux', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 24, 'health_points' => 28, 'evolution_stage' => 0, 'description' => 'Un petit moineau lumineux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 161, 'name' => 'Passerlux', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 39, 'health_points' => 43, 'evolution_stage' => 1, 'description' => 'Un oiseau radieux et rapide.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 3 Commun : 2 évolutions
-      ['id' => 162, 'name' => 'Photon', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 20, 'health_points' => 30, 'evolution_stage' => 0, 'description' => 'Une particule de lumière.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 163, 'name' => 'Photonis', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 35, 'health_points' => 45, 'evolution_stage' => 1, 'description' => 'Un rayon lumineux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 162, 'name' => 'Gemmalux', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 20, 'health_points' => 30, 'evolution_stage' => 0, 'description' => 'Une petite gemme brillante.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 163, 'name' => 'Cristalor', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 35, 'health_points' => 45, 'evolution_stage' => 1, 'description' => 'Un cristal doré étincelant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Commun : sans évolution
-      ['id' => 164, 'name' => 'Brillot', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 19, 'health_points' => 25, 'evolution_stage' => 0, 'description' => 'Une petite lueur brillante.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 164, 'name' => 'Chandelle', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 19, 'health_points' => 25, 'evolution_stage' => 0, 'description' => 'Une bougie magique lumineuse.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Commun : sans évolution
       ['id' => 165, 'name' => 'Flambelin', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 21, 'health_points' => 27, 'evolution_stage' => 0, 'description' => 'Une flamme lumineuse.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
@@ -36,18 +36,18 @@ class LightMonsterSeeder extends Seeder
       ['id' => 168, 'name' => 'Auroradros', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 74, 'health_points' => 80, 'evolution_stage' => 2, 'description' => 'Le maître des aurores.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Peu commun : 2 évolutions
-      ['id' => 169, 'name' => 'Radiance', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 46, 'health_points' => 52, 'evolution_stage' => 0, 'description' => 'Un orbe brillant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 170, 'name' => 'Radiax', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 61, 'health_points' => 67, 'evolution_stage' => 1, 'description' => 'Une sphère de lumière pure.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 169, 'name' => 'Licornelin', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 46, 'health_points' => 52, 'evolution_stage' => 0, 'description' => 'Un poulain licorne lumineux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 170, 'name' => 'Licornor', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 61, 'health_points' => 67, 'evolution_stage' => 1, 'description' => 'Une licorne majestueuse rayonnante.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 3 Peu commun : 2 évolutions
-      ['id' => 171, 'name' => 'Halolin', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 42, 'health_points' => 54, 'evolution_stage' => 0, 'description' => 'Un halo lumineux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 172, 'name' => 'Halorus', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 57, 'health_points' => 69, 'evolution_stage' => 1, 'description' => 'Une couronne de lumière.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 171, 'name' => 'Médusélia', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 42, 'health_points' => 54, 'evolution_stage' => 0, 'description' => 'Une méduse bioluminescente.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 172, 'name' => 'Médusalux', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 57, 'health_points' => 69, 'evolution_stage' => 1, 'description' => 'Une méduse royale rayonnante.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Peu commun : sans évolution
-      ['id' => 173, 'name' => 'Éclator', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 47, 'health_points' => 53, 'evolution_stage' => 0, 'description' => 'Un éclair lumineux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 173, 'name' => 'Cervix', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 47, 'health_points' => 53, 'evolution_stage' => 0, 'description' => 'Un cerf blanc lumineux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Peu commun : sans évolution
-      ['id' => 174, 'name' => 'Refléxis', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 45, 'health_points' => 51, 'evolution_stage' => 0, 'description' => 'Un reflet de lumière.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 174, 'name' => 'Mirolia', 'id_rarity' => 2, 'id_type' => 5, 'attack_power' => 45, 'health_points' => 51, 'evolution_stage' => 0, 'description' => 'Un miroir magique réfléchissant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // ============ RARETÉ RARE (9 monstres) ============
       // Lignée 1 Rare : 3 évolutions
@@ -56,8 +56,8 @@ class LightMonsterSeeder extends Seeder
       ['id' => 177, 'name' => 'Phénixlux', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 101, 'health_points' => 105, 'evolution_stage' => 2, 'description' => 'Un phénix de lumière pure.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 2 Rare : 2 évolutions
-      ['id' => 178, 'name' => 'Célestus', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 75, 'health_points' => 79, 'evolution_stage' => 0, 'description' => 'Un messager céleste.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
-      ['id' => 179, 'name' => 'Célestion', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 90, 'health_points' => 94, 'evolution_stage' => 1, 'description' => 'Le gardien céleste.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 178, 'name' => 'Fauconlux', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 75, 'health_points' => 79, 'evolution_stage' => 0, 'description' => 'Un faucon lumineux rapide.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 179, 'name' => 'Aquilux', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 90, 'health_points' => 94, 'evolution_stage' => 1, 'description' => 'Un aigle doré majestueux.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 3 Rare : 2 évolutions
       ['id' => 180, 'name' => 'Prisma', 'id_rarity' => 3, 'id_type' => 5, 'attack_power' => 68, 'health_points' => 82, 'evolution_stage' => 0, 'description' => 'Un cristal de lumière.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
@@ -84,10 +84,10 @@ class LightMonsterSeeder extends Seeder
       ['id' => 190, 'name' => 'Flambelis', 'id_rarity' => 4, 'id_type' => 5, 'attack_power' => 122, 'health_points' => 132, 'evolution_stage' => 1, 'description' => 'Le feu sacré.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Épique : sans évolution
-      ['id' => 191, 'name' => 'Divinalis', 'id_rarity' => 4, 'id_type' => 5, 'attack_power' => 113, 'health_points' => 119, 'evolution_stage' => 0, 'description' => 'Une divinité de lumière.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 191, 'name' => 'Licornoctis', 'id_rarity' => 4, 'id_type' => 5, 'attack_power' => 113, 'health_points' => 119, 'evolution_stage' => 0, 'description' => 'La licorne divine légendaire.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Épique : sans évolution
-      ['id' => 192, 'name' => 'Illuminor', 'id_rarity' => 4, 'id_type' => 5, 'attack_power' => 115, 'health_points' => 121, 'evolution_stage' => 0, 'description' => 'L\'illumination incarnée.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 192, 'name' => 'Dracolux', 'id_rarity' => 4, 'id_type' => 5, 'attack_power' => 115, 'health_points' => 121, 'evolution_stage' => 0, 'description' => 'Un dragon de lumière pure.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // ============ LÉGENDAIRES (2 monstres) ============
       ['id' => 193, 'name' => 'Apollyon', 'id_rarity' => 5, 'id_type' => 5, 'attack_power' => 165, 'health_points' => 178, 'evolution_stage' => 0, 'description' => 'L\'incarnation de la lumière du jour.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],

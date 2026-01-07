@@ -2,56 +2,56 @@
 
 <?= $this->section('content') ?>
 
-    <div class="container-fluid">
-        <div class="row mb-3">
-            <div class="col-12">
-                <?php if (session()->has('success')): ?>
-                    <div class="alert alert-success alert-dismissible fade show" role="alert">
-                        <?= session('success') ?>
-                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
-                    </div>
-                <?php endif; ?>
+<div class="container-fluid">
+    <div class="row mb-3">
+        <div class="col-12">
+            <?php if (session()->has('success')): ?>
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    <?= session('success') ?>
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            <?php endif; ?>
 
-                <?php if (session()->has('error')): ?>
-                    <div class="alert alert-danger alert-dismissible fade show" role="alert">
-                        <?= session('error') ?>
-                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
-                    </div>
-                <?php endif; ?>
-            </div>
+            <?php if (session()->has('error')): ?>
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    <?= session('error') ?>
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            <?php endif; ?>
         </div>
-        <div class="row">
-            <div class="col">
-                <div class="card">
-                    <div class="card-header d-flex justify-content-between align-item-center">
-                        <h5 class="card-title mb-0">Liste des collections de monstres</h5>
-                    </div>
-                    <div class="card-body">
-                        <div class="table-responsive-lg">
-                            <table class="table table-striped table-hover" id="monstercollection">
-                                    <thead>
-                                            <tr>
-                                                <th>Utilisateur</th>
-                                                <th>Monstre</th>
-                                                <th>Quantité</th>
-                                                <th>Date de création</th>
-                                                <th>Date de mise à jour</th>
-                                                <th>ACTION</th>
-                                            </tr>
-                                    </thead>
-                                    <tbody>
-<!--                                         Chargé via AJAX par DataTables -->
-                                    </tbody>
-                            </table>
-                        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-item-center">
+                    <h5 class="card-title mb-0">Liste des collections de monstres</h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive-lg">
+                        <table class="table table-striped table-hover" id="monstercollection">
+                            <thead>
+                                <tr>
+                                    <th>Utilisateur</th>
+                                    <th>Monstre</th>
+                                    <th>Quantité</th>
+                                    <th>Date de création</th>
+                                    <th>Date de mise à jour</th>
+                                    <th>ACTION</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!--                                         Chargé via AJAX par DataTables -->
+                            </tbody>
+                        </table>
                     </div>
                 </div>
             </div>
         </div>
     </div>
+</div>
 
 <script>
-    $(document).ready(function () {
+    $(document).ready(function() {
         // Initialisation de DataTables
         var baseUrl = "<?= base_url(); ?>";
         const table = $('#monstercollection').DataTable({
@@ -73,7 +73,7 @@
                 {
                     data: null,
                     orderable: false,
-                    render: function (data, type, row) {
+                    render: function(data, type, row) {
                         return `
                         <div class="btn">
                             <button onclick="deleteCollectionMonstre(${row.id})" class="btn btn-sm btn-danger" title="Supprimer">
@@ -87,9 +87,14 @@
             language: {
                 url: baseUrl + 'assets/js/datatable/datatable-2.3.5-fr-FR.json',
             },
-            order: [[0, 'desc']],
+            order: [
+                [0, 'desc']
+            ],
             pageLength: 10,
-            lengthMenu: [[10, 25, 50, 100, -1], [10, 25, 50, 100, "Tous"]]
+            lengthMenu: [
+                [10, 25, 50, 100, -1],
+                [10, 25, 50, 100, "Tous"]
+            ]
         });
     });
 
@@ -114,7 +119,7 @@
                     data: {
                         id: id,
                     },
-                    success: function (response) {
+                    success: function(response) {
                         if (response.success) {
                             Swal.fire({
                                 title: 'Succès !',
