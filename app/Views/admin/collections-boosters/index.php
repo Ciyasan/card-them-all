@@ -65,8 +65,8 @@
                     }
                 },
                 columns: [
-                    {data: 'users.username'},
-                    {data: 'booster.name'},
+                    {data: 'username'},
+                    {data: 'name'},
                     {data: 'quantity'},
                     {data: 'created_at'},
                     {data: 'updated_at'},

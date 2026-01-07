@@ -11,13 +11,11 @@ $routes->group('account', ['namespace' => 'App\Controllers\Front'], function($ro
     $routes->post('profile', 'Account::updateProfile', ['filter' => 'group:user,admin']);
     $routes->post('delete-avatar', 'Account::deleteAvatar', ['filter' => 'group:user,admin']);
 
-    // Routes pour la collection de monstres utilisateurs (EN DEHORS du groupe account)
-    $routes->group('collections-monstres', [ 'filter' => 'group:user, admin'], function($routes) {
-        $routes->get('/', 'MonsterCollection::index');
-    });
-
 });
     // dataTable
     $routes->post('datatable/searchdatatable', 'DataTable::searchdatatable');
 
-
+// Routes pour la collection de monstres utilisateurs
+$routes->group('front/collections-monstres', ['namespace' => 'App\Controllers\Front', 'filter' => 'group:user,admin'], function($routes) {
+    $routes->get('/', 'MonsterCollection::index');
+});

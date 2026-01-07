@@ -1,4 +1,4 @@
-<?= $this->extend('layouts/session') ?>
+<?= $this->extend('layouts/front') ?>
 
 <?= $this->section('content') ?>
 

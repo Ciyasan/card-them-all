@@ -15,7 +15,7 @@
                     </p>
 
                     <?php if (session()->has('user')): ?>
-                        <a href="<?= base_url('front/collections-monstres/index') ?>" class="btn btn-light btn-lg me-2">
+                        <a href="<?= base_url('front/collections-monstres/') ?>" class="btn btn-light btn-lg me-2">
                             <i class="fas fa-layer-group me-2"></i>Ma Collection
                         </a>
                         <a href="<?= base_url('/combat') ?>" class="btn btn-outline-light btn-lg">
