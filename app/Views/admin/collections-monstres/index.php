@@ -64,21 +64,12 @@
                     model: 'MonsterCollectionModel'
                 }
             },
-            columns: [{
-                    data: 'username'
-                },
-                {
-                    data: 'name'
-                },
-                {
-                    data: 'quantity'
-                },
-                {
-                    data: 'created_at'
-                },
-                {
-                    data: 'updated_at'
-                },
+            columns: [
+                {data: 'username'},
+                {data: 'name'},
+                {data: 'quantity'},
+                {data: 'created_at'},
+                {data: 'updated_at'},
                 {
                     data: null,
                     orderable: false,

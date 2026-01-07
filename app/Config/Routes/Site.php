@@ -12,13 +12,13 @@ $routes->group('account', ['namespace' => 'App\Controllers\Front'], function ($r
     $routes->post('delete-avatar', 'Account::deleteAvatar', ['filter' => 'group:user,admin']);
 });
 
-// Routes pour la collection de monstres utilisateurs
-$routes->group('front/collections-monstres', ['namespace' => 'App\Controllers\Front', 'filter' => 'group:user,admin'], function ($routes) {
-    $routes->get('/', 'MonsterCollection::index');
-});
-
 // Route pour réclamer le booster gratuit
 $routes->post('claim-free-booster', 'Front\Booster::claimFreeBooster', ['filter' => 'group:user,admin']);
 
 // dataTable
 $routes->post('datatable/searchdatatable', 'DataTable::searchdatatable');
+
+// Routes pour la collection de monstres utilisateurs
+$routes->group('front/collections-monstres', ['namespace' => 'App\Controllers\Front', 'filter' => 'group:user,admin'], function($routes) {
+    $routes->get('/', 'MonsterCollection::index');
+});
