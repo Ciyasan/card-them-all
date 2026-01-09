@@ -163,7 +163,7 @@
 </div>
 
 <!-- Types de Boosters -->
-<div class="bg-light py-5 mb-5">
+<div class="bg-gradient-primary py-5 mb-5">
     <div class="container">
         <h2 class="text-center mb-4">Types de boosters disponibles</h2>
         <div class="row g-3">
