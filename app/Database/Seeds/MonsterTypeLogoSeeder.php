@@ -12,8 +12,9 @@ class MonsterTypeLogoSeeder extends Seeder
     // Les fichiers doivent être placés dans public/uploads/monster-types/
     // Noms de fichiers attendus : fire.png, water.png, plant.png, etc.
     
-    $year = date('Y');
-    $month = date('m');
+    // Date fixe pour correspondre aux images existantes
+    $year = '2025';
+    $month = '12';
     
     $medias = [
       [

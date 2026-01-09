@@ -12,8 +12,9 @@ class MonsterMediaSeeder extends Seeder
     // Les fichiers générés sont dans uploads/monsters/2025/12/
     // Format: monster_1.png, monster_2.png, etc.
 
-    $year = date('Y');
-    $month = date('m');
+    // Date fixe pour correspondre aux images existantes
+    $year = '2025';
+    $month = '12';
 
     // Récupérer tous les monstres
     $monsterModel = new \App\Models\MonsterModel();
