@@ -24,7 +24,7 @@ class LightMonsterSeeder extends Seeder
       ['id' => 163, 'name' => 'Cristalor', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 35, 'health_points' => 45, 'evolution_stage' => 1, 'description' => 'Un cristal doré étincelant.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 4 Commun : sans évolution
-      ['id' => 164, 'name' => 'Chandelle', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 19, 'health_points' => 25, 'evolution_stage' => 0, 'description' => 'Une bougie magique lumineuse.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
+      ['id' => 164, 'name' => 'Candelor', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 19, 'health_points' => 25, 'evolution_stage' => 0, 'description' => 'Une bougie magique lumineuse.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
 
       // Lignée 5 Commun : sans évolution
       ['id' => 165, 'name' => 'Flambelin', 'id_rarity' => 1, 'id_type' => 5, 'attack_power' => 21, 'health_points' => 27, 'evolution_stage' => 0, 'description' => 'Une flamme lumineuse.', 'created_at' => date('Y-m-d H:i:s'), 'updated_at' => date('Y-m-d H:i:s')],
