@@ -11,11 +11,11 @@ class MonsterTypeLogoSeeder extends Seeder
     // Logos associés aux types de monstres via le système Media
     // Les fichiers doivent être placés dans public/uploads/monster-types/
     // Noms de fichiers attendus : fire.png, water.png, plant.png, etc.
-    
+
     // Date fixe pour correspondre aux images existantes
     $year = '2025';
     $month = '12';
-    
+
     $medias = [
       [
         'file_path' => 'uploads/monster-types/' . $year . '/' . $month . '/fire.png',
@@ -105,9 +105,9 @@ class MonsterTypeLogoSeeder extends Seeder
     foreach ($medias as $media) {
       // Supprimer l'ancien média s'il existe
       $builder->where('entity_id', $media['entity_id'])
-              ->where('entity_type', 'monster_type')
-              ->delete();
-      
+        ->where('entity_type', 'monster_type')
+        ->delete();
+
       // Insérer le nouveau
       $builder->insert($media);
     }
