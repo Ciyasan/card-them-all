@@ -55,24 +55,33 @@ class MonsterTypeModel extends Model
         return $this->findAll();
     }
 
-    public function getTypeWithEffectiveness(int $id): ?array{$type = $this->find($id);
+    public function getTypeWithEffectiveness(int $id): ?array
+    {
+        // Récupérer le type avec son logo
+        $this->select('monster_type.*, media.file_path as logo');
+        $this->join('media', 'media.entity_id = monster_type.id AND media.entity_type = "monster_type"', 'left');
+        $type = $this->find($id);
+        
         if (!$type) {
-            return null;}
+            return null;
+        }
 
         $effectivenessModel = new TypeEffectivenessModel();
 
-        // RÃ©cupÃ©rer les forces (attaque x1.5)
+        // Récupérer les forces (attaque x1.5)
         $type['strengths'] = $effectivenessModel
-            ->select('type_effectiveness., monster_type.name as defending_name')
+            ->select('type_effectiveness.*, monster_type.name as defending_name, monster_type.color, media.file_path as logo')
             ->join('monster_type', 'monster_type.id = type_effectiveness.id_defending_type')
+            ->join('media', 'media.entity_id = monster_type.id AND media.entity_type = "monster_type"', 'left')
             ->where('id_attacking_type', $id)
             ->where('multiplier', 1.5)
             ->findAll();
 
-        // RÃ©cupÃ©rer les faiblesses (attaque x0.5)
+        // Récupérer les faiblesses (attaque x0.5)
         $type['weaknesses'] = $effectivenessModel
-            ->select('type_effectiveness., monster_type.name as defending_name')
+            ->select('type_effectiveness.*, monster_type.name as defending_name, monster_type.color, media.file_path as logo')
             ->join('monster_type', 'monster_type.id = type_effectiveness.id_defending_type')
+            ->join('media', 'media.entity_id = monster_type.id AND media.entity_type = "monster_type"', 'left')
             ->where('id_attacking_type', $id)
             ->where('multiplier', 0.5)
             ->findAll();
