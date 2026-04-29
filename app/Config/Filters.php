@@ -118,4 +118,14 @@ class Filters extends BaseFilters
             ],
         ],
     ];
+    public function __construct()
+    {
+        parent::__construct();
+
+        // Désactiver CSRF en environnement de test
+        if (ENVIRONMENT === 'testing') {
+            // Retirer complètement csrf des globals
+            unset($this->globals['before']['csrf']);
+        }
+    }
 }

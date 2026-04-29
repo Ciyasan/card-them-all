@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php vendor/bin/phpunit tests/Controllers/Admin/RarityControllerTest.php --list-tests)",
+      "WebSearch",
+      "WebFetch(domain:codeigniter4.github.io)"
+    ]
+  }
+}
